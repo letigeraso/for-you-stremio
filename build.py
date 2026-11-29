@@ -316,6 +316,9 @@ def step_fresh():
     prof = read_json(os.path.join(DATA, "profile.json"), None)
     if not prof:
         sys.exit("Run `python build.py profile` first.")
+    if not tmdb("/configuration"):
+        sys.exit("TMDB refused the API key, so nothing was changed. Check the TMDB_API_KEY secret.")
+    previous = read_json(os.path.join(DATA, "fresh.json"), {})
     W, NAMES = prof["weights"], prof["names"]
     rated_ids = {(r["kind"], r["tmdb"]) for r in prof["rated"]}
     today = dt.date.today()
@@ -449,6 +452,9 @@ def step_fresh():
                           "ratings": line, "imdbRating": imdb_rating, "score": round(final, 2)})
         picks.sort(key=lambda p: -p["score"])
         picks = [p for p in picks if p["score"] > 1.2][:35]
+        if len(picks) < 8 and len(previous.get(kind, [])) >= 8:
+            print(f"  Only {len(picks)} picks today; keeping the previous {len(previous[kind])} instead.")
+            picks = previous[kind]
         result[kind] = picks
         print(f"  {len(picks)} picks. Top: " + "; ".join(f"{p['name']} ({p['score']})" for p in picks[:12]))
     write_json(os.path.join(DATA, "fresh.json"), {"built": today.isoformat(), **result})
