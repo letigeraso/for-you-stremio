@@ -3806,5 +3806,635 @@
   "year": 2025,
   "poster": "/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
   "overview": "The most miserable person on Earth must save the world from happiness."
+ },
+ "movie|The Royal Tenenbaums|2001": {
+  "kind": "movie",
+  "tmdb": 9428,
+  "imdb": "tt0265666",
+  "name": "The Royal Tenenbaums",
+  "year": 2001,
+  "poster": "/nG7hZJn7wQTSDCQT39Gy3s3tbrp.jpg",
+  "overview": "Royal Tenenbaum and his wife Etheline had three children and then they separated. All three children are extraordinary --- all geniuses. Virtually all memory of the brilliance of the young Tenenbaums was subsequently erased by two decades of betrayal, failure, and disaster. Most of this was generally considered to be their father's fault. \"The Royal Tenenbaums\" is the story of the family's sudden, unexpected reunion one recent winter."
+ },
+ "movie|The Invisible Guest|2016": {
+  "kind": "movie",
+  "tmdb": 411088,
+  "imdb": "tt4857264",
+  "name": "The Invisible Guest",
+  "year": 2017,
+  "poster": "/fptnZJbLzKUHeNlYrAynbyoL5YJ.jpg",
+  "overview": "Barcelona, Spain. Adrián Doria, a young and successful businessman accused of murder, meets one night with Virginia Goodman, an expert interrogation lawyer, in order to devise a defense strategy."
+ },
+ "movie|Rushmore|1998": {
+  "kind": "movie",
+  "tmdb": 11545,
+  "imdb": "tt0128445",
+  "name": "Rushmore",
+  "year": 1998,
+  "poster": "/hSJ6swahAuZ8wM96lHDTwQPXUvZ.jpg",
+  "overview": "When a beautiful first-grade teacher arrives at a prep school, she soon attracts the attention of an ambitious teenager named Max, who quickly falls in love with her. Max turns to the father of two of his schoolmates for advice on how to woo the teacher. However, the situation soon gets complicated when Max's new friend becomes involved with her, setting the two pals against one another in a war for her attention."
+ },
+ "movie|Being John Malkovich|1999": {
+  "kind": "movie",
+  "tmdb": 492,
+  "imdb": "tt0120601",
+  "name": "Being John Malkovich",
+  "year": 1999,
+  "poster": "/31FGQu3OnwdmS4COquENe0vMZc0.jpg",
+  "overview": "One day at work, unsuccessful puppeteer Craig finds a portal into the head of actor John Malkovich. The portal soon becomes a passion for anybody who enters its mad and controlling world of overtaking another human body."
+ },
+ "movie|Adaptation.|2002": {
+  "kind": "movie",
+  "tmdb": 2757,
+  "imdb": "tt0268126",
+  "name": "Adaptation.",
+  "year": 2002,
+  "poster": "/ffEmHQAiD0m5dEQ6rlsuA9vlllW.jpg",
+  "overview": "Charlie Kaufman is a confused L.A. screenwriter overwhelmed by feelings of inadequacy, sexual frustration, self-loathing, and by the screenwriting ambitions of his freeloading twin brother Donald. While struggling to adapt \"The Orchid Thief,\" by Susan Orlean, Kaufman's life spins from pathetic to bizarre. The lives of Kaufman and Orlean's book become strangely intertwined as each one's search for passion collides with the other's."
+ },
+ "movie|Eternal Sunshine of the Spotless Mind|2004": {
+  "kind": "movie",
+  "tmdb": 38,
+  "imdb": "tt0338013",
+  "name": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "poster": "/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+  "overview": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake."
+ },
+ "movie|Sideways|2004": {
+  "kind": "movie",
+  "tmdb": 9675,
+  "imdb": "tt0375063",
+  "name": "Sideways",
+  "year": 2004,
+  "poster": "/zOsaxYLgvZVU7cJBpPn8CuE0MrP.jpg",
+  "overview": "Two middle-aged men embark on a spiritual journey through Californian wine country. One is an unpublished novelist suffering from depression, and the other is only days away from walking down the aisle."
+ },
+ "movie|The Darjeeling Limited|2007": {
+  "kind": "movie",
+  "tmdb": 4538,
+  "imdb": "tt0838221",
+  "name": "The Darjeeling Limited",
+  "year": 2007,
+  "poster": "/oSW5OVXTulaIXcoNwJAp5YEKpbP.jpg",
+  "overview": "Three American brothers who have not spoken to each other in a year set off on a train voyage across India with a plan to find themselves and bond with each other -- to become brothers again like they used to be. Their \"spiritual quest\", however, veers rapidly off-course (due to events involving over-the-counter pain killers, Indian cough syrup, and pepper spray)."
+ },
+ "movie|In the Loop|2009": {
+  "kind": "movie",
+  "tmdb": 19833,
+  "imdb": "tt1226774",
+  "name": "In the Loop",
+  "year": 2009,
+  "poster": "/jL6txnziFSeEifQkqnPBtaPaiXU.jpg",
+  "overview": "The US President and the UK Prime Minister are planning on launching a war in the Middle East, but—behind the scenes—government officials and advisers are either promoting the war or are trying to prevent it."
+ },
+ "movie|Four Lions|2010": {
+  "kind": "movie",
+  "tmdb": 37495,
+  "imdb": "tt1341167",
+  "name": "Four Lions",
+  "year": 2010,
+  "poster": "/x4JzaRPXBs9wiHCe3e3ymXWuwfd.jpg",
+  "overview": "Four Lions tells the story of a group of British jihadists who push their abstract dreams of glory to the breaking point. As the wheels fly off, and their competing ideologies clash, what emerges is an emotionally engaging (and entirely plausible) farce."
+ },
+ "movie|The Guard|2011": {
+  "kind": "movie",
+  "tmdb": 67913,
+  "imdb": "tt1540133",
+  "name": "The Guard",
+  "year": 2011,
+  "poster": "/dtQiStID0le2EMTmJXupPRybARB.jpg",
+  "overview": "When a small-town Irish cop with a crass personality is partnered with a straight-laced FBI agent to bust an international drug-trafficking ring, they must settle their differences in order to take down a dangerous gang."
+ },
+ "movie|Moonrise Kingdom|2012": {
+  "kind": "movie",
+  "tmdb": 83666,
+  "imdb": "tt1748122",
+  "name": "Moonrise Kingdom",
+  "year": 2012,
+  "poster": "/y4SXcbNl6CEF2t36icuzuBioj7K.jpg",
+  "overview": "Set on an island off the coast of New England in the summer of 1965, Moonrise Kingdom tells the story of two twelve-year-olds who fall in love, make a secret pact, and run away together into the wilderness. As various authorities try to hunt them down, a violent storm is brewing off-shore – and the peaceful island community is turned upside down in more ways than anyone can handle."
+ },
+ "movie|Inside Llewyn Davis|2013": {
+  "kind": "movie",
+  "tmdb": 86829,
+  "imdb": "tt2042568",
+  "name": "Inside Llewyn Davis",
+  "year": 2013,
+  "poster": "/cjiE3mMvDSYqVBh1iTmPs3RNY3x.jpg",
+  "overview": "In Greenwich Village in the early 1960s, gifted but volatile folk musician Llewyn Davis struggles with money, relationships, and his uncertain future."
+ },
+ "movie|Calvary|2014": {
+  "kind": "movie",
+  "tmdb": 157832,
+  "imdb": "tt2234003",
+  "name": "Calvary",
+  "year": 2014,
+  "poster": "/jzgiam18I0gR20LB8BAE5u4dIdm.jpg",
+  "overview": "After being threatened during a confession, a good-natured priest must battle the dark forces closing in around him."
+ },
+ "movie|Nightcrawler|2014": {
+  "kind": "movie",
+  "tmdb": 242582,
+  "imdb": "tt2872718",
+  "name": "Nightcrawler",
+  "year": 2014,
+  "poster": "/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg",
+  "overview": "When Lou Bloom, desperate for work, muscles into the world of L.A. crime journalism, he blurs the line between observer and participant to become the star of his own story. Aiding him in his effort is Nina, a TV-news veteran."
+ },
+ "movie|The Lobster|2015": {
+  "kind": "movie",
+  "tmdb": 254320,
+  "imdb": "tt3464902",
+  "name": "The Lobster",
+  "year": 2015,
+  "poster": "/7Y9ILV1unpW9mLpGcqyGQU72LUy.jpg",
+  "overview": "In a dystopian near future, single people, according to the laws of The City, are taken to The Hotel, where they are obliged to find a romantic partner in forty-five days or are transformed into animals and sent off into The Woods."
+ },
+ "movie|Hail, Caesar!|2016": {
+  "kind": "movie",
+  "tmdb": 270487,
+  "imdb": "tt0475290",
+  "name": "Hail, Caesar!",
+  "year": 2016,
+  "poster": "/qvecZ7WyemhGW8fuJ8190p472jQ.jpg",
+  "overview": "When a Hollywood star mysteriously disappears in the middle of filming, the studio sends their fixer to get him back."
+ },
+ "movie|The Death of Stalin|2017": {
+  "kind": "movie",
+  "tmdb": 402897,
+  "imdb": "tt4686844",
+  "name": "The Death of Stalin",
+  "year": 2017,
+  "poster": "/AqH7q89NxGRDAyRWKqsL3OBtYfV.jpg",
+  "overview": "When dictator Joseph Stalin dies, his parasitic cronies square off in a frantic power struggle to become the next Soviet leader. As they bumble, brawl and back-stab their way to the top, the question remains — just who is running the government?"
+ },
+ "movie|The Favourite|2018": {
+  "kind": "movie",
+  "tmdb": 375262,
+  "imdb": "tt5083738",
+  "name": "The Favourite",
+  "year": 2018,
+  "poster": "/cwBq0onfmeilU5xgqNNjJAMPfpw.jpg",
+  "overview": "England, early 18th century. The close relationship between Queen Anne and Sarah Churchill is threatened by the arrival of Sarah's cousin, Abigail Hill, resulting in a bitter rivalry between the two cousins to be the Queen's favourite."
+ },
+ "movie|The Ballad of Buster Scruggs|2018": {
+  "kind": "movie",
+  "tmdb": 537996,
+  "imdb": "tt6412452",
+  "name": "The Ballad of Buster Scruggs",
+  "year": 2018,
+  "poster": "/voxl654m7p36y8FLu8oQD7dfwwK.jpg",
+  "overview": "Vignettes weaving together the stories of six individuals in the old West at the end of the Civil War. Following the tales of a sharp-shooting songster, a wannabe bank robber, two weary traveling performers, a lone gold prospector, a woman traveling the West to an uncertain future, and a motley crew of strangers undertaking a carriage ride."
+ },
+ "movie|Jojo Rabbit|2019": {
+  "kind": "movie",
+  "tmdb": 515001,
+  "imdb": "tt2584384",
+  "name": "Jojo Rabbit",
+  "year": 2019,
+  "poster": "/1mqL7VG4Ix8wmxwypmCA1HTHBky.jpg",
+  "overview": "Jojo, a lonely German boy during World War II has his world shaken when he learns that his single mother is hiding a Jewish girl in their home. Influenced by a buffoonish imaginary version of Adolf Hitler, he begins to question his beliefs and confront the conflict between propaganda and his own humanity."
+ },
+ "movie|The French Dispatch|2021": {
+  "kind": "movie",
+  "tmdb": 542178,
+  "imdb": "tt8847712",
+  "name": "The French Dispatch of the Liberty, Kansas Evening Sun",
+  "year": 2021,
+  "poster": "/6JXR3KJH5roiBCjWFt09xfgxHZc.jpg",
+  "overview": "The staff of an American magazine based in France puts out its last issue, with stories featuring an artist sentenced to life imprisonment, student riots, and a kidnapping resolved by a chef."
+ },
+ "movie|The Menu|2022": {
+  "kind": "movie",
+  "tmdb": 593643,
+  "imdb": "tt9764362",
+  "name": "The Menu",
+  "year": 2022,
+  "poster": "/fPtUgMcLIboqlTlPrq0bQpKK8eq.jpg",
+  "overview": "A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises."
+ },
+ "movie|Triangle of Sadness|2022": {
+  "kind": "movie",
+  "tmdb": 497828,
+  "imdb": "tt7322224",
+  "name": "Triangle of Sadness",
+  "year": 2022,
+  "poster": "/k9eLozCgCed5FGTSdHu0bBElAV8.jpg",
+  "overview": "A celebrity model couple are invited on a luxury cruise for the uber-rich, helmed by an unhinged, alcoholic captain. What first appears Instagrammable ends catastrophically, leaving the survivors stranded on a desert island in a struggle of hierarchy."
+ },
+ "movie|The Holdovers|2023": {
+  "kind": "movie",
+  "tmdb": 840430,
+  "imdb": "tt14849194",
+  "name": "The Holdovers",
+  "year": 2023,
+  "poster": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+  "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam."
+ },
+ "movie|Witness for the Prosecution|1957": {
+  "kind": "movie",
+  "tmdb": 37257,
+  "imdb": "tt0051201",
+  "name": "Witness for the Prosecution",
+  "year": 1957,
+  "poster": "/bCj4EfuehAlgBwVd3diyWyhuuau.jpg",
+  "overview": "An ailing barrister is thrust back into the courtroom in what becomes one of the most unusual and eventful murder cases of the lawyer's career when he finds himself defending a man being tried for the murder of a socialite."
+ },
+ "movie|The Usual Suspects|1995": {
+  "kind": "movie",
+  "tmdb": 629,
+  "imdb": "tt0114814",
+  "name": "The Usual Suspects",
+  "year": 1995,
+  "poster": "/99X2SgyFunJFXGAYnDv3sb9pnUD.jpg",
+  "overview": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all."
+ },
+ "movie|Se7en|1995": {
+  "kind": "movie",
+  "tmdb": 807,
+  "imdb": "tt0114369",
+  "name": "Se7en",
+  "year": 1995,
+  "poster": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+  "overview": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case."
+ },
+ "movie|Primal Fear|1996": {
+  "kind": "movie",
+  "tmdb": 1592,
+  "imdb": "tt0117381",
+  "name": "Primal Fear",
+  "year": 1996,
+  "poster": "/qJf2TzE8nRTFbFMPJNW6c8mI0KU.jpg",
+  "overview": "Defense attorney Martin Vail takes on jobs for money and prestige rather than any sense of the greater good. His latest case involves an altar boy, accused of brutally murdering the archbishop of Chicago. Vail finds himself up against his ex-pupil and ex-lover, but as the case progresses and the Church's dark secrets are revealed, Vail finds that what appeared a simple case takes on a darker, more dangerous aspect."
+ },
+ "movie|Memento|2000": {
+  "kind": "movie",
+  "tmdb": 77,
+  "imdb": "tt0209144",
+  "name": "Memento",
+  "year": 2000,
+  "poster": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+  "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why."
+ },
+ "movie|The Others|2001": {
+  "kind": "movie",
+  "tmdb": 1933,
+  "imdb": "tt0230600",
+  "name": "The Others",
+  "year": 2001,
+  "poster": "/p8g1vlTvpM6nr2hMMiZ1fUlKF0D.jpg",
+  "overview": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions."
+ },
+ "movie|Oldboy|2003": {
+  "kind": "movie",
+  "tmdb": 670,
+  "imdb": "tt0364569",
+  "name": "Oldboy",
+  "year": 2003,
+  "poster": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+  "overview": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors."
+ },
+ "movie|Mystic River|2003": {
+  "kind": "movie",
+  "tmdb": 322,
+  "imdb": "tt0327056",
+  "name": "Mystic River",
+  "year": 2003,
+  "poster": "/hCHVDbo6XJGj3r2i4hVjKhE0GKF.jpg",
+  "overview": "The lives of three men who were childhood friends are shattered when one of them suffers a family tragedy."
+ },
+ "movie|Zodiac|2007": {
+  "kind": "movie",
+  "tmdb": 1949,
+  "imdb": "tt0443706",
+  "name": "Zodiac",
+  "year": 2007,
+  "poster": "/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
+  "overview": "Police conduct a manhunt for the Zodiac Killer, a serial killer who terrorized the San Francisco Bay Area during the late 1960s and early 1970s, taunting police with letters, bloodstained clothing, and ciphers mailed to newspapers."
+ },
+ "movie|Fracture|2007": {
+  "kind": "movie",
+  "tmdb": 6145,
+  "imdb": "tt0488120",
+  "name": "Fracture",
+  "year": 2007,
+  "poster": "/qNen8x5gaikjIg9CFihgxYcJwQe.jpg",
+  "overview": "A husband is on trial for the attempted murder of his wife, in what is seemingly an open/shut case for the ambitious district attorney trying to put him away. However, there are surprises for both around every corner, and, as a suspenseful game of cat-and-mouse is played out, each must manipulate and outwit the other."
+ },
+ "movie|The Secret in Their Eyes|2009": {
+  "kind": "movie",
+  "tmdb": 25376,
+  "imdb": "tt1305806",
+  "name": "The Secret in Their Eyes",
+  "year": 2009,
+  "poster": "/dkeAwfZzwL3WvToydE3CXiY80E0.jpg",
+  "overview": "Hoping to put to rest years of unease concerning a past case, retired criminal investigator Benjamín begins writing a novel based on the unsolved mystery of a newlywed’s rape and murder. With the help of a former colleague, judge Irene, he attempts to make sense of the past."
+ },
+ "movie|Incendies|2010": {
+  "kind": "movie",
+  "tmdb": 46738,
+  "imdb": "tt1255953",
+  "name": "Incendies",
+  "year": 2010,
+  "poster": "/yH6DAQVgbyj72S66gN4WWVoTjuf.jpg",
+  "overview": "A mother's last wishes send twins Jeanne and Simon on a journey to Middle East in search of their tangled roots. Adapted from Wajdi Mouawad's acclaimed play, Incendies tells the powerful and moving tale of two young adults' voyage to the core of deep-rooted hatred, never-ending wars and enduring love."
+ },
+ "movie|Headhunters|2011": {
+  "kind": "movie",
+  "tmdb": 70670,
+  "imdb": "tt1614989",
+  "name": "Headhunters",
+  "year": 2011,
+  "poster": "/k5DQqsb9T8djkTAOdwNCBBBHrtK.jpg",
+  "overview": "An accomplished headhunter risks everything to obtain a valuable painting owned by a former mercenary."
+ },
+ "movie|The Body|2012": {
+  "kind": "movie",
+  "tmdb": 111083,
+  "imdb": "tt1937149",
+  "name": "The Body",
+  "year": 2012,
+  "poster": "/du9zczcShf4WIuljDR0Aib7AYtX.jpg",
+  "overview": "A woman’s body disappears mysteriously from the morgue without a trace. Police inspector Jaime Peña investigates the strange occurrence with the help of Álex Ulloa, the widower of the missing woman."
+ },
+ "movie|Wild Tales|2014": {
+  "kind": "movie",
+  "tmdb": 265195,
+  "imdb": "tt3011894",
+  "name": "Wild Tales",
+  "year": 2014,
+  "poster": "/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg",
+  "overview": "Injustice and the demands of the world can cause stress for many people. Some of them, however, explode. This includes a waitress serving a grouchy loan shark, an altercation between two motorists, an ill-fated wedding reception, and a wealthy businessman who tries to buy his family out of trouble."
+ },
+ "movie|The Gift|2015": {
+  "kind": "movie",
+  "tmdb": 328425,
+  "imdb": "tt4178092",
+  "name": "The Gift",
+  "year": 2015,
+  "poster": "/kH3qLP8pn68Xq5XwvmPkCyaAU7W.jpg",
+  "overview": "Simon and Robyn are a young married couple whose life is going as planned until a chance run-in with Simon's high school acquaintance sends their world into a tailspin."
+ },
+ "movie|Nocturnal Animals|2016": {
+  "kind": "movie",
+  "tmdb": 340666,
+  "imdb": "tt4550098",
+  "name": "Nocturnal Animals",
+  "year": 2016,
+  "poster": "/mdLDgQBD0va09npSQX5Zgo2evXM.jpg",
+  "overview": "Susan Morrow receives a book manuscript from her ex-husband – a man she left 20 years earlier – asking for her opinion of his writing. As she reads, she is drawn into the fictional life of Tony Hastings, a mathematics professor whose family vacation turns violent."
+ },
+ "movie|Mirage|2018": {
+  "kind": "movie",
+  "tmdb": 529216,
+  "imdb": "tt6908274",
+  "name": "Mirage",
+  "year": 2018,
+  "poster": "/hmhYM1CNBhpWTYjUEZ4leQDmIYw.jpg",
+  "overview": "During a mysterious thunderstorm, Vera, a young mother, manages to save a life in danger, but her good deed causes a disturbing chain of unexpected consequences."
+ },
+ "movie|Searching|2018": {
+  "kind": "movie",
+  "tmdb": 489999,
+  "imdb": "tt7668870",
+  "name": "Searching",
+  "year": 2018,
+  "poster": "/yuAPCsCGJGSxA7YOW4elF5JNrzK.jpg",
+  "overview": "After David Kim's 16-year-old daughter goes missing, a local investigation is opened and a detective is assigned to the case. But 37 hours later and without a single lead, David decides to search the one place no one has looked yet, where all secrets are kept today: his daughter's laptop."
+ },
+ "movie|Glass Onion: A Knives Out Mystery|2022": {
+  "kind": "movie",
+  "tmdb": 661374,
+  "imdb": "tt11564570",
+  "name": "Glass Onion: A Knives Out Mystery",
+  "year": 2022,
+  "poster": "/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
+  "overview": "World-famous detective Benoit Blanc heads to Greece to peel back the layers of a mystery surrounding a tech billionaire and his eclectic crew of friends."
+ },
+ "movie|Shaun of the Dead|2004": {
+  "kind": "movie",
+  "tmdb": 747,
+  "imdb": "tt0365748",
+  "name": "Shaun of the Dead",
+  "year": 2004,
+  "poster": "/dgXPhzNJH8HFTBjXPB177yNx6RI.jpg",
+  "overview": "Shaun lives a supremely uneventful life, which revolves around his girlfriend, his mother, and, above all, his local pub. This gentle routine is threatened when the dead return to life and make strenuous attempts to snack on ordinary Londoners."
+ },
+ "movie|Little Miss Sunshine|2006": {
+  "kind": "movie",
+  "tmdb": 773,
+  "imdb": "tt0449059",
+  "name": "Little Miss Sunshine",
+  "year": 2006,
+  "poster": "/niNdhTpPHSgw22tK0PLjQMV640v.jpg",
+  "overview": "A family loaded with quirky, colorful characters piles into an old van and road trips to California for little Olive to compete in a beauty pageant."
+ },
+ "tv|Spaced|1999": {
+  "kind": "tv",
+  "tmdb": 745,
+  "imdb": "tt0187664",
+  "name": "Spaced",
+  "year": 1999,
+  "poster": "/igZWEYUohDxlLodq8RkeJa7jBna.jpg",
+  "overview": "Spaced: the anti-Friends, in that it examines the lives of common 20 somethings, but in a way that is more down to earth and realistic. Here we have Daisy and Tim; two 'young' adults with big dreams just trying to get by in this crazy world. They are thrown together in a common pursuit of tenancy, which they find by posing as a couple. The house has a landlady and an oddball artist living there. The series explores the ins and outs of London living."
+ },
+ "tv|Black Books|2000": {
+  "kind": "tv",
+  "tmdb": 903,
+  "imdb": "tt0262150",
+  "name": "Black Books",
+  "year": 2000,
+  "poster": "/ckI73m4GOBEstI46n1aw4iY3Cys.jpg",
+  "overview": "Black Books centres around the foul tempered and wildly eccentric bookshop owner Bernard Black. Bernard’s devotion to the twin pleasures of drunkenness and wilful antagonism deepens and enriches both his life and that of Manny, his assistant. Bearded, sweet and good, Manny is everything that Bernard isn’t and is punished by Bernard relentlessly just for the crime of existing. They depend on each other for meaning as Fran, their oldest friend, depends on them for distraction.\n\nBlack Books is a haven of books, wine and conversation, the only threat to the group’s peace and prosperity is their own limitless stupidity."
+ },
+ "tv|Curb Your Enthusiasm|2000": {
+  "kind": "tv",
+  "tmdb": 4546,
+  "imdb": "tt0264235",
+  "name": "Curb Your Enthusiasm",
+  "year": 2000,
+  "poster": "/pjRRB1NCFJzCb0euvpia4rKDov1.jpg",
+  "overview": "The off-kilter, unscripted comic vision of Larry David, who plays himself in a parallel universe in which he can't seem to do anything right, and, by his standards, neither can anyone else."
+ },
+ "tv|The Office|2001": {
+  "kind": "tv",
+  "tmdb": 2996,
+  "imdb": "tt0290978",
+  "name": "The Office",
+  "year": 2001,
+  "poster": "/oX2JKE1RzAONMbYlujHx0hRAJo1.jpg",
+  "overview": "Nightmare boss. Tedious colleagues. Pointless tasks. Welcome to Wernham Hogg."
+ },
+ "tv|Arrested Development|2003": {
+  "kind": "tv",
+  "tmdb": 4589,
+  "imdb": "tt0367279",
+  "name": "Arrested Development",
+  "year": 2003,
+  "poster": "/p4r4RD7RsNcJVoz0H6z3dBoTBtW.jpg",
+  "overview": "The story of a wealthy family that lost everything, and the one son who had no choice but to keep them all together."
+ },
+ "tv|Extras|2005": {
+  "kind": "tv",
+  "tmdb": 2693,
+  "imdb": "tt0445114",
+  "name": "Extras",
+  "year": 2005,
+  "poster": "/oxiA2O4wRBCOzvfxYjNKZQuitQc.jpg",
+  "overview": "Andy Millman gave up his day job five years ago in the hope of achieving the big time, but he’s yet to land a speaking part, let alone saunter down the red carpet to pick up an Oscar. He remains optimistic however, as rubbing shoulders with the A-list on-set only serves to reinforce his belief that the big time is just a job or two away."
+ },
+ "tv|The IT Crowd|2006": {
+  "kind": "tv",
+  "tmdb": 2490,
+  "imdb": "tt0487831",
+  "name": "The IT Crowd",
+  "year": 2006,
+  "poster": "/qtxL0ZLAZN1nd0kOpcu8V32bsU4.jpg",
+  "overview": "The comedic misadventures of Roy, Moss, and their grifting supervisor Jen, a 'motley crew' of IT support workers at a large corporation headed by a hotheaded yuppie."
+ },
+ "tv|Veep|2012": {
+  "kind": "tv",
+  "tmdb": 2947,
+  "imdb": "tt1759761",
+  "name": "Veep",
+  "year": 2012,
+  "poster": "/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg",
+  "overview": "A look into American politics, revolving around former Senator Selina Meyer who finds being Vice President of the United States is nothing like she expected and everything everyone ever warned her about."
+ },
+ "tv|Toast of London|2012": {
+  "kind": "tv",
+  "tmdb": 61413,
+  "imdb": "tt2432604",
+  "name": "Toast of London",
+  "year": 2013,
+  "poster": "/gmcw8XDLWUA6Na6khKJdawhI41v.jpg",
+  "overview": "Steven Toast, an eccentric middle-aged actor with a chequered past, spends more time dealing with his problems off stage than performing on it."
+ },
+ "tv|Catastrophe|2015": {
+  "kind": "tv",
+  "tmdb": 61920,
+  "imdb": "tt4374208",
+  "name": "Catastrophe",
+  "year": 2015,
+  "poster": "/2saxUzvXv2b0FgjuzAqItH5bH0x.jpg",
+  "overview": "Rob Delaney and Sharon Horgan write and star in a comedy that follows an American man and an Irish woman who make a bloody mess as they struggle to fall in love in London."
+ },
+ "tv|Motherland|2016": {
+  "kind": "tv",
+  "tmdb": 67804,
+  "imdb": "tt6006350",
+  "name": "Motherland",
+  "year": 2017,
+  "poster": "/n7usotT9Vc3is9Hw3dLsnTzLDxP.jpg",
+  "overview": "Sitcom about navigating the trials and traumas of middle-class motherhood, looking at the competitive and unromantic side of parenting."
+ },
+ "tv|This Country|2017": {
+  "kind": "tv",
+  "tmdb": 70596,
+  "imdb": "tt6583806",
+  "name": "This Country",
+  "year": 2017,
+  "poster": "/iUjzx6qCPFBCoMA0YtEONew9NUE.jpg",
+  "overview": "The lives of cousins Kerry and Kurtan in the rural village of Cotswolds."
+ },
+ "tv|Derry Girls|2018": {
+  "kind": "tv",
+  "tmdb": 76148,
+  "imdb": "tt7120662",
+  "name": "Derry Girls",
+  "year": 2018,
+  "poster": "/ix9lphODnzRCAVG5F6w3jEyaGj1.jpg",
+  "overview": "Amidst the political conflict of 1990s Northern Ireland, five secondary school students square off with the universal challenges of being a teenager."
+ },
+ "tv|Hacks|2021": {
+  "kind": "tv",
+  "tmdb": 124101,
+  "imdb": "tt11815682",
+  "name": "Hacks",
+  "year": 2021,
+  "poster": "/ca5XiEFgyGsI38QT3wEKa1QVGX.jpg",
+  "overview": "Explore a dark mentorship that forms between Deborah Vance, a legendary Las Vegas comedian, and an entitled, outcast 25-year-old."
+ },
+ "movie|Eastern Promises|2007": {
+  "kind": "movie",
+  "tmdb": 2252,
+  "imdb": "tt0765443",
+  "name": "Eastern Promises",
+  "year": 2007,
+  "poster": "/nLwv1pxRCRZucQaqs6oPkq7HH3K.jpg",
+  "overview": "A Russian teenager living in London dies during childbirth but leaves clues in her diary that could tie her child to a rape involving a violent Russian mob family."
+ },
+ "movie|'71|2014": {
+  "kind": "movie",
+  "tmdb": 252178,
+  "imdb": "tt2614684",
+  "name": "'71",
+  "year": 2014,
+  "poster": "/2ZfUpDXEFQxEyXfzfxGFA9rcbP1.jpg",
+  "overview": "A young British soldier must find his way back to safety after his unit accidentally abandons him during a riot in the streets of Belfast."
+ },
+ "movie|Black Bag|2025": {
+  "kind": "movie",
+  "tmdb": 1233575,
+  "imdb": "tt30988739",
+  "name": "Black Bag",
+  "year": 2025,
+  "poster": "/hHPovtU4b96LHcoeEwRkGHI5btw.jpg",
+  "overview": "When intelligence agent Kathryn Woodhouse is suspected of betraying the nation, her husband – also a legendary agent – faces the ultimate test of whether to be loyal to his marriage, or his country."
+ },
+ "tv|Peaky Blinders|2013": {
+  "kind": "tv",
+  "tmdb": 60574,
+  "imdb": "tt2442560",
+  "name": "Peaky Blinders",
+  "year": 2013,
+  "poster": "/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+  "overview": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world."
+ },
+ "tv|Criminal: UK|2019": {
+  "kind": "tv",
+  "tmdb": 92926,
+  "imdb": "tt9348692",
+  "name": "Criminal: UK",
+  "year": 2019,
+  "poster": "/xkfYO8qOqeCdXoHQGIK0aPTXDE9.jpg",
+  "overview": "Within the walls of an interrogation room, London investigators question suspects accused of grievous crimes until the truth comes to light."
+ },
+ "tv|Time|2021": {
+  "kind": "tv",
+  "tmdb": 126116,
+  "imdb": "tt13138834",
+  "name": "Time",
+  "year": 2021,
+  "poster": "/ozngyBGF4uuxIrs1ZpE8rbPus8S.jpg",
+  "overview": "Guilt, violence and impossible choices – what does it take to survive?"
+ },
+ "tv|The Responder|2022": {
+  "kind": "tv",
+  "tmdb": 155346,
+  "imdb": "tt11899030",
+  "name": "The Responder",
+  "year": 2022,
+  "poster": "/mU51EB4OSEL7oxMIub1Rl7N0xFB.jpg",
+  "overview": "Under pressure, fraying at the edges. In relentless night-time Liverpool, copper Chris is paired with a rookie. Will they save or destroy each other?"
+ },
+ "tv|Blue Lights|2023": {
+  "kind": "tv",
+  "tmdb": 218344,
+  "imdb": "tt14466018",
+  "name": "Blue Lights",
+  "year": 2023,
+  "poster": "/e0dGmNA9Wory3p526RX6oTpMVbF.jpg",
+  "overview": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers."
+ },
+ "tv|Adolescence|2025": {
+  "kind": "tv",
+  "tmdb": 249042,
+  "imdb": "tt31806037",
+  "name": "Adolescence",
+  "year": 2025,
+  "poster": "/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
+  "overview": "When a 13-year-old is accused of the murder of a classmate, his family, the psychological expert and the detective in charge are all left asking: what really happened?"
  }
 }

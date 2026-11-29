@@ -11,7 +11,7 @@
    "why": "With David Attenborough",
    "ratings": "IMDb 8.0",
    "imdbRating": 8.0,
-   "score": 3.92
+   "score": 3.93
   },
   {
    "imdb": "tt15181326",
@@ -23,7 +23,7 @@
    "why": "Because you loved Fargo",
    "ratings": "IMDb 6.4 · RT 92% · MC 67",
    "imdbRating": 6.4,
-   "score": 3.15
+   "score": 3.17
   },
   {
    "imdb": "tt29714073",
@@ -35,7 +35,7 @@
    "why": "For your taste in dark comedy and thriller",
    "ratings": "IMDb 6.7 · RT 84% · MC 63",
    "imdbRating": 6.7,
-   "score": 3.0
+   "score": 3.03
   },
   {
    "imdb": "tt1341338",
@@ -47,7 +47,19 @@
    "why": "Because you loved Coherence",
    "ratings": "IMDb 7.0 · RT 82% · MC 66",
    "imdbRating": 7.0,
-   "score": 2.71
+   "score": 2.72
+  },
+  {
+   "imdb": "tt35766629",
+   "tmdb": 1435092,
+   "name": "Goodbye June",
+   "year": "2025",
+   "poster": "/ygsMOnttVCekvJZgvmnvaemxPHA.jpg",
+   "overview": "Four siblings' lives change drastically when their ailing mother takes a turn for the worse over the holiday season.",
+   "why": "Because you loved The Royal Tenenbaums",
+   "ratings": "IMDb 6.7 · RT 65% · MC 54",
+   "imdbRating": 6.7,
+   "score": 2.62
   },
   {
    "imdb": "tt9213874",
@@ -59,7 +71,19 @@
    "why": "For your taste in dark comedy and psychological thriller",
    "ratings": "IMDb 6.2 · RT 89%",
    "imdbRating": 6.2,
-   "score": 2.47
+   "score": 2.49
+  },
+  {
+   "imdb": "tt32141377",
+   "tmdb": 1272837,
+   "name": "28 Years Later: The Bone Temple",
+   "year": "2026",
+   "poster": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
+   "overview": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape.",
+   "why": "For your taste in thriller and horror",
+   "ratings": "IMDb 7.2 · RT 91% · MC 81",
+   "imdbRating": 7.2,
+   "score": 2.49
   },
   {
    "imdb": "tt31189315",
@@ -74,18 +98,6 @@
    "score": 2.45
   },
   {
-   "imdb": "tt32141377",
-   "tmdb": 1272837,
-   "name": "28 Years Later: The Bone Temple",
-   "year": "2026",
-   "poster": "/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
-   "overview": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape.",
-   "why": "For your taste in thriller and horror",
-   "ratings": "IMDb 7.2 · RT 91% · MC 81",
-   "imdbRating": 7.2,
-   "score": 2.4
-  },
-  {
    "imdb": "tt32565993",
    "tmdb": 1301421,
    "name": "The Sheep Detectives",
@@ -95,7 +107,7 @@
    "why": "For your taste in mystery and comedy",
    "ratings": "IMDb 7.3 · RT 95% · MC 72",
    "imdbRating": 7.3,
-   "score": 2.3
+   "score": 2.32
   },
   {
    "imdb": "tt12042730",
@@ -107,7 +119,7 @@
    "why": "Because you liked Interstellar",
    "ratings": "IMDb 8.2 · RT 95% · MC 77",
    "imdbRating": 8.2,
-   "score": 2.24
+   "score": 2.25
   },
   {
    "imdb": "tt32572716",
@@ -116,9 +128,21 @@
    "year": "2026",
    "poster": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
    "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in true crime and murder investigation",
+   "why": "For your taste in murder investigation and true crime",
    "ratings": "IMDb 6.6 · RT 80%",
    "imdbRating": 6.6,
+   "score": 2.15
+  },
+  {
+   "imdb": "tt32252801",
+   "tmdb": 1184941,
+   "name": "Blue Heron",
+   "year": "2026",
+   "poster": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
+   "overview": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
+   "why": "Because you liked Aftersun",
+   "ratings": "IMDb 7.1 · RT 97% · MC 92",
+   "imdbRating": 7.1,
    "score": 2.14
   },
   {
@@ -131,19 +155,7 @@
    "why": "For your taste in serial killer and horror",
    "ratings": "IMDb 6.4 · RT 94% · MC 89",
    "imdbRating": 6.4,
-   "score": 2.11
-  },
-  {
-   "imdb": "tt32252801",
-   "tmdb": 1184941,
-   "name": "Blue Heron",
-   "year": "2026",
-   "poster": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
-   "overview": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
-   "why": "Because you liked Aftersun",
-   "ratings": "IMDb 7.1 · RT 97% · MC 92",
-   "imdbRating": 7.1,
-   "score": 2.01
+   "score": 2.12
   },
   {
    "imdb": "tt31195136",
@@ -155,7 +167,7 @@
    "why": "Because you loved Fargo",
    "ratings": "IMDb 6.3 · RT 78% · MC 63",
    "imdbRating": 6.3,
-   "score": 2.0
+   "score": 2.01
   },
   {
    "imdb": "tt35237771",
@@ -167,7 +179,7 @@
    "why": "Because you liked My Octopus Teacher",
    "ratings": "IMDb 7.0 · RT 98% · MC 79",
    "imdbRating": 7.0,
-   "score": 2.0
+   "score": 2.01
   },
   {
    "imdb": "tt32430579",
@@ -179,7 +191,7 @@
    "why": "For your taste in thriller and crime",
    "ratings": "IMDb 6.8 · RT 88% · MC 68",
    "imdbRating": 6.8,
-   "score": 1.98
+   "score": 1.99
   },
   {
    "imdb": "tt35672862",
@@ -203,7 +215,7 @@
    "why": "For your taste in time travel and thriller",
    "ratings": "IMDb 6.1 · RT 86% · MC 69",
    "imdbRating": 6.1,
-   "score": 1.94
+   "score": 1.95
   },
   {
    "imdb": "tt40792117",
@@ -215,7 +227,7 @@
    "why": "For your taste in true crime and documentary",
    "ratings": "IMDb 6.5 · RT 76%",
    "imdbRating": 6.5,
-   "score": 1.91
+   "score": 1.92
   },
   {
    "imdb": "tt15574124",
@@ -227,7 +239,7 @@
    "why": "For your taste in crime and drama",
    "ratings": "IMDb 6.5 · RT 90% · MC 59",
    "imdbRating": 6.5,
-   "score": 1.89
+   "score": 1.9
   },
   {
    "imdb": "tt33978029",
@@ -239,31 +251,7 @@
    "why": "For your taste in dark comedy and horror",
    "ratings": "IMDb 6.5 · RT 75% · MC 58",
    "imdbRating": 6.5,
-   "score": 1.84
-  },
-  {
-   "imdb": "tt45368240",
-   "tmdb": 1765072,
-   "name": "You Can See Everything",
-   "year": "2026",
-   "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-   "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-   "why": "For your taste in documentary",
-   "ratings": "IMDb 8.9 · RT 97% · MC 97",
-   "imdbRating": 8.9,
-   "score": 1.84
-  },
-  {
-   "imdb": "tt42863533",
-   "tmdb": 1699155,
-   "name": "Maternal Instinct",
-   "year": "2026",
-   "poster": "/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
-   "overview": "Police pull over a woman who claims she just gave birth. But the baby — and the blood — aren't hers. Twisted lies unravel in this true-crime documentary.",
-   "why": "Because you loved The Imposter",
-   "ratings": "IMDb 7.2 · RT 92%",
-   "imdbRating": 7.2,
-   "score": 1.83
+   "score": 1.86
   },
   {
    "imdb": "tt14173636",
@@ -275,7 +263,31 @@
    "why": "For your taste in dark comedy and drama",
    "ratings": "IMDb 7.4 · RT 95% · MC 82",
    "imdbRating": 7.4,
-   "score": 1.82
+   "score": 1.85
+  },
+  {
+   "imdb": "tt45368240",
+   "tmdb": 1765072,
+   "name": "You Can See Everything",
+   "year": "2026",
+   "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "why": "For your taste in documentary",
+   "ratings": "IMDb 8.9 · RT 97% · MC 97",
+   "imdbRating": 8.9,
+   "score": 1.85
+  },
+  {
+   "imdb": "tt42863533",
+   "tmdb": 1699155,
+   "name": "Maternal Instinct",
+   "year": "2026",
+   "poster": "/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
+   "overview": "Police pull over a woman who claims she just gave birth. But the baby — and the blood — aren't hers. Twisted lies unravel in this true-crime documentary.",
+   "why": "Because you loved The Imposter",
+   "ratings": "IMDb 7.2 · RT 92%",
+   "imdbRating": 7.2,
+   "score": 1.84
   },
   {
    "imdb": "tt27543632",
@@ -287,7 +299,19 @@
    "why": "For your taste in psychological thriller and mystery",
    "ratings": "IMDb 6.7 · RT 74% · MC 65",
    "imdbRating": 6.7,
-   "score": 1.78
+   "score": 1.82
+  },
+  {
+   "imdb": "tt37287335",
+   "tmdb": 1339713,
+   "name": "Obsession",
+   "year": "2026",
+   "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+   "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+   "why": "For your taste in absurdism and thriller",
+   "ratings": "IMDb 7.8 · RT 93% · MC 77",
+   "imdbRating": 7.8,
+   "score": 1.81
   },
   {
    "imdb": "tt33764258",
@@ -299,31 +323,7 @@
    "why": "For your taste in action and adventure",
    "ratings": "IMDb 8.3 · RT 94% · MC 88",
    "imdbRating": 8.3,
-   "score": 1.75
-  },
-  {
-   "imdb": "tt32547691",
-   "tmdb": 1318413,
-   "name": "Pressure",
-   "year": "2026",
-   "poster": "/gFjEggtrejCN79r6SXRjM269OtG.jpg",
-   "overview": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
-   "why": "For your taste in thriller and history",
-   "ratings": "IMDb 7.3 · RT 89% · MC 69",
-   "imdbRating": 7.3,
-   "score": 1.66
-  },
-  {
-   "imdb": "tt32358390",
-   "tmdb": 1290418,
-   "name": "The Cycle",
-   "year": "2026",
-   "poster": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-   "overview": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
-   "why": "For your taste in thriller and horror",
-   "ratings": "IMDb 6.3 · RT 96% · MC 59",
-   "imdbRating": 6.3,
-   "score": 1.65
+   "score": 1.76
   },
   {
    "imdb": "tt39150234",
@@ -335,7 +335,31 @@
    "why": "For your taste in comedy and documentary",
    "ratings": "IMDb 7.3 · RT 95% · MC 82",
    "imdbRating": 7.3,
-   "score": 1.64
+   "score": 1.7
+  },
+  {
+   "imdb": "tt32547691",
+   "tmdb": 1318413,
+   "name": "Pressure",
+   "year": "2026",
+   "poster": "/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+   "overview": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+   "why": "For your taste in thriller and history",
+   "ratings": "IMDb 7.3 · RT 89% · MC 69",
+   "imdbRating": 7.3,
+   "score": 1.67
+  },
+  {
+   "imdb": "tt32358390",
+   "tmdb": 1290418,
+   "name": "The Cycle",
+   "year": "2026",
+   "poster": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
+   "overview": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
+   "why": "For your taste in thriller and horror",
+   "ratings": "IMDb 6.3 · RT 96% · MC 59",
+   "imdbRating": 6.3,
+   "score": 1.66
   },
   {
    "imdb": "tt35538033",
@@ -359,7 +383,7 @@
    "why": "Because you liked American Murder: The Family Next Door",
    "ratings": "IMDb 6.6 · RT 100%",
    "imdbRating": 6.6,
-   "score": 1.53
+   "score": 1.54
   },
   {
    "imdb": "tt32368068",
@@ -374,18 +398,6 @@
    "score": 1.53
   },
   {
-   "imdb": "tt36590417",
-   "tmdb": 1504358,
-   "name": "Don't Say Good Luck",
-   "year": "2026",
-   "poster": "/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
-   "overview": "Sophie Birenbaum is ready for the spotlight as the lead in her high school musical—until she's suddenly facing more drama at home than on the stage.",
-   "why": "Because you liked Lady Bird",
-   "ratings": "IMDb 6.8 · RT 93% · MC 73",
-   "imdbRating": 6.8,
-   "score": 1.45
-  },
-  {
    "imdb": "tt33071426",
    "tmdb": 1325734,
    "name": "The Drama",
@@ -395,31 +407,19 @@
    "why": "For your taste in dark comedy and drama",
    "ratings": "IMDb 7.1 · RT 76% · MC 59",
    "imdbRating": 7.1,
-   "score": 1.44
+   "score": 1.47
   },
   {
-   "imdb": "tt37287335",
-   "tmdb": 1339713,
-   "name": "Obsession",
+   "imdb": "tt36590417",
+   "tmdb": 1504358,
+   "name": "Don't Say Good Luck",
    "year": "2026",
-   "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-   "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-   "why": "For your taste in thriller and horror",
-   "ratings": "IMDb 7.8 · RT 93% · MC 77",
-   "imdbRating": 7.8,
-   "score": 1.4
-  },
-  {
-   "imdb": "tt26657236",
-   "tmdb": 1083381,
-   "name": "Backrooms",
-   "year": "2026",
-   "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-   "overview": "A strange doorway appears in the basement of a furniture showroom.",
-   "why": "For your taste in horror and science fiction",
-   "ratings": "IMDb 6.7 · RT 85% · MC 76",
-   "imdbRating": 6.7,
-   "score": 1.38
+   "poster": "/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
+   "overview": "Sophie Birenbaum is ready for the spotlight as the lead in her high school musical—until she's suddenly facing more drama at home than on the stage.",
+   "why": "Because you liked Lady Bird",
+   "ratings": "IMDb 6.8 · RT 93% · MC 73",
+   "imdbRating": 6.8,
+   "score": 1.47
   }
  ],
  "tv": [
@@ -433,7 +433,7 @@
    "why": "Because you loved Tiger King",
    "ratings": "IMDb 7.1 · RT 75%",
    "imdbRating": 7.1,
-   "score": 3.37
+   "score": 3.38
   },
   {
    "imdb": "tt36303968",
@@ -445,7 +445,7 @@
    "why": "Because you loved MINDHUNTER",
    "ratings": "IMDb 7.8 · RT 99% · MC 81",
    "imdbRating": 7.8,
-   "score": 3.33
+   "score": 3.34
   },
   {
    "imdb": "tt26598805",
@@ -457,7 +457,7 @@
    "why": "Because you loved Fargo",
    "ratings": "IMDb 7.4 · RT 84% · MC 70",
    "imdbRating": 7.4,
-   "score": 2.97
+   "score": 2.98
   },
   {
    "imdb": "tt31510819",
@@ -469,19 +469,7 @@
    "why": "New episodes. Because you loved The Sopranos",
    "ratings": "IMDb 8.4 · RT 83% · MC 65",
    "imdbRating": 8.4,
-   "score": 2.9
-  },
-  {
-   "imdb": "tt0118401",
-   "tmdb": 764,
-   "name": "Midsomer Murders",
-   "year": "1997",
-   "poster": "/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
-   "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
-   "why": "New episodes. For your taste in murder investigation and crime",
-   "ratings": "IMDb 7.9",
-   "imdbRating": 7.9,
-   "score": 2.78
+   "score": 2.92
   },
   {
    "imdb": "tt13210838",
@@ -493,7 +481,19 @@
    "why": "New episodes. For your taste in dark comedy and crime",
    "ratings": "IMDb 8.1 · RT 81% · MC 67",
    "imdbRating": 8.1,
-   "score": 2.75
+   "score": 2.79
+  },
+  {
+   "imdb": "tt0118401",
+   "tmdb": 764,
+   "name": "Midsomer Murders",
+   "year": "1997",
+   "poster": "/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+   "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
+   "why": "New episodes. For your taste in murder investigation and crime",
+   "ratings": "IMDb 7.9",
+   "imdbRating": 7.9,
+   "score": 2.79
   },
   {
    "imdb": "tt39980704",
@@ -505,7 +505,7 @@
    "why": "Because you liked Dark",
    "ratings": "IMDb 6.6 · RT 75% · MC 64",
    "imdbRating": 6.6,
-   "score": 2.67
+   "score": 2.68
   },
   {
    "imdb": "tt36458668",
@@ -517,7 +517,7 @@
    "why": "For your taste in dark comedy and mystery",
    "ratings": "IMDb 6.9 · RT 100%",
    "imdbRating": 6.9,
-   "score": 2.65
+   "score": 2.67
   },
   {
    "imdb": "tt9813792",
@@ -526,10 +526,10 @@
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked Dark",
+   "why": "New episodes. Because you liked The Leftovers",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
-   "score": 2.62
+   "score": 2.64
   },
   {
    "imdb": "tt43717420",
@@ -541,7 +541,7 @@
    "why": "Because you liked Severance",
    "ratings": "IMDb 8.0 · RT 96%",
    "imdbRating": 8.0,
-   "score": 2.53
+   "score": 2.54
   },
   {
    "imdb": "tt2396135",
@@ -553,7 +553,7 @@
    "why": "New episodes. For your taste in murder investigation and crime",
    "ratings": "IMDb 8.3 · MC 70",
    "imdbRating": 8.3,
-   "score": 2.47
+   "score": 2.49
   },
   {
    "imdb": "tt1844624",
@@ -565,7 +565,7 @@
    "why": "New episodes. For your taste in anthology and serial killer",
    "ratings": "IMDb 7.9 · RT 75% · MC 65",
    "imdbRating": 7.9,
-   "score": 2.43
+   "score": 2.44
   },
   {
    "imdb": "tt31438328",
@@ -577,7 +577,7 @@
    "why": "New episodes. Because you liked Line of Duty",
    "ratings": "IMDb 7.8 · RT 93% · MC 74",
    "imdbRating": 7.8,
-   "score": 2.39
+   "score": 2.41
   },
   {
    "imdb": "tt38336631",
@@ -589,7 +589,7 @@
    "why": "For your taste in detective and crime",
    "ratings": "IMDb 7.1",
    "imdbRating": 7.1,
-   "score": 2.36
+   "score": 2.37
   },
   {
    "imdb": "tt0862614",
@@ -601,7 +601,7 @@
    "why": "New episodes. Because you loved Fleabag",
    "ratings": "IMDb 7.6",
    "imdbRating": 7.6,
-   "score": 2.34
+   "score": 2.36
   },
   {
    "imdb": "tt27995113",
@@ -613,7 +613,7 @@
    "why": "New episodes. For your taste in crime and mystery",
    "ratings": "IMDb 7.2 · RT 94% · MC 80",
    "imdbRating": 7.2,
-   "score": 2.33
+   "score": 2.35
   },
   {
    "imdb": "tt27846061",
@@ -625,7 +625,19 @@
    "why": "New episodes. For your taste in crime and mystery",
    "ratings": "IMDb 8.1 · RT 95% · MC 80",
    "imdbRating": 8.1,
-   "score": 2.29
+   "score": 2.31
+  },
+  {
+   "imdb": "tt32409123",
+   "tmdb": 254897,
+   "name": "Death Valley",
+   "year": "2025",
+   "poster": "/vFRBR439sIshJenXDM0TqxyULyl.jpg",
+   "overview": "Thrown together by the murder of John's neighbour, John and Janie are an odd, yet hilarious duo with opposing instincts. Every week, they get to the bottom of gripping murders, with various stunning Welsh locations providing a backdrop to their investigations.",
+   "why": "New episodes. For your taste in detective and mystery",
+   "ratings": "IMDb 7.1 · RT 77% · MC 64",
+   "imdbRating": 7.1,
+   "score": 2.3
   },
   {
    "imdb": "tt9165134",
@@ -637,6 +649,42 @@
    "why": "New episodes. For your taste in anthology and drama",
    "ratings": "IMDb 7.2 · RT 91%",
    "imdbRating": 7.2,
+   "score": 2.27
+  },
+  {
+   "imdb": "tt31842126",
+   "tmdb": 249565,
+   "name": "The Good Daughter",
+   "year": "2026",
+   "poster": "/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
+   "overview": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she’s forced to confront her own demons as the case twists through one shocking revelation after another. In the end, both she and Samantha find themselves wondering if the price of being the good daughter was worth it after all.",
+   "why": "For your taste in psychological thriller and crime",
+   "ratings": "IMDb 7.7 · RT 80% · MC 64",
+   "imdbRating": 7.7,
+   "score": 2.26
+  },
+  {
+   "imdb": "tt47021035",
+   "tmdb": 335981,
+   "name": "Cunk on Cinema",
+   "year": "2026",
+   "poster": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
+   "overview": "Philomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of AI holds. Cunk will attempt to demystify it all while sitting in lumpy seats with stale popcorn, asking herself where did cinema come from? And why? What does it want? And why can't it tell us?",
+   "why": "For your taste in deadpan and comedy",
+   "ratings": "IMDb 7.4 · RT 88% · MC 69",
+   "imdbRating": 7.4,
+   "score": 2.26
+  },
+  {
+   "imdb": "tt5622316",
+   "tmdb": 85077,
+   "name": "The Chosen",
+   "year": "2019",
+   "poster": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+   "overview": "The life of Christ through the eyes of those who encountered him.",
+   "why": "New episodes. For your taste in drama and family",
+   "ratings": "IMDb 9.1",
+   "imdbRating": 9.1,
    "score": 2.25
   },
   {
@@ -649,31 +697,7 @@
    "why": "New episodes. For your taste in detective and crime",
    "ratings": "IMDb 6.8 · RT 88% · MC 71",
    "imdbRating": 6.8,
-   "score": 2.19
-  },
-  {
-   "imdb": "tt5622316",
-   "tmdb": 85077,
-   "name": "The Chosen",
-   "year": "2019",
-   "poster": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-   "overview": "The life of Christ through the eyes of those who encountered him.",
-   "why": "New episodes. For your taste in drama and family",
-   "ratings": "IMDb 9.1",
-   "imdbRating": 9.1,
-   "score": 2.15
-  },
-  {
-   "imdb": "tt31842126",
-   "tmdb": 249565,
-   "name": "The Good Daughter",
-   "year": "2026",
-   "poster": "/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
-   "overview": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she’s forced to confront her own demons as the case twists through one shocking revelation after another. In the end, both she and Samantha find themselves wondering if the price of being the good daughter was worth it after all.",
-   "why": "For your taste in psychological thriller and crime",
-   "ratings": "IMDb 7.7 · RT 80% · MC 64",
-   "imdbRating": 7.7,
-   "score": 2.14
+   "score": 2.2
   },
   {
    "imdb": "tt33043892",
@@ -685,19 +709,7 @@
    "why": "New episodes. For your taste in serial killer and crime",
    "ratings": "IMDb 9.0 · RT 90% · MC 67",
    "imdbRating": 9.0,
-   "score": 2.14
-  },
-  {
-   "imdb": "tt32409123",
-   "tmdb": 254897,
-   "name": "Death Valley",
-   "year": "2025",
-   "poster": "/vFRBR439sIshJenXDM0TqxyULyl.jpg",
-   "overview": "Thrown together by the murder of John's neighbour, John and Janie are an odd, yet hilarious duo with opposing instincts. Every week, they get to the bottom of gripping murders, with various stunning Welsh locations providing a backdrop to their investigations.",
-   "why": "New episodes. For your taste in detective and mystery",
-   "ratings": "IMDb 7.1 · RT 77% · MC 64",
-   "imdbRating": 7.1,
-   "score": 2.12
+   "score": 2.15
   },
   {
    "imdb": "tt13138834",
@@ -709,7 +721,7 @@
    "why": "New episodes. For your taste in crime and drama",
    "ratings": "IMDb 8.2 · RT 97% · MC 83",
    "imdbRating": 8.2,
-   "score": 2.11
+   "score": 2.12
   },
   {
    "imdb": "tt21088136",
@@ -721,7 +733,7 @@
    "why": "New episodes. For your taste in detective and crime",
    "ratings": "IMDb 7.1 · RT 91% · MC 74",
    "imdbRating": 7.1,
-   "score": 2.07
+   "score": 2.09
   },
   {
    "imdb": "tt32066226",
@@ -733,7 +745,7 @@
    "why": "New episodes. For your taste in whodunit and crime",
    "ratings": "IMDb 6.9 · RT 100% · MC 78",
    "imdbRating": 6.9,
-   "score": 2.07
+   "score": 2.09
   },
   {
    "imdb": "tt31289994",
@@ -745,7 +757,7 @@
    "why": "New episodes. For your taste in dark comedy and crime",
    "ratings": "IMDb 7.3 · RT 99% · MC 87",
    "imdbRating": 7.3,
-   "score": 2.04
+   "score": 2.08
   },
   {
    "imdb": "tt34675596",
@@ -757,7 +769,7 @@
    "why": "For your taste in psychological thriller and crime",
    "ratings": "IMDb 6.7 · RT 74% · MC 68",
    "imdbRating": 6.7,
-   "score": 2.0
+   "score": 2.03
   },
   {
    "imdb": "tt11218290",
@@ -769,7 +781,7 @@
    "why": "New episodes. For your taste in dark comedy and drama",
    "ratings": "IMDb 7.2 · RT 88% · MC 69",
    "imdbRating": 7.2,
-   "score": 1.99
+   "score": 2.02
   },
   {
    "imdb": "tt11041332",
@@ -781,7 +793,7 @@
    "why": "New episodes. For your taste in psychological thriller and mystery",
    "ratings": "IMDb 7.7 · RT 90% · MC 73",
    "imdbRating": 7.7,
-   "score": 1.99
+   "score": 2.0
   },
   {
    "imdb": "tt35934755",
@@ -793,6 +805,18 @@
    "why": "For your taste in mystery and drama",
    "ratings": "IMDb 6.2 · RT 87% · MC 70",
    "imdbRating": 6.2,
+   "score": 1.95
+  },
+  {
+   "imdb": "tt35949226",
+   "tmdb": 285418,
+   "name": "Youth",
+   "year": "2026",
+   "poster": "/bk1zbzbu0xaYQuIANv4Pe8HHyAY.jpg",
+   "overview": "A 50-year-old divorcee searches for sex and love whilst juggling caring for her ailing parents and parenting her should-be grown up son.",
+   "why": "For your taste in comedy and drama",
+   "ratings": "IMDb 6.8 · RT 94% · MC 82",
+   "imdbRating": 6.8,
    "score": 1.93
   },
   {
@@ -805,43 +829,19 @@
    "why": "New episodes. For your taste in crime and drama",
    "ratings": "IMDb 7.4 · RT 66% · MC 73",
    "imdbRating": 7.4,
-   "score": 1.9
+   "score": 1.92
   },
   {
-   "imdb": "tt35949226",
-   "tmdb": 285418,
-   "name": "Youth",
-   "year": "2026",
-   "poster": "/bk1zbzbu0xaYQuIANv4Pe8HHyAY.jpg",
-   "overview": "A 50-year-old divorcee searches for sex and love whilst juggling caring for her ailing parents and parenting her should-be grown up son.",
-   "why": "For your taste in drama and comedy",
-   "ratings": "IMDb 6.8 · RT 94% · MC 82",
-   "imdbRating": 6.8,
-   "score": 1.87
-  },
-  {
-   "imdb": "tt47021035",
-   "tmdb": 335981,
-   "name": "Cunk on Cinema",
-   "year": "2026",
-   "poster": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
-   "overview": "Philomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of AI holds. Cunk will attempt to demystify it all while sitting in lumpy seats with stale popcorn, asking herself where did cinema come from? And why? What does it want? And why can't it tell us?",
-   "why": "For your taste in comedy and documentary",
-   "ratings": "IMDb 7.4 · RT 88% · MC 69",
+   "imdb": "tt16418808",
+   "tmdb": 203744,
+   "name": "Sugar",
+   "year": "2024",
+   "poster": "/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
+   "overview": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
+   "why": "New episodes. For your taste in mystery and drama",
+   "ratings": "IMDb 7.4 · RT 89% · MC 69",
    "imdbRating": 7.4,
-   "score": 1.84
-  },
-  {
-   "imdb": "tt33332385",
-   "tmdb": 270476,
-   "name": "Widow's Bay",
-   "year": "2026",
-   "poster": "/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
-   "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
-   "why": "New episodes. For your taste in folk horror and mystery",
-   "ratings": "IMDb 8.1 · MC 78",
-   "imdbRating": 8.1,
-   "score": 1.83
+   "score": 1.88
   }
  ]
 }

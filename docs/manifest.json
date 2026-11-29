@@ -26,6 +26,16 @@
   },
   {
    "type": "movie",
+   "id": "modern",
+   "name": "Modern Greats"
+  },
+  {
+   "type": "movie",
+   "id": "twists",
+   "name": "Twists & Turns"
+  },
+  {
+   "type": "movie",
    "id": "nhu",
    "name": "Natural History Unit"
   },

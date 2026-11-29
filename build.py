@@ -191,6 +191,19 @@ def features(d):
     return f, names
 
 
+def taste(d, W):
+    """How well a title fits the learned profile (roughly -2 to +3)."""
+    fs, _ = features(d)
+    tot = sum(PW[f.split(":")[0]] * W[f] for f in fs if f in W)
+    return tot / math.sqrt(max(4, len(fs)))
+
+
+def acclaim(d):
+    """TMDB rating pulled toward 6.8 until it has plenty of votes."""
+    v, n = d.get("vote_average") or 0, d.get("vote_count") or 0
+    return (v * n + 6.8 * 300) / (n + 300)
+
+
 def excluded(d, kind):
     if kind == "tv" and any(g["id"] in C.EXCLUDE_TV_GENRES for g in d.get("genres", [])):
         return True
@@ -264,6 +277,7 @@ def step_profile():
 # ---------------------------------------------------------------- step: curated
 def step_curated():
     print("Resolving channels…")
+    W = read_json(os.path.join(DATA, "profile.json"), {}).get("weights", {})
     out, missing = {}, []
     for ch in C.CHANNELS:
         out[ch["id"]] = {}
@@ -272,7 +286,9 @@ def step_curated():
             for title, year in ch.get(kind, []):
                 it = resolve(title, year, [kind])
                 if it and it.get("imdb"):
-                    items.append(it)
+                    d = details(kind, it["tmdb"], max_age_days=60)
+                    rank = round(taste(d, W) + 1.2 * (acclaim(d) - 6.8), 3) if d else 0
+                    items.append(dict(it, rank=rank))
                 else:
                     missing.append(f"{ch['name']}: {title} ({year})")
             out[ch["id"]][kind] = items
@@ -494,7 +510,8 @@ def step_site():
             items = [i for i in cur.get(ch["id"], {}).get(kind, []) if rating_of.get(i["imdb"]) != "dislike"]
             if not items:
                 continue
-            items.sort(key=lambda i: i["imdb"] in rating_of)  # unseen first, stable within groups
+            # Unseen first, then best fit for this viewer plus acclaim (not by year).
+            items.sort(key=lambda i: (i["imdb"] in rating_of, -i.get("rank", 0)))
             emit(ch["id"], kind, ch["name"], [meta(i, kind) for i in items])
     manifest = {
         "id": "personal.taste.catalogs",
