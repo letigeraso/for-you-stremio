@@ -4436,5 +4436,59 @@
   "year": 2025,
   "poster": "/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
   "overview": "When a 13-year-old is accused of the murder of a classmate, his family, the psychological expert and the detective in charge are all left asking: what really happened?"
+ },
+ "movie|The Game|1997": {
+  "kind": "movie",
+  "tmdb": 2649,
+  "imdb": "tt0119174",
+  "name": "The Game",
+  "year": 1997,
+  "poster": "/eRInC7NTiDkt6dnm7Ryzu4hQZEs.jpg",
+  "overview": "In honor of his birthday, San Francisco banker Nicholas Van Orton, a financial genius and a cold-hearted loner, receives an unusual present from his younger brother, Conrad: a gift certificate to play a unique kind of game. In nary a nanosecond, Nicholas finds himself consumed by a dangerous set of ever-changing rules, unable to distinguish where the charade ends and reality begins."
+ },
+ "movie|Fight Club|1999": {
+  "kind": "movie",
+  "tmdb": 550,
+  "imdb": "tt0137523",
+  "name": "Fight Club",
+  "year": 1999,
+  "poster": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+  "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion."
+ },
+ "movie|The Social Network|2010": {
+  "kind": "movie",
+  "tmdb": 37799,
+  "imdb": "tt1285016",
+  "name": "The Social Network",
+  "year": 2010,
+  "poster": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+  "overview": "In 2003, Harvard undergrad and computer programmer Mark Zuckerberg begins work on a new concept that eventually turns into the global social network known as Facebook. Six years later, Mark is one of the youngest billionaires ever, but his unprecedented success leads to both personal and legal complications when he ends up on the receiving end of two lawsuits, one involving his former friend."
+ },
+ "movie|The Girl with the Dragon Tattoo|2011": {
+  "kind": "movie",
+  "tmdb": 65754,
+  "imdb": "tt1568346",
+  "name": "The Girl with the Dragon Tattoo",
+  "year": 2011,
+  "poster": "/8bokS83zGdhaXgN9tjidUKmAftW.jpg",
+  "overview": "Disgraced journalist Mikael Blomkvist investigates the disappearance of a weary patriarch's niece from 40 years ago. He is aided by the pierced, tattooed, punk computer hacker named Lisbeth Salander. As they work together in the investigation, Blomkvist and Salander uncover immense corruption beyond anything they have ever imagined."
+ },
+ "movie|Panic Room|2002": {
+  "kind": "movie",
+  "tmdb": 4547,
+  "imdb": "tt0258000",
+  "name": "Panic Room",
+  "year": 2002,
+  "poster": "/hANYbvfwxmkC9E4yY6YyJxYxlSJ.jpg",
+  "overview": "Trapped in their New York brownstone's panic room, a hidden chamber built as a sanctuary in the event of break-ins, newly divorced Meg Altman and her young daughter Sarah play a deadly game of cat-and-mouse with three intruders - Burnham, Raoul and Junior - during a brutal home invasion. But the room itself is the focal point because what the intruders really want is inside it."
+ },
+ "movie|The Killer|2023": {
+  "kind": "movie",
+  "tmdb": 800158,
+  "imdb": "tt1136617",
+  "name": "The Killer",
+  "year": 2023,
+  "poster": "/e7Jvsry47JJQruuezjU2X1Z6J77.jpg",
+  "overview": "After a fateful miss, an assassin battles his employers, and himself, on an international manhunt he insists isn't personal."
  }
 }

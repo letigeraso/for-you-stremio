@@ -26,6 +26,16 @@
   },
   {
    "type": "movie",
+   "id": "favourites",
+   "name": "Your Favourites"
+  },
+  {
+   "type": "series",
+   "id": "favourites",
+   "name": "Your Favourites"
+  },
+  {
+   "type": "movie",
    "id": "modern",
    "name": "Modern Greats"
   },

@@ -156,7 +156,7 @@ def save_resolved():
 
 # ---------------------------------------------------------------- features
 PW = {"g": 0.5, "k": 1.0, "p": 1.3, "c": 0.5, "l": 0.5, "n": 0.7, "co": 0.9}
-WEIGHT = {"love": 2.0, "like": 1.0, "dislike": -1.5}
+WEIGHT = {"fave": 3.0, "love": 2.0, "like": 1.0, "dislike": -1.5}
 
 
 def features(d):
@@ -231,22 +231,30 @@ def step_profile():
     for kind, title, year, rating in C.STATED:
         rows.append((title, year, [kind], rating))
 
-    sums, counts, names, rated, missing = {}, {}, {}, [], []
+    # One rating per title: a stated rating overrides the calibrator's (stated rows come last).
+    chosen = {}
+    missing = []
     for title, year, kinds, rating in rows:
         it = resolve(title, year, kinds)
         if not it:
             missing.append(f"{title} ({year})")
             continue
+        chosen[(it["kind"], it["tmdb"])] = (it, rating)
+
+    sums, counts, names, rated = {}, {}, {}, []
+    for it, rating in chosen.values():
         d = details(it["kind"], it["tmdb"], max_age_days=60)
         if not d:
-            missing.append(f"{title} ({year})")
+            missing.append(it["name"])
             continue
         fs, nm = features(d)
         names.update(nm)
         for f in fs:
             sums[f] = sums.get(f, 0) + WEIGHT[rating]
             counts[f] = counts.get(f, 0) + 1
-        rated.append({"kind": it["kind"], "tmdb": it["tmdb"], "imdb": it["imdb"], "name": it["name"], "rating": rating})
+        rated.append({"kind": it["kind"], "tmdb": it["tmdb"], "imdb": it["imdb"], "name": it["name"], "rating": rating,
+                      "year": it.get("year"), "poster": it.get("poster"), "overview": it.get("overview", ""),
+                      "rank": round(acclaim(d), 2)})
     weights = {f: round(sums[f] / (counts[f] + 2), 3) for f in sums}
     # Resolve stated affinities to TMDB ids.
     boost_people = {}
@@ -351,7 +359,7 @@ def step_fresh():
             if src:
                 c.add(src)
         # 1) Recommendations from what they loved or liked.
-        seeds = [r for r in prof["rated"] if r["kind"] == kind and r["rating"] in ("love", "like")]
+        seeds = [r for r in prof["rated"] if r["kind"] == kind and r["rating"] in ("fave", "love", "like")]
 
         def recs(seed):
             return seed, (tmdb(f"/{kind}/{seed['tmdb']}/recommendations") or {}).get("results", [])
@@ -431,7 +439,7 @@ def step_fresh():
             s += min(1.2, 0.4 * len(kwb))
             if "c:GB" in fs:
                 s += 0.3
-            loved = [n for r, n in srcs if r == "love"]
+            loved = [n for r, n in srcs if r in ("love", "fave")]
             liked = [n for r, n in srcs if r == "like"]
             if loved:
                 s += 1.0
@@ -505,6 +513,12 @@ def step_site():
         if picks:
             emit("new-for-you", kind, "New for You",
                  [meta(p, kind, f"{p['why']}." + (f"  {p['ratings']}" if p["ratings"] else "") + "\n\n" + p["overview"]) for p in picks])
+    # Your Favourites: everything rated love or favourite, for rewatching. Favourites first, then by acclaim.
+    for kind in ("movie", "tv"):
+        favs = [r for r in prof["rated"] if r["kind"] == kind and r["rating"] in ("fave", "love") and r.get("imdb")]
+        favs.sort(key=lambda r: (r["rating"] != "fave", -r.get("rank", 0)))
+        if favs:
+            emit("favourites", kind, "Your Favourites", [meta(r, kind) for r in favs])
     for ch in C.CHANNELS:
         for kind in ("movie", "tv"):
             items = [i for i in cur.get(ch["id"], {}).get(kind, []) if rating_of.get(i["imdb"]) != "dislike"]
