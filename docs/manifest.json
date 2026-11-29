@@ -16,16 +16,6 @@
  "catalogs": [
   {
    "type": "movie",
-   "id": "new-for-you",
-   "name": "New for You"
-  },
-  {
-   "type": "series",
-   "id": "new-for-you",
-   "name": "New for You"
-  },
-  {
-   "type": "movie",
    "id": "nhu",
    "name": "Natural History Unit"
   },
