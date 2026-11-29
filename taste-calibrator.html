@@ -1,0 +1,678 @@
+<title>Taste Calibrator</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: a film-slate card on the left that you rate; a running profile readout on the right. */
+:root {
+  --bg: #E7EAF0; --surface: #FFFFFF; --ink: #12151C; --muted: #576072; --line: #D2D7E0;
+  --accent: #2B4BD8; --love: #C8264F; --like: #137A66; --dislike: #636A7A; --on-fill: #FFFFFF;
+  --slate-bg: #191D26; --slate-fg: #EEF1F6; --slate-muted: #9AA3B5;
+  --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0E1117; --surface: #161A22; --ink: #E7EAF0; --muted: #98A1B2; --line: #29303C;
+  --accent: #8AA2FF; --love: #FF6F8F; --like: #43CFAE; --dislike: #A4AAB7; --on-fill: #0E1117;
+  --slate-bg: #222834; --slate-fg: #E7EAF0; --slate-muted: #8F99AC; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0E1117; --surface: #161A22; --ink: #E7EAF0; --muted: #98A1B2; --line: #29303C;
+  --accent: #8AA2FF; --love: #FF6F8F; --like: #43CFAE; --dislike: #A4AAB7; --on-fill: #0E1117;
+  --slate-bg: #222834; --slate-fg: #E7EAF0; --slate-muted: #8F99AC; color-scheme: dark; }
+
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; margin-bottom: 22px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.3rem); line-height: .95; letter-spacing: .01em; margin: 0; text-transform: uppercase; text-wrap: balance; }
+.sub { color: var(--muted); margin: 6px 0 0; max-width: 60ch; }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px; }
+.seg button { font: 500 13px var(--body); border: 0; background: transparent; color: var(--muted); padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* The slate card */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.slate { background: var(--slate-bg); color: var(--slate-fg); }
+.stripes { height: 14px; background: repeating-linear-gradient(-45deg, var(--slate-fg) 0 14px, var(--slate-bg) 14px 28px); opacity: .9; }
+.slate-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(127,127,127,.35); }
+.slate-row > div { padding: 8px 12px; border-right: 1px solid rgba(127,127,127,.35); min-width: 0; }
+.slate-row > div:last-child { border-right: 0; }
+.slate-row .k { font: 500 10px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--slate-muted); }
+.slate-row .v { font: 500 14px var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-body { padding: 22px 24px 24px; display: grid; gap: 14px; }
+.why { font-size: 13px; color: var(--accent); font-weight: 600; letter-spacing: .01em; }
+.title { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 6vw, 3.4rem); line-height: .98; text-transform: uppercase; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+.creator { color: var(--muted); font-size: 14px; margin-top: -6px; }
+.logline { font-size: 17px; max-width: 52ch; margin: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: 500 12px var(--body); padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 6px; }
+.rate { display: flex; align-items: center; justify-content: center; gap: 8px; font: 600 16px var(--body); padding: 14px 10px; border-radius: 10px; border: 2px solid currentColor; background: transparent; cursor: pointer; transition: background .15s, color .15s, transform .1s; }
+.rate svg { width: 18px; height: 18px; flex: none; }
+.rate kbd { font: 500 11px var(--mono); opacity: .7; }
+.rate.love { color: var(--love); } .rate.like { color: var(--like); } .rate.dislike { color: var(--dislike); }
+.rate:hover { transform: translateY(-1px); }
+.rate.love:hover, .rate.love.on { background: var(--love); color: var(--on-fill); border-color: var(--love); }
+.rate.like:hover, .rate.like.on { background: var(--like); color: var(--on-fill); border-color: var(--like); }
+.rate.dislike:hover, .rate.dislike.on { background: var(--dislike); color: var(--on-fill); border-color: var(--dislike); }
+.secondary { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; justify-content: space-between; }
+.link { font: 500 14px var(--body); background: none; border: 0; padding: 4px 0; color: var(--muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.link:hover { color: var(--ink); }
+.link[disabled] { opacity: .4; cursor: default; }
+.hint { font: 500 11px var(--mono); color: var(--muted); }
+@media (max-width: 480px) { .rate kbd, .hint { display: none; } .card-body { padding: 18px 16px 20px; } .slate-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } .slate-row > div:nth-child(2) { border-right: 0; } .slate-row > div:nth-child(n+3) { border-top: 1px solid rgba(127,127,127,.35); } }
+.card.out .card-body { animation: slideout .22s ease forwards; }
+.card.in .card-body { animation: slidein .25s ease; }
+@keyframes slideout { to { opacity: 0; transform: translateX(-18px); } }
+@keyframes slidein { from { opacity: 0; transform: translateX(18px); } }
+@media (prefers-reduced-motion: reduce) { .card.out .card-body, .card.in .card-body { animation: none; } .rate { transition: none; } }
+.done { padding: 32px 24px; display: grid; gap: 10px; }
+
+/* Profile panel */
+.panel { display: grid; gap: 16px; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 16px; display: grid; gap: 12px; min-width: 0; }
+.box h2 { font: 600 11px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.tally { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.tally div { display: grid; }
+.tally b { font-family: var(--display); font-weight: 800; font-size: 2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.tally span { font-size: 12px; color: var(--muted); }
+.t-love b { color: var(--love); } .t-like b { color: var(--like); } .t-dislike b { color: var(--dislike); }
+.meter { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; position: relative; }
+.meter i { position: absolute; inset: 0 auto 0 0; background: var(--accent); border-radius: 99px; transition: width .3s; }
+.stage { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--muted); flex-wrap: wrap; }
+.stage b { color: var(--ink); font-weight: 600; }
+.lean { display: grid; gap: 6px; }
+.lean-row { display: grid; grid-template-columns: minmax(0, 9.5em) minmax(0, 1fr) 2.2em; gap: 10px; align-items: center; font-size: 13px; }
+.lean-row .lbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lean-row .bar { height: 10px; position: relative; }
+.lean-row .bar i { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 3px; }
+.lean-row .n { font: 500 11px var(--mono); color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+.pos i { background: var(--like); } .neg i { background: var(--dislike); }
+.empty { color: var(--muted); font-size: 13px; margin: 0; }
+.hist { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; max-height: 280px; overflow-y: auto; }
+.hist button { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; text-align: left; background: none; border: 0; border-radius: 6px; padding: 6px 6px; cursor: pointer; color: var(--ink); font: 400 14px var(--body); }
+.hist button:hover { background: var(--bg); }
+.hist .ht { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hist .ht small { color: var(--muted); font-family: var(--mono); font-size: 11px; margin-left: 6px; }
+.pill { font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; padding: 2px 8px; border-radius: 99px; color: var(--on-fill); }
+.pill.love { background: var(--love); } .pill.like { background: var(--like); } .pill.dislike { background: var(--dislike); }
+.pill.skip { background: transparent; color: var(--muted); border: 1px solid var(--line); }
+textarea { width: 100%; box-sizing: border-box; min-height: 88px; resize: vertical; font: 400 14px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; }
+.btn { font: 600 13px var(--body); border: 1px solid var(--ink); color: var(--ink); background: transparent; border-radius: 8px; padding: 8px 12px; cursor: pointer; }
+.btn:hover { background: var(--ink); color: var(--bg); }
+.status { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--muted); }
+.status.ok::before { background: var(--like); }
+.status.local::before { background: var(--love); }
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 14px; font-weight: 500; box-shadow: 0 6px 24px rgba(0,0,0,.25); max-width: calc(100% - 32px); }
+#exportBox { font: 12px var(--mono); min-height: 140px; }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Taste Calibrator</h1>
+      <p class="sub">Rate what you've seen. Each answer changes what comes next, starting with the big crowd-pleasers and moving toward deeper cuts in the areas you like. Skip anything you haven't watched.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" data-f="all" aria-pressed="true">Everything</button>
+      <button id="f-m" data-f="m" aria-pressed="false">Movies</button>
+      <button id="f-t" data-f="t" aria-pressed="false">Series</button>
+      <button id="f-d" data-f="d" aria-pressed="false">Documentaries</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <section class="card" id="card" aria-live="polite">
+      <div class="slate">
+        <div class="stripes"></div>
+        <div class="slate-row">
+          <div><div class="k">Take</div><div class="v" id="s-take">001</div></div>
+          <div><div class="k">Format</div><div class="v" id="s-type">Feature</div></div>
+          <div><div class="k">Year</div><div class="v" id="s-year">1972</div></div>
+          <div><div class="k">Origin</div><div class="v" id="s-origin">USA</div></div>
+        </div>
+      </div>
+      <div class="card-body" id="cardBody">
+        <div class="why" id="why">Mapping the basics</div>
+        <h2 class="title" id="title">The Godfather</h2>
+        <div class="creator" id="creator">Francis Ford Coppola</div>
+        <p class="logline" id="logline">A mafia patriarch's reluctant son inherits the family business.</p>
+        <div class="chips" id="chips"></div>
+        <div class="actions">
+          <button class="rate love" id="b-love" data-r="love"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.5.8-1.3 2.3-2.5 4.4-2.5 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>Love <kbd>1</kbd></button>
+          <button class="rate like" id="b-like" data-r="like"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5 10-11"/></svg>Like <kbd>2</kbd></button>
+          <button class="rate dislike" id="b-dislike" data-r="dislike"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>Dislike <kbd>3</kbd></button>
+        </div>
+        <div class="secondary">
+          <div style="display:flex;gap:18px;flex-wrap:wrap">
+            <button class="link" id="b-skip">Haven't seen it</button>
+            <button class="link" id="b-undo" disabled>Undo last</button>
+          </div>
+          <span class="hint">S skip · U undo</span>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <div class="box">
+        <h2>Your profile so far</h2>
+        <div class="tally">
+          <div class="t-love"><b id="c-love">0</b><span>loved</span></div>
+          <div class="t-like"><b id="c-like">0</b><span>liked</span></div>
+          <div class="t-dislike"><b id="c-dislike">0</b><span>disliked</span></div>
+          <div><b id="c-skip">0</b><span>not seen</span></div>
+        </div>
+        <div class="meter" aria-hidden="true"><i id="meter" style="width:0%"></i></div>
+        <div class="stage"><span id="stageText">Stage: <b>Basics</b></span><span id="goalText">40 ratings gives a solid profile</span></div>
+      </div>
+
+      <div class="box">
+        <h2>Leanings</h2>
+        <div class="lean" id="leanPos"></div>
+        <div class="lean" id="leanNeg"></div>
+        <p class="empty" id="leanEmpty">Rate a few titles and your patterns show up here.</p>
+      </div>
+
+      <div class="box">
+        <h2>Anything the ratings won't catch?</h2>
+        <textarea id="notes" placeholder="e.g. Fine with subtitles. Hate laugh tracks. Love 70s paranoid thrillers. Kids watch on the TV on weekends."></textarea>
+        <div class="row">
+          <span class="status" id="status">Connecting…</span>
+          <button class="btn" id="b-export">Copy profile</button>
+        </div>
+        <textarea id="exportBox" hidden readonly aria-label="Profile data"></textarea>
+      </div>
+
+      <div class="box">
+        <h2>Rated <span id="histCount"></span></h2>
+        <ul class="hist" id="hist"></ul>
+        <p class="empty" id="histEmpty">Nothing yet. Tap a title here later to change its rating.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+// type|title|year|origin|tier(1 hit, 2 acclaimed, 3 deep cut)|tags|creator|logline
+const RAW = `m|The Godfather|1972|us|1|crime drama epic dark|Francis Ford Coppola|A mafia patriarch's reluctant son inherits the family business.
+m|Heat|1995|us|1|crime thriller action tense|Michael Mann|A meticulous thief and an obsessive detective circle each other across LA.
+m|Parasite|2019|kr|1|thriller satire dark subtitled|Bong Joon-ho|A poor family cons its way into a wealthy household.
+m|Spirited Away|2001|jp|1|animation fantasy family weird subtitled|Hayao Miyazaki|A girl works in a bathhouse for spirits to save her parents.
+m|Mad Max: Fury Road|2015|au|1|action scifi kinetic epic|George Miller|A desert chase that barely stops for two hours.
+m|Arrival|2016|us|1|scifi drama cerebral emotional|Denis Villeneuve|A linguist learns an alien language that changes how she experiences time.
+m|The Grand Budapest Hotel|2014|us|1|comedy light funny|Wes Anderson|A concierge and his lobby boy dodge a murder charge in a fading Europe.
+m|Get Out|2017|us|1|horror satire tense|Jordan Peele|A weekend with the girlfriend's parents turns sinister.
+m|Before Sunrise|1995|us|1|romance drama slow|Richard Linklater|Two strangers walk and talk through Vienna for one night.
+m|No Country for Old Men|2007|us|1|crime thriller western bleak tense|Joel & Ethan Coen|A hunter takes drug money and a killer follows.
+m|Paddington 2|2017|uk|1|family comedy cozy light hopeful|Paul King|A polite bear is framed for theft.
+m|Interstellar|2014|us|1|scifi epic emotional|Christopher Nolan|Astronauts search for a new home as Earth fails.
+m|The Shining|1980|us|1|horror dark slow weird|Stanley Kubrick|A winter caretaker comes apart in an empty hotel.
+m|Amélie|2001|fr|1|romance comedy light cozy subtitled|Jean-Pierre Jeunet|A shy Parisian secretly improves strangers' lives.
+m|Everything Everywhere All at Once|2022|us|1|scifi comedy action weird emotional|Daniel Kwan & Daniel Scheinert|A laundromat owner fights across the multiverse during a tax audit.
+m|Top Gun: Maverick|2022|us|1|action kinetic|Joseph Kosinski|A veteran pilot trains a squad for an impossible mission.
+m|The Notebook|2004|us|1|romance emotional|Nick Cassavetes|A summer romance retold decades later.
+m|Superbad|2007|us|1|comedy funny|Greg Mottola|Two friends try to make one last high-school party count.
+m|Oppenheimer|2023|us|1|drama history epic cerebral|Christopher Nolan|The physicist who led the atomic bomb project, and what it cost him.
+m|Dune: Part Two|2024|us|1|scifi epic action|Denis Villeneuve|Paul Atreides joins the Fremen in a war for a desert planet.
+m|The Silence of the Lambs|1991|us|1|thriller crime horror tense|Jonathan Demme|An FBI trainee consults a jailed cannibal to catch a killer.
+m|Knives Out|2019|us|1|mystery comedy light|Rian Johnson|A detective untangles a rich family after its patriarch dies.
+m|The Big Lebowski|1998|us|1|comedy crime funny weird|Joel & Ethan Coen|A laid-back bowler is mistaken for a millionaire.
+m|Whiplash|2014|us|1|drama tense|Damien Chazelle|A drummer and a brutal teacher push each other too far.
+m|John Wick|2014|us|1|action kinetic|Chad Stahelski|A retired hitman goes back to work over his dog.
+m|The Princess Bride|1987|us|1|fantasy comedy romance light|Rob Reiner|A grandfather reads a fairy tale with pirates and giants.
+m|Barbie|2023|us|1|comedy satire light|Greta Gerwig|A doll leaves her perfect world for the real one.
+m|Alien|1979|us|1|scifi horror tense|Ridley Scott|A cargo crew picks up something deadly.
+m|Pan's Labyrinth|2006|mx|2|fantasy war dark subtitled|Guillermo del Toro|A girl escapes into a fairy tale in post-war Spain.
+m|Moonlight|2016|us|2|drama emotional slow|Barry Jenkins|Three chapters in the life of a young man in Miami.
+m|In the Mood for Love|2000|hk|2|romance drama slow subtitled|Wong Kar-wai|Two neighbors suspect their spouses and grow close.
+m|Ex Machina|2014|uk|2|scifi thriller cerebral tense|Alex Garland|A programmer tests whether a robot is conscious.
+m|Hot Fuzz|2007|uk|2|comedy action funny|Edgar Wright|A London cop is posted to a suspiciously perfect village.
+m|The Lives of Others|2006|de|2|drama thriller politics tense subtitled|Florian Henckel von Donnersmarck|A Stasi officer becomes absorbed in the couple he spies on.
+m|Drive|2011|us|2|crime thriller kinetic weird|Nicolas Winding Refn|A stunt driver moonlights as a getaway driver.
+m|Prisoners|2013|us|2|thriller crime dark tense|Denis Villeneuve|A father takes the search for his daughter into his own hands.
+m|Lady Bird|2017|us|2|comedy drama emotional|Greta Gerwig|A Sacramento teenager fights with her mother over college.
+m|Seven Samurai|1954|jp|2|action drama epic subtitled|Akira Kurosawa|A village hires seven ronin to fend off bandits.
+m|The Thing|1982|us|2|horror scifi tense|John Carpenter|An Antarctic team realizes something is imitating them.
+m|Children of Men|2006|uk|2|scifi thriller bleak|Alfonso Cuarón|In an infertile future, a cynic escorts a pregnant woman to safety.
+m|Portrait of a Lady on Fire|2019|fr|2|romance drama slow subtitled|Céline Sciamma|A painter falls for the woman she was hired to paint.
+m|The Raid|2011|id|2|action kinetic subtitled|Gareth Evans|A SWAT team fights floor by floor up a gangster's tower.
+m|Hereditary|2018|us|2|horror dark emotional|Ari Aster|A grieving family uncovers what its matriarch left behind.
+m|Past Lives|2023|us|2|romance drama emotional slow|Celine Song|Childhood sweethearts reconnect decades later.
+m|Unforgiven|1992|us|2|western drama bleak|Clint Eastwood|A retired gunfighter takes one last bounty.
+m|Train to Busan|2016|kr|2|horror action tense subtitled|Yeon Sang-ho|A zombie outbreak on a high-speed train.
+m|The Handmaiden|2016|kr|2|thriller romance crime subtitled|Park Chan-wook|A con artist's maid falls for the heiress she is meant to rob.
+m|Sound of Metal|2019|us|2|drama emotional|Darius Marder|A drummer loses his hearing.
+m|What We Do in the Shadows|2014|nz|2|comedy horror funny|Taika Waititi & Jemaine Clement|A mockumentary about vampire flatmates in Wellington.
+m|Sicario|2015|us|2|thriller crime action tense bleak|Denis Villeneuve|An FBI agent is drawn into a murky cartel operation.
+m|Anatomy of a Fall|2023|fr|2|drama mystery cerebral subtitled|Justine Triet|A writer is tried for her husband's death.
+m|Fargo|1996|us|2|crime comedy dark|Joel & Ethan Coen|A car salesman's kidnapping scheme spins out in snowy Minnesota.
+m|The Iron Giant|1999|us|2|animation family scifi emotional|Brad Bird|A boy befriends a giant robot from space.
+m|RRR|2022|in|2|action epic kinetic subtitled|S. S. Rajamouli|Two revolutionaries in 1920s India, with dance numbers.
+m|Blade Runner 2049|2017|us|2|scifi cerebral slow epic|Denis Villeneuve|A replicant cop uncovers a secret about his kind.
+m|The Banshees of Inisherin|2022|ie|2|comedy drama dark|Martin McDonagh|A man ends a friendship without warning on a small Irish island.
+m|Paris, Texas|1984|us|3|drama slow emotional|Wim Wenders|A man walks out of the desert to rebuild his family.
+m|Stalker|1979|ru|3|scifi cerebral slow subtitled|Andrei Tarkovsky|Three men cross a forbidden zone toward a room that grants wishes.
+m|Memories of Murder|2003|kr|3|crime thriller mystery subtitled|Bong Joon-ho|Rural detectives chase Korea's first known serial killer.
+m|The Wages of Fear|1953|fr|3|thriller tense subtitled|Henri-Georges Clouzot|Four men drive trucks of nitroglycerin over terrible roads.
+m|Tampopo|1985|jp|3|comedy food light subtitled|Juzo Itami|A trucker helps a widow perfect her ramen shop.
+m|Coherence|2013|us|3|scifi thriller cerebral weird|James Ward Byrkit|A dinner party unravels the night a comet passes.
+m|A Ghost Story|2017|us|3|drama fantasy slow emotional|David Lowery|A ghost in a sheet watches time pass in his house.
+m|Primer|2004|us|3|scifi cerebral|Shane Carruth|Two engineers build a time machine in a garage.
+m|Perfect Days|2023|jp|3|drama slow cozy hopeful subtitled|Wim Wenders|A Tokyo toilet cleaner savors the routine of his days.
+m|Aftersun|2022|uk|3|drama slow emotional|Charlotte Wells|A woman remembers a holiday with her young father.
+m|The Witch|2015|us|3|horror history slow dark|Robert Eggers|A Puritan family is isolated at the edge of a forest.
+m|Rashomon|1950|jp|3|mystery drama cerebral subtitled|Akira Kurosawa|Four witnesses give contradictory accounts of a crime.
+t|Breaking Bad|2008|us|1|crime drama thriller dark|Vince Gilligan|A chemistry teacher becomes a meth kingpin.
+t|The Office (US)|2005|us|1|comedy funny cozy longrun|Greg Daniels|A mockumentary about a paper company branch.
+t|Game of Thrones|2011|us|1|fantasy drama epic war|David Benioff & D. B. Weiss|Noble houses fight over a throne while an ancient threat rises.
+t|Fleabag|2016|uk|1|comedy drama emotional funny|Phoebe Waller-Bridge|A grieving Londoner talks to the camera while sabotaging herself.
+t|Stranger Things|2016|us|1|scifi horror family|The Duffer Brothers|Kids in 1980s Indiana face a monster from another dimension.
+t|Succession|2018|us|1|drama satire dark|Jesse Armstrong|A media mogul's children scheme to take over.
+t|Ted Lasso|2020|us|1|comedy sport cozy hopeful|Jason Sudeikis & Bill Lawrence|An American football coach takes over an English soccer club.
+t|True Detective (Season 1)|2014|us|1|crime mystery dark slow limited|Nic Pizzolatto|Two detectives revisit a ritual murder in Louisiana.
+t|The Bear|2022|us|1|drama comedy food tense|Christopher Storer|A fine-dining chef takes over his family's sandwich shop.
+t|Severance|2022|us|1|scifi thriller satire weird|Dan Erickson|Office workers have their work memories surgically split off.
+t|Chernobyl|2019|uk|1|drama history tense limited|Craig Mazin|The 1986 nuclear disaster and the cover-up that followed.
+t|Friends|1994|us|1|comedy romance cozy longrun|David Crane & Marta Kauffman|Six friends in New York City.
+t|Better Call Saul|2015|us|1|crime drama slow|Vince Gilligan & Peter Gould|A small-time lawyer becomes Saul Goodman.
+t|The Crown|2016|uk|1|drama history|Peter Morgan|The reign of Elizabeth II.
+t|Black Mirror|2011|uk|1|scifi satire dark anthology|Charlie Brooker|Standalone stories about technology gone wrong.
+t|Squid Game|2021|kr|1|thriller drama tense subtitled|Hwang Dong-hyuk|Debt-ridden contestants play children's games to the death.
+t|The Last of Us|2023|us|1|drama horror scifi emotional|Craig Mazin & Neil Druckmann|A smuggler escorts a girl across a collapsed America.
+t|Shōgun|2024|us|1|drama history war epic|Rachel Kondo & Justin Marks|A shipwrecked English navigator in feudal Japan.
+t|Brooklyn Nine-Nine|2013|us|1|comedy crime funny cozy longrun|Dan Goor & Michael Schur|A precinct of detectives who are better at jokes than paperwork.
+t|Sherlock|2010|uk|1|mystery crime kinetic|Steven Moffat & Mark Gatiss|Holmes and Watson in modern London.
+t|The Sopranos|1999|us|1|crime drama dark|David Chase|A mob boss starts seeing a therapist.
+t|Money Heist|2017|es|1|crime thriller action subtitled|Álex Pina|A crew holds the Royal Mint of Spain hostage.
+t|The White Lotus|2021|us|1|satire comedy drama dark anthology|Mike White|Guests and staff at a luxury resort over one week.
+t|Only Murders in the Building|2021|us|1|mystery comedy cozy|Steve Martin & John Hoffman|Three neighbors start a true-crime podcast about their building.
+t|The Wire|2002|us|2|crime drama society slow|David Simon|Baltimore's drug trade seen from both sides of the law.
+t|Mad Men|2007|us|2|drama slow|Matthew Weiner|A 1960s ad executive hides who he really is.
+t|Atlanta|2016|us|2|comedy drama weird satire|Donald Glover|A Princeton dropout manages his cousin's rap career.
+t|Mindhunter|2017|us|2|crime thriller cerebral slow|Joe Penhall|FBI agents interview serial killers to understand them.
+t|Dark|2017|de|2|scifi mystery cerebral dark subtitled|Baran bo Odar & Jantje Friese|A German town's missing children are tied to time travel.
+t|What We Do in the Shadows (series)|2019|us|2|comedy horror funny|Jemaine Clement|Vampire roommates on Staten Island.
+t|Slow Horses|2022|uk|2|thriller comedy|Will Smith|Disgraced MI5 agents stumble onto real cases.
+t|Arcane|2021|us|2|animation fantasy action epic|Christian Linke & Alex Yee|Two sisters on opposite sides of a city's class war.
+t|Detectorists|2014|uk|2|comedy cozy slow hopeful|Mackenzie Crook|Two friends search English fields with metal detectors.
+t|Fargo (series)|2014|us|2|crime comedy dark anthology|Noah Hawley|Midwestern crime tales in the spirit of the film.
+t|Line of Duty|2012|uk|2|crime thriller tense|Jed Mercurio|An anti-corruption unit investigates police officers.
+t|Twin Peaks|1990|us|2|mystery weird horror|David Lynch & Mark Frost|An FBI agent investigates a homecoming queen's murder.
+t|Normal People|2020|ie|2|romance drama emotional limited|Sally Rooney|Two Irish teenagers drift together and apart through college.
+t|The Expanse|2015|us|2|scifi thriller epic|Mark Fergus & Hawk Ostby|A solar system on the brink of war.
+t|Reservation Dogs|2021|us|2|comedy drama cozy|Sterlin Harjo & Taika Waititi|Four Indigenous teens in rural Oklahoma.
+t|Andor|2022|us|2|scifi thriller politics slow|Tony Gilroy|A thief becomes a rebel under the Empire.
+t|Baby Reindeer|2024|uk|2|drama thriller dark limited|Richard Gadd|A comedian is stalked and confronts his own past.
+t|Peep Show|2003|uk|2|comedy funny|Jesse Armstrong & Sam Bain|Two dysfunctional flatmates and their inner monologues.
+t|Bluey|2018|au|2|animation family cozy funny|Joe Brumm|A family of Australian dogs plays games.
+t|Cowboy Bebop|1998|jp|2|animation scifi action subtitled|Shinichirō Watanabe|Bounty hunters drift through space to a jazz score.
+t|Halt and Catch Fire|2014|us|3|drama tech|Christopher Cantwell & Christopher C. Rogers|The PC and early internet eras through four people.
+t|The Leftovers|2014|us|3|drama mystery emotional weird|Damon Lindelof & Tom Perrotta|Life after 2% of the world vanished.
+t|Rectify|2013|us|3|drama slow emotional|Ray McKinnon|A man released from death row returns home.
+t|Gomorrah|2014|it|3|crime drama bleak subtitled|Roberto Saviano|The Camorra's internal wars in Naples.
+t|Pachinko|2022|us|3|drama history emotional subtitled|Soo Hugh|Four generations of a Korean family.
+t|Station Eleven|2021|us|3|scifi drama hopeful limited|Patrick Somerville|A traveling Shakespeare troupe after a pandemic.
+t|Mr Inbetween|2018|au|3|crime comedy dark|Scott Ryan|A hitman balances his job with being a dad.
+t|The Rehearsal|2022|us|3|comedy weird satire|Nathan Fielder|Nathan builds elaborate rehearsals of people's big life moments.
+t|Borgen|2010|dk|3|drama politics subtitled|Adam Price|Denmark's first female prime minister.
+d|Planet Earth II|2016|uk|1|nature epic|BBC, narrated by David Attenborough|Wildlife across islands, mountains, jungles and cities.
+d|Free Solo|2018|us|1|sport tense|Jimmy Chin & Elizabeth Chai Vasarhelyi|Alex Honnold climbs El Capitan without ropes.
+d|Making a Murderer|2015|us|1|truecrime society|Laura Ricciardi & Moira Demos|A man exonerated once is charged with murder.
+d|The Last Dance|2020|us|1|sport history|Jason Hehir|Michael Jordan's final season with the Bulls.
+d|My Octopus Teacher|2020|za|1|nature emotional|Pippa Ehrlich & James Reed|A diver befriends an octopus in a kelp forest.
+d|Tiger King|2020|us|1|truecrime weird|Eric Goode & Rebecca Chaiklin|Big-cat owners feud in rural America.
+d|Won't You Be My Neighbor?|2018|us|1|history emotional hopeful|Morgan Neville|The life of Fred Rogers.
+d|Chef's Table|2015|us|1|food art slow|David Gelb|Profiles of chefs and their kitchens.
+d|The Jinx|2015|us|1|truecrime tense|Andrew Jarecki|A real-estate heir suspected in three killings.
+d|Apollo 11|2019|us|1|history science|Todd Douglas Miller|The moon landing in restored 70mm archival footage.
+d|Formula 1: Drive to Survive|2019|us|1|sport kinetic|James Gay-Rees|Behind the scenes of Formula 1 seasons.
+d|Cosmos: A Spacetime Odyssey|2014|us|1|science epic|Neil deGrasse Tyson|A tour of the universe and the people who explained it.
+d|The Social Dilemma|2020|us|1|tech society|Jeff Orlowski|Tech insiders on how social media shapes behavior.
+d|Fyre|2019|us|1|society funny|Chris Smith|The festival that sold luxury and delivered disaster.
+d|Anthony Bourdain: Parts Unknown|2013|us|1|food travel|Anthony Bourdain|Food and travel in places tourists skip.
+d|A Life on Our Planet|2020|uk|1|nature politics emotional|David Attenborough|Attenborough's witness statement on the natural world.
+d|Welcome to Wrexham|2022|us|1|sport funny cozy|Rob McElhenney|Two actors buy a Welsh football club.
+d|Blackfish|2013|us|1|nature politics|Gabriela Cowperthwaite|The captive orca behind deaths at SeaWorld.
+d|Senna|2010|uk|2|sport history emotional|Asif Kapadia|Ayrton Senna's racing career, told only in archive footage.
+d|Man on Wire|2008|uk|2|history tense|James Marsh|Philippe Petit's high-wire walk between the Twin Towers.
+d|The Vietnam War|2017|us|2|history war politics epic|Ken Burns & Lynn Novick|A ten-part history of the war from all sides.
+d|Searching for Sugar Man|2012|se|2|music history hopeful|Malik Bendjelloul|Two fans look for a forgotten musician who was huge in South Africa.
+d|Jiro Dreams of Sushi|2011|us|2|food slow|David Gelb|An 85-year-old sushi master and his sons.
+d|Amy|2015|uk|2|music emotional|Asif Kapadia|Amy Winehouse's life and death.
+d|Summer of Soul|2021|us|2|music history|Questlove|The 1969 Harlem Cultural Festival, unseen for 50 years.
+d|The Beatles: Get Back|2021|uk|2|music history slow|Peter Jackson|The Beatles writing and recording in January 1969.
+d|Icarus|2017|us|2|sport politics tense|Bryan Fogel|A doping experiment uncovers Russia's state program.
+d|Abstract: The Art of Design|2017|us|2|art tech|Scott Dadich|Profiles of designers across fields.
+d|Exit Through the Gift Shop|2010|uk|2|art funny weird|Banksy|A shopkeeper filming street artists becomes one.
+d|Wild Wild Country|2018|us|2|history society weird|Chapman & Maclain Way|A guru's commune clashes with rural Oregon.
+d|Fire of Love|2022|us|2|science nature emotional|Sara Dosa|Two volcanologists in love with each other and with volcanoes.
+d|Salt Fat Acid Heat|2018|us|2|food travel cozy|Samin Nosrat|A cook travels to explain the four elements of good cooking.
+d|The Imposter|2012|uk|2|truecrime tense weird|Bart Layton|A French con man claims to be a missing Texas boy.
+d|The Staircase|2004|fr|2|truecrime mystery|Jean-Xavier de Lestrade|A novelist is tried for his wife's death.
+d|20 Days in Mariupol|2023|ua|2|war politics bleak|Mstyslav Chernov|AP journalists trapped in a besieged Ukrainian city.
+d|Stop Making Sense|1984|us|2|music kinetic|Jonathan Demme|Talking Heads in concert.
+d|Chimp Empire|2023|us|2|nature drama|James Reed|A huge chimpanzee community in Uganda.
+d|Inside Job|2010|us|2|politics society|Charles Ferguson|The causes of the 2008 financial crisis.
+d|The Act of Killing|2012|dk|3|history politics bleak|Joshua Oppenheimer|Indonesian death-squad leaders reenact their killings.
+d|Grizzly Man|2005|us|3|nature weird|Werner Herzog|A man who lived among bears, and was killed by one.
+d|Hoop Dreams|1994|us|3|sport society slow|Steve James|Two Chicago teens chase basketball careers over five years.
+d|Honeyland|2019|mk|3|nature slow subtitled|Tamara Kotevska & Ljubomir Stefanov|A Macedonian beekeeper and the neighbors who threaten her bees.
+d|How To with John Wilson|2020|us|3|society funny weird|John Wilson|A New Yorker films his city while giving odd how-to advice.
+d|Shoah|1985|fr|3|history war slow subtitled|Claude Lanzmann|Nine hours of testimony about the Holocaust.
+d|Particle Fever|2013|us|3|science|Mark Levinson|Physicists wait for the Large Hadron Collider to find the Higgs boson.
+d|7 Up! and the Up series|1964|uk|3|society history slow|Michael Apted|The same British children, filmed every seven years.`;
+
+const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const ITEMS = RAW.trim().split('\n').map(l => {
+  const [type, title, year, origin, obs, tags, creator, line] = l.split('|');
+  return { id: slug(type + '-' + title + '-' + year), type, title, year: +year, origin, obs: +obs, tags: tags.split(' '), creator, line };
+});
+const BYID = Object.fromEntries(ITEMS.map(i => [i.id, i]));
+
+const TYPE_NAME = { m: 'Feature', t: 'Series', d: 'Documentary' };
+const ORIGIN = { us: 'USA', uk: 'UK', ie: 'Ireland', au: 'Australia', nz: 'New Zealand', fr: 'France', de: 'Germany', es: 'Spain', it: 'Italy', dk: 'Denmark', se: 'Sweden', ru: 'USSR', mk: 'N. Macedonia', ua: 'Ukraine', jp: 'Japan', kr: 'S. Korea', hk: 'Hong Kong', in: 'India', id: 'Indonesia', mx: 'Mexico', za: 'S. Africa' };
+const REGION = o => o === 'us' ? 'us' : ['uk', 'ie'].includes(o) ? 'ukie' : ['fr', 'de', 'es', 'it', 'dk', 'se', 'ru', 'mk', 'ua'].includes(o) ? 'eu' : ['jp', 'kr', 'hk', 'in', 'id'].includes(o) ? 'asia' : 'row';
+const ERA = y => y < 1980 ? 'classic' : y < 2000 ? '8090' : y < 2010 ? '2000s' : y < 2020 ? '2010s' : '2020s';
+const LABEL = {
+  drama: 'Drama', comedy: 'Comedy', thriller: 'Thriller', crime: 'Crime', scifi: 'Sci-fi', fantasy: 'Fantasy', horror: 'Horror', action: 'Action', romance: 'Romance', animation: 'Animation', war: 'War', western: 'Western', mystery: 'Mystery', family: 'Family', satire: 'Satire',
+  nature: 'Nature', truecrime: 'True crime', history: 'History', science: 'Science', music: 'Music', sport: 'Sport', food: 'Food', politics: 'Politics', society: 'Society', art: 'Art & design', travel: 'Travel', tech: 'Tech',
+  dark: 'Dark', light: 'Light-hearted', cerebral: 'Cerebral', emotional: 'Emotional', funny: 'Laugh-out-loud', tense: 'Tense', slow: 'Slow-burn', kinetic: 'Fast-paced', weird: 'Strange', epic: 'Epic scale', cozy: 'Cozy', bleak: 'Bleak', hopeful: 'Hopeful',
+  subtitled: 'Subtitled', limited: 'Limited series', longrun: 'Long-running', anthology: 'Anthology',
+  'type:m': 'Movies', 'type:t': 'Series', 'type:d': 'Documentaries',
+  'obs:1': 'Big hits', 'obs:2': 'Acclaimed picks', 'obs:3': 'Deep cuts',
+  'era:classic': 'Pre-1980', 'era:8090': '80s & 90s', 'era:2000s': '2000s', 'era:2010s': '2010s', 'era:2020s': '2020s',
+  'reg:us': 'American', 'reg:ukie': 'British & Irish', 'reg:eu': 'European', 'reg:asia': 'Asian', 'reg:row': 'Rest of world'
+};
+const label = f => LABEL[f] || f;
+const feats = it => [...it.tags, 'type:' + it.type, 'era:' + ERA(it.year), 'reg:' + REGION(it.origin), 'obs:' + it.obs];
+const W = { love: 2, like: 1, dislike: -1.5 };
+const GOAL = 40;
+
+const st = { ratings: {}, filter: 'all', current: null, why: '', recent: [], lastAction: null, unlock: 1 };
+let db = null, mode = 'connecting';
+const $ = id => document.getElementById(id);
+
+// ---------- model ----------
+function stats() {
+  const s = {};
+  for (const [id, r] of Object.entries(st.ratings)) {
+    const it = BYID[id]; if (!it || !(r.rating in W)) continue;
+    for (const f of feats(it)) { const o = s[f] || (s[f] = { sum: 0, n: 0 }); o.sum += W[r.rating]; o.n++; }
+  }
+  return s;
+}
+const fscore = (s, f) => s[f] ? s[f].sum / (s[f].n + 1.5) : 0;
+const fn = (s, f) => s[f] ? s[f].n : 0;
+const predict = (s, it) => { const fs = feats(it); return fs.reduce((a, f) => a + fscore(s, f), 0) / Math.sqrt(fs.length); };
+const uncert = (s, it) => { const fs = feats(it); return fs.reduce((a, f) => a + 1 / (1 + fn(s, f)), 0) / fs.length; };
+const ratedCount = () => Object.values(st.ratings).filter(r => r.rating in W).length;
+const unlockLevel = n => n >= 20 ? 3 : n >= 8 ? 2 : 1;
+
+function anchorFor(f, exclude) {
+  return Object.entries(st.ratings)
+    .filter(([id, r]) => id !== exclude && (r.rating === 'love' || r.rating === 'like') && BYID[id] && feats(BYID[id]).includes(f))
+    .sort((a, b) => (b[1].rating === 'love') - (a[1].rating === 'love') || b[1].ts - a[1].ts)[0];
+}
+
+function reason(s, it, m) {
+  const fs = it.tags.concat(['type:' + it.type]);
+  if (m === 'map') return 'Mapping the basics';
+  if (m === 'explore') {
+    const f = fs.slice().sort((a, b) => fn(s, a) - fn(s, b))[0];
+    return fn(s, f) === 0 ? 'New ground: nothing rated yet for ' + label(f).toLowerCase() : 'Checking again: ' + label(f).toLowerCase();
+  }
+  const pos = fs.filter(f => fscore(s, f) > 0.15).sort((a, b) => fscore(s, b) - fscore(s, a))[0];
+  const neg = fs.filter(f => fscore(s, f) < -0.2).sort((a, b) => fscore(s, a) - fscore(s, b))[0];
+  if (pos && neg) return 'Edge test: you lean toward ' + label(pos).toLowerCase() + ' but away from ' + label(neg).toLowerCase();
+  if (pos) {
+    const a = anchorFor(pos, it.id);
+    if (a) return (it.obs === 3 ? 'Deeper cut, because you ' : 'Because you ') + (a[1].rating === 'love' ? 'loved ' : 'liked ') + BYID[a[0]].title;
+    return 'More ' + label(pos).toLowerCase();
+  }
+  return 'Widening the net';
+}
+
+function pickNext() {
+  const s = stats(), n = ratedCount(), lvl = unlockLevel(n);
+  const open = it => !st.ratings[it.id] && (st.filter === 'all' || it.type === st.filter);
+  let pool = ITEMS.filter(it => open(it) && it.obs <= lvl);
+  if (!pool.length) pool = ITEMS.filter(open);
+  if (!pool.length) return null;
+  const m = n < 6 ? 'map' : Math.random() < 0.28 ? 'explore' : 'sharpen';
+  const last2 = st.recent.slice(-2);
+  let best = null, bv = -Infinity;
+  for (const it of pool) {
+    const p = predict(s, it), u = uncert(s, it);
+    let v = m === 'map' ? u * 2 + (it.obs === 1 ? 0.3 : 0) : m === 'explore' ? u * 2 + p * 0.3 : p + 0.6 * u;
+    if (st.filter === 'all' && last2.length === 2 && last2.every(t => t === it.type)) v -= 0.6;
+    if (it.obs === 3 && m !== 'explore' && p < 0.15) v -= 0.8;
+    v += Math.random() * 0.35;
+    if (v > bv) { bv = v; best = it; }
+  }
+  return { item: best, why: reason(s, best, m) };
+}
+
+function leanings() {
+  const s = stats();
+  const rows = Object.keys(s).filter(f => s[f].n >= 2).map(f => ({ f, score: fscore(s, f), n: s[f].n }));
+  return {
+    pos: rows.filter(r => r.score > 0.1).sort((a, b) => b.score - a.score).slice(0, 7),
+    neg: rows.filter(r => r.score < -0.1).sort((a, b) => a.score - b.score).slice(0, 4)
+  };
+}
+
+// ---------- storage ----------
+const LS = 'taste-calibrator-v1';
+function saveLocal() { try { localStorage.setItem(LS, JSON.stringify({ ratings: st.ratings, notes: $('notes').value })); } catch (e) {} }
+function loadLocal() { try { const d = JSON.parse(localStorage.getItem(LS) || 'null'); if (d) { st.ratings = d.ratings || {}; if (d.notes) $('notes').value = d.notes; } } catch (e) {} }
+
+async function writeRating(id, rec) {
+  saveLocal();
+  if (!db) return;
+  try {
+    const ref = db.collection('ratings').doc(id);
+    if (rec) await ref.set(rec); else await ref.delete();
+  } catch (e) { onDbError(e); }
+}
+let notesTimer = null, notesSaving = Promise.resolve();
+function saveNotes() {
+  saveLocal();
+  if (!db) return;
+  clearTimeout(notesTimer);
+  notesTimer = setTimeout(() => {
+    const text = $('notes').value;
+    notesSaving = notesSaving.then(() => db.doc('profile/notes').set({ text, ts: Date.now() })).catch(onDbError);
+  }, 800);
+}
+function onDbError(e) {
+  if (e && (e.code === 'invalid_argument' || e.code === 'not_granted' || e.code === 'revoked')) { setMode('readonly'); }
+  else toast('Could not save that one. Check your connection and try again.');
+}
+function setMode(m) {
+  mode = m;
+  const el = $('status');
+  el.className = 'status' + (m === 'db' ? ' ok' : m === 'connecting' ? '' : ' local');
+  el.textContent = m === 'db' ? 'Saved to your profile. Claude can read it.' : m === 'connecting' ? 'Connecting…' : m === 'readonly' ? 'View only. Ratings stay in this browser.' : 'Saved in this browser only. Use Copy profile.';
+}
+
+// ---------- UI ----------
+let toastTimer;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => t.hidden = true, 2600); }
+
+function showItem(item, why) {
+  st.current = item; st.why = why;
+  const body = $('cardBody');
+  if (!item) {
+    body.hidden = true;
+    let d = $('doneBox');
+    if (!d) { d = document.createElement('div'); d.id = 'doneBox'; d.className = 'done'; $('card').appendChild(d); }
+    d.hidden = false;
+    d.replaceChildren();
+    const h = document.createElement('h2'); h.className = 'title'; h.textContent = 'That’s the whole reel';
+    const p = document.createElement('p'); p.className = 'logline';
+    p.textContent = st.filter === 'all' ? 'You’ve been through every title here. Add notes on the right, then tell Claude you’re done.' : 'Nothing left in this category. Switch to Everything to keep going.';
+    d.append(h, p);
+    return;
+  }
+  const done = $('doneBox'); if (done) done.hidden = true;
+  body.hidden = false;
+  $('s-take').textContent = String(Object.keys(st.ratings).length + 1).padStart(3, '0');
+  $('s-type').textContent = TYPE_NAME[item.type];
+  $('s-year').textContent = item.year;
+  $('s-origin').textContent = ORIGIN[item.origin] || item.origin.toUpperCase();
+  $('why').textContent = why;
+  $('title').textContent = item.title;
+  $('creator').textContent = (item.type === 't' ? 'Created by ' : item.type === 'd' ? 'By ' : 'Directed by ') + item.creator;
+  $('logline').textContent = item.line;
+  const chips = $('chips'); chips.replaceChildren();
+  for (const t of item.tags) { const c = document.createElement('span'); c.className = 'chip'; c.textContent = label(t); chips.appendChild(c); }
+  const prior = st.ratings[item.id];
+  for (const r of ['love', 'like', 'dislike']) $('b-' + r).classList.toggle('on', !!prior && prior.rating === r);
+  const card = $('card'); card.classList.remove('out'); card.classList.remove('in'); void card.offsetWidth; card.classList.add('in');
+}
+
+function next() { const p = pickNext(); showItem(p && p.item, p ? p.why : ''); }
+
+function renderPanel() {
+  const vals = Object.values(st.ratings);
+  const c = { love: 0, like: 0, dislike: 0, skip: 0 };
+  vals.forEach(r => c[r.rating] = (c[r.rating] || 0) + 1);
+  for (const k in c) $('c-' + k).textContent = c[k];
+  const n = ratedCount();
+  $('meter').style.width = Math.min(100, n / GOAL * 100) + '%';
+  const lvl = unlockLevel(n);
+  $('stageText').replaceChildren('Stage: ', Object.assign(document.createElement('b'), { textContent: lvl === 1 ? 'Basics' : lvl === 2 ? 'Acclaimed picks' : 'Deep cuts' }));
+  $('goalText').textContent = n >= GOAL ? 'Enough to build. More makes it sharper.' : (GOAL - n) + ' more for a solid profile';
+
+  const L = leanings();
+  const max = Math.max(0.01, ...L.pos.map(r => r.score), ...L.neg.map(r => -r.score));
+  const fill = (el, rows, cls) => {
+    el.replaceChildren();
+    for (const r of rows) {
+      const row = document.createElement('div'); row.className = 'lean-row ' + cls;
+      const lb = document.createElement('span'); lb.className = 'lbl'; lb.textContent = (cls === 'neg' ? 'Not ' : '') + label(r.f);
+      const bar = document.createElement('span'); bar.className = 'bar';
+      const i = document.createElement('i'); i.style.width = Math.max(4, Math.abs(r.score) / max * 100) + '%'; bar.appendChild(i);
+      const nn = document.createElement('span'); nn.className = 'n'; nn.textContent = r.n; nn.title = r.n + ' ratings';
+      row.append(lb, bar, nn); el.appendChild(row);
+    }
+  };
+  fill($('leanPos'), L.pos, 'pos'); fill($('leanNeg'), L.neg, 'neg');
+  $('leanEmpty').hidden = L.pos.length + L.neg.length > 0;
+
+  const hist = $('hist'); hist.replaceChildren();
+  const entries = Object.entries(st.ratings).filter(([id]) => BYID[id]).sort((a, b) => b[1].ts - a[1].ts);
+  $('histCount').textContent = entries.length ? '(' + entries.length + ')' : '';
+  $('histEmpty').hidden = entries.length > 0;
+  for (const [id, r] of entries) {
+    const it = BYID[id];
+    const li = document.createElement('li'); const b = document.createElement('button'); b.id = 'h-' + id;
+    const t = document.createElement('span'); t.className = 'ht'; t.textContent = it.title;
+    const y = document.createElement('small'); y.textContent = it.year; t.appendChild(y);
+    const p = document.createElement('span'); p.className = 'pill ' + r.rating; p.textContent = r.rating === 'skip' ? 'not seen' : r.rating;
+    b.append(t, p); b.title = 'Change rating';
+    b.addEventListener('click', () => { showItem(it, 'Re-rating: currently ' + (r.rating === 'skip' ? 'not seen' : r.rating)); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    li.appendChild(b); hist.appendChild(li);
+  }
+  $('b-undo').disabled = !st.lastAction;
+}
+
+function rate(r) {
+  const it = st.current; if (!it) return;
+  const before = unlockLevel(ratedCount());
+  const prev = st.ratings[it.id] || null;
+  const rec = { title: it.title, year: it.year, type: it.type, rating: r, tags: it.tags, ts: Date.now() };
+  st.ratings[it.id] = rec;
+  st.lastAction = { id: it.id, prev };
+  st.recent.push(it.type);
+  writeRating(it.id, rec);
+  const after = unlockLevel(ratedCount());
+  if (after > before) toast(after === 2 ? 'Unlocked: acclaimed picks beyond the big hits' : 'Unlocked: deep cuts in the areas you like');
+  renderPanel();
+  const card = $('card');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) next(); else { card.classList.remove('in'); card.classList.add('out'); setTimeout(next, 200); }
+}
+
+function undo() {
+  const a = st.lastAction; if (!a) return;
+  if (a.prev) st.ratings[a.id] = a.prev; else delete st.ratings[a.id];
+  writeRating(a.id, a.prev);
+  st.lastAction = null;
+  renderPanel();
+  showItem(BYID[a.id], 'Undone. Rate it again');
+}
+
+function setFilter(f) {
+  st.filter = f;
+  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
+  next();
+}
+
+function profileJSON() {
+  const L = leanings();
+  const ratings = Object.entries(st.ratings).filter(([id]) => BYID[id]).map(([id, r]) => ({ id, title: BYID[id].title, year: BYID[id].year, type: TYPE_NAME[BYID[id].type], rating: r.rating }));
+  return JSON.stringify({
+    generatedAt: new Date().toISOString(),
+    notes: $('notes').value,
+    leaningsToward: L.pos.map(r => ({ feature: r.f, label: label(r.f), score: +r.score.toFixed(2), ratings: r.n })),
+    leaningsAway: L.neg.map(r => ({ feature: r.f, label: label(r.f), score: +r.score.toFixed(2), ratings: r.n })),
+    ratings
+  }, null, 2);
+}
+function exportProfile() {
+  const text = profileJSON();
+  const box = $('exportBox');
+  const fallback = () => { box.value = text; box.hidden = false; box.focus(); box.select(); toast('Select all and copy the text below'); };
+  try {
+    navigator.clipboard.writeText(text).then(() => toast('Copied. Paste it to Claude.'), fallback);
+  } catch (e) { fallback(); }
+}
+
+// ---------- wiring ----------
+['love', 'like', 'dislike'].forEach(r => $('b-' + r).addEventListener('click', () => rate(r)));
+$('b-skip').addEventListener('click', () => rate('skip'));
+$('b-undo').addEventListener('click', undo);
+$('b-export').addEventListener('click', exportProfile);
+$('notes').addEventListener('input', saveNotes);
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => setFilter(b.dataset.f)));
+document.addEventListener('keydown', e => {
+  if (e.target.closest && e.target.closest('textarea, input')) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  if (k === '1') rate('love'); else if (k === '2') rate('like'); else if (k === '3') rate('dislike');
+  else if (k === 's' || k === '0') rate('skip'); else if (k === 'u') undo();
+});
+
+loadLocal();
+renderPanel();
+next();
+
+(async () => {
+  try { db = window.claude && window.claude.use ? await window.claude.use('db') : null; } catch (e) { db = null; }
+  if (!db) { setMode('local'); return; }
+  setMode('db');
+  const timer = setTimeout(() => { if (mode === 'db') $('status').textContent = 'Can’t reach your saved profile yet. Ratings are kept in this browser meanwhile.'; }, 10000);
+  try { const n = await db.doc('profile/notes').get(); if (n.exists && n.data().text && !$('notes').value) $('notes').value = n.data().text; } catch (e) {}
+  db.collection('ratings').onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(timer); setMode('db'); }
+    const fromDb = {};
+    snap.docs.forEach(d => { const v = d.data(); if (v && v.rating) fromDb[d.id] = v; });
+    // Carry over anything rated in this browser before the profile store was reachable.
+    for (const [id, r] of Object.entries(st.ratings)) if (!fromDb[id] && !snap.metadata.fromCache && !st._synced) { fromDb[id] = r; writeRating(id, r); }
+    if (!snap.metadata.fromCache) st._synced = true;
+    st.ratings = fromDb;
+    saveLocal();
+    renderPanel();
+    if (!st.current || (st.ratings[st.current.id] && !st.why.startsWith('Re-rating') && !st.why.startsWith('Undone'))) next();
+  }, err => { clearTimeout(timer); setMode('local'); });
+})();
+</script>

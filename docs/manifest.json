@@ -1,0 +1,106 @@
+{
+ "id": "personal.taste.catalogs",
+ "version": "1.0.20261129",
+ "name": "For You",
+ "description": "Personal channels built from your own ratings: new releases picked for your taste, plus curated rows. Streams come from your other add-ons, such as Torrentio.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "new-for-you",
+   "name": "New for You"
+  },
+  {
+   "type": "series",
+   "id": "new-for-you",
+   "name": "New for You"
+  },
+  {
+   "type": "movie",
+   "id": "nhu",
+   "name": "Natural History Unit"
+  },
+  {
+   "type": "series",
+   "id": "nhu",
+   "name": "Natural History Unit"
+  },
+  {
+   "type": "movie",
+   "id": "casefiles",
+   "name": "Case Files"
+  },
+  {
+   "type": "series",
+   "id": "casefiles",
+   "name": "Case Files"
+  },
+  {
+   "type": "movie",
+   "id": "unexpected",
+   "name": "Hitchcock & the Unexpected"
+  },
+  {
+   "type": "series",
+   "id": "unexpected",
+   "name": "Hitchcock & the Unexpected"
+  },
+  {
+   "type": "movie",
+   "id": "comedy",
+   "name": "Comedy Greats"
+  },
+  {
+   "type": "series",
+   "id": "comedy",
+   "name": "Comedy Greats"
+  },
+  {
+   "type": "movie",
+   "id": "britcrime",
+   "name": "British Crime & Mystery"
+  },
+  {
+   "type": "series",
+   "id": "britcrime",
+   "name": "British Crime & Mystery"
+  },
+  {
+   "type": "movie",
+   "id": "darkwit",
+   "name": "Dark & Witty Crime"
+  },
+  {
+   "type": "series",
+   "id": "darkwit",
+   "name": "Dark & Witty Crime"
+  },
+  {
+   "type": "movie",
+   "id": "newhollywood",
+   "name": "Nicholson & New Hollywood"
+  },
+  {
+   "type": "movie",
+   "id": "smartscifi",
+   "name": "Smart Sci-Fi"
+  },
+  {
+   "type": "series",
+   "id": "smartscifi",
+   "name": "Smart Sci-Fi"
+  }
+ ],
+ "behaviorHints": {
+  "configurable": false
+ }
+}
