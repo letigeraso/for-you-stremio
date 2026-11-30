@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29",
+ "built": "2026-11-30",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -92,7 +92,7 @@
    "year": "2026",
    "poster": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
    "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-   "why": "For your taste in psychological thriller and dark comedy",
+   "why": "For your taste in dark comedy and psychological thriller",
    "ratings": "IMDb 6.2 · RT 89%",
    "imdbRating": 6.2,
    "score": 2.62
@@ -122,18 +122,6 @@
    "score": 2.41
   },
   {
-   "imdb": "tt12042730",
-   "tmdb": 687163,
-   "name": "Project Hail Mary",
-   "year": "2026",
-   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-   "why": "Because you liked Interstellar",
-   "ratings": "IMDb 8.2 · RT 95% · MC 77",
-   "imdbRating": 8.2,
-   "score": 2.31
-  },
-  {
    "imdb": "tt32430579",
    "tmdb": 1171145,
    "name": "Crime 101",
@@ -144,30 +132,6 @@
    "ratings": "IMDb 6.8 · RT 88% · MC 68",
    "imdbRating": 6.8,
    "score": 2.26
-  },
-  {
-   "imdb": "tt32572716",
-   "tmdb": 1629369,
-   "name": "The Truth and Tragedy of Moriah Wilson",
-   "year": "2026",
-   "poster": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
-   "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in murder investigation and true crime",
-   "ratings": "IMDb 6.6 · RT 80%",
-   "imdbRating": 6.6,
-   "score": 2.22
-  },
-  {
-   "imdb": "tt35298123",
-   "tmdb": 1240889,
-   "name": "Teenage Sex and Death at Camp Miasma",
-   "year": "2026",
-   "poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
-   "overview": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
-   "why": "For your taste in serial killer and horror",
-   "ratings": "IMDb 6.4 · RT 94% · MC 89",
-   "imdbRating": 6.4,
-   "score": 2.21
   },
   {
    "imdb": "tt32252801",
@@ -215,18 +179,6 @@
    "why": "Because you loved Fargo",
    "ratings": "IMDb 6.3 · RT 78% · MC 63",
    "imdbRating": 6.3,
-   "score": 2.06
-  },
-  {
-   "imdb": "tt35672862",
-   "tmdb": 1430077,
-   "name": "Hokum",
-   "year": "2026",
-   "poster": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
-   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
-   "why": "Because you liked The Wicker Man",
-   "ratings": "IMDb 6.6 · RT 90% · MC 76",
-   "imdbRating": 6.6,
    "score": 2.06
   },
   {
@@ -362,6 +314,18 @@
    "score": 1.81
   },
   {
+   "imdb": "tt12042730",
+   "tmdb": 687163,
+   "name": "Project Hail Mary",
+   "year": "2026",
+   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "why": "For your taste in science fiction and adventure",
+   "ratings": "IMDb 8.2 · RT 95% · MC 77",
+   "imdbRating": 8.2,
+   "score": 1.81
+  },
+  {
    "imdb": "tt32642706",
    "tmdb": 1306368,
    "name": "The Rip",
@@ -410,6 +374,18 @@
    "score": 1.6
   },
   {
+   "imdb": "tt35672862",
+   "tmdb": 1430077,
+   "name": "Hokum",
+   "year": "2026",
+   "poster": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
+   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
+   "why": "For your taste in folk horror and thriller",
+   "ratings": "IMDb 6.6 · RT 90% · MC 76",
+   "imdbRating": 6.6,
+   "score": 1.56
+  },
+  {
    "imdb": "tt43619305",
    "tmdb": 1723460,
    "name": "A Toxic Love Story",
@@ -420,6 +396,30 @@
    "ratings": "IMDb 6.6 · RT 100%",
    "imdbRating": 6.6,
    "score": 1.55
+  },
+  {
+   "imdb": "tt32368068",
+   "tmdb": 1309373,
+   "name": "Whispers in the Woods",
+   "year": "2025",
+   "poster": "/6UCVRxRpZRXfDUPu9vwoGUEPYQ3.jpg",
+   "overview": "In the heart of the tranquil Vosges forests, where lynxes, bears and deer roam freely, Vincent Munier accompanies his father on his expeditions. He not only seeks to capture the visual wonders of this forest kingdom, but also aims to make its sounds audible. Every whisper of the forest is a reminder of the knowledge of nature that his father once imbued in him – knowledge that Vincent now passes on to his own son. Vincent Munier combines breathtaking footage of nature and its sounds to create a fairytale-like cinematic experience that slows time down.",
+   "why": "For your taste in nature documentary",
+   "ratings": "IMDb 7.7",
+   "imdbRating": 7.7,
+   "score": 1.53
+  },
+  {
+   "imdb": "tt15047880",
+   "tmdb": 1275779,
+   "name": "Disclosure Day",
+   "year": "2026",
+   "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+   "overview": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
+   "why": "For your taste in thriller and science fiction",
+   "ratings": "IMDb 6.4 · RT 79% · MC 74",
+   "imdbRating": 6.4,
+   "score": 1.44
   }
  ],
  "tv": [
@@ -494,18 +494,6 @@
    "ratings": "IMDb 7.9",
    "imdbRating": 7.9,
    "score": 2.9
-  },
-  {
-   "imdb": "tt43717420",
-   "tmdb": 323411,
-   "name": "The Vampire Lestat",
-   "year": "2026",
-   "poster": "/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
-   "overview": "The Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Conversion.",
-   "why": "Because you liked Severance",
-   "ratings": "IMDb 8.0 · RT 96%",
-   "imdbRating": 8.0,
-   "score": 2.79
   },
   {
    "imdb": "tt39980704",
@@ -586,7 +574,7 @@
    "year": "2011",
    "poster": "/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "why": "New episodes. For your taste in anthology and serial killer",
+   "why": "New episodes. For your taste in serial killer and anthology",
    "ratings": "IMDb 7.9 · RT 75% · MC 65",
    "imdbRating": 7.9,
    "score": 2.55
@@ -649,18 +637,6 @@
    "why": "New episodes. For your taste in detective and mystery",
    "ratings": "IMDb 7.1 · RT 77% · MC 64",
    "imdbRating": 7.1,
-   "score": 2.4
-  },
-  {
-   "imdb": "tt31842126",
-   "tmdb": 249565,
-   "name": "The Good Daughter",
-   "year": "2026",
-   "poster": "/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
-   "overview": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she’s forced to confront her own demons as the case twists through one shocking revelation after another. In the end, both she and Samantha find themselves wondering if the price of being the good daughter was worth it after all.",
-   "why": "For your taste in psychological thriller and crime",
-   "ratings": "IMDb 7.7 · RT 80% · MC 64",
-   "imdbRating": 7.7,
    "score": 2.4
   },
   {
@@ -760,6 +736,18 @@
    "score": 2.24
   },
   {
+   "imdb": "tt21906238",
+   "tmdb": 208921,
+   "name": "Rivals",
+   "year": "2024",
+   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
+   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
+   "why": "New episodes. Because you liked Halt and Catch Fire",
+   "ratings": "IMDb 7.9 · RT 95% · MC 85",
+   "imdbRating": 7.9,
+   "score": 2.23
+  },
+  {
    "imdb": "tt11218290",
    "tmdb": 218347,
    "name": "Sweetpea",
@@ -841,6 +829,18 @@
    "why": "For your taste in mystery and drama",
    "ratings": "IMDb 6.2 · RT 87% · MC 70",
    "imdbRating": 6.2,
+   "score": 1.98
+  },
+  {
+   "imdb": "tt11846996",
+   "tmdb": 126167,
+   "name": "Vigil",
+   "year": "2021",
+   "poster": "/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
+   "overview": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
+   "why": "New episodes. For your taste in crime and drama",
+   "ratings": "IMDb 7.4 · RT 66% · MC 73",
+   "imdbRating": 7.4,
    "score": 1.98
   }
  ]
