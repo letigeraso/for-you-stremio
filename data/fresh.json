@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30",
+ "built": "2026-12-01",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -24,18 +24,6 @@
    "ratings": "IMDb 6.4 · RT 92% · MC 67",
    "imdbRating": 6.4,
    "score": 3.28
-  },
-  {
-   "imdb": "tt29714073",
-   "tmdb": 1198654,
-   "name": "Bad Apples",
-   "year": "2026",
-   "poster": "/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
-   "overview": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
-   "why": "For your taste in dark comedy and thriller",
-   "ratings": "IMDb 6.7 · RT 84% · MC 63",
-   "imdbRating": 6.7,
-   "score": 3.12
   },
   {
    "imdb": "tt1341338",
@@ -92,7 +80,7 @@
    "year": "2026",
    "poster": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
    "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-   "why": "For your taste in dark comedy and psychological thriller",
+   "why": "For your taste in psychological thriller and dark comedy",
    "ratings": "IMDb 6.2 · RT 89%",
    "imdbRating": 6.2,
    "score": 2.62
@@ -120,6 +108,18 @@
    "ratings": "IMDb 7.4 · RT 95% · MC 82",
    "imdbRating": 7.4,
    "score": 2.41
+  },
+  {
+   "imdb": "tt12042730",
+   "tmdb": 687163,
+   "name": "Project Hail Mary",
+   "year": "2026",
+   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "why": "Because you liked Interstellar",
+   "ratings": "IMDb 8.2 · RT 95% · MC 77",
+   "imdbRating": 8.2,
+   "score": 2.31
   },
   {
    "imdb": "tt32430579",
@@ -314,18 +314,6 @@
    "score": 1.81
   },
   {
-   "imdb": "tt12042730",
-   "tmdb": 687163,
-   "name": "Project Hail Mary",
-   "year": "2026",
-   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-   "why": "For your taste in science fiction and adventure",
-   "ratings": "IMDb 8.2 · RT 95% · MC 77",
-   "imdbRating": 8.2,
-   "score": 1.81
-  },
-  {
    "imdb": "tt32642706",
    "tmdb": 1306368,
    "name": "The Rip",
@@ -386,18 +374,6 @@
    "score": 1.56
   },
   {
-   "imdb": "tt43619305",
-   "tmdb": 1723460,
-   "name": "A Toxic Love Story",
-   "year": "2026",
-   "poster": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
-   "overview": "A string of threatening emails escalates into a revenge plot involving a newly married US marshal and his ex-girlfriend.",
-   "why": "Because you liked American Murder: The Family Next Door",
-   "ratings": "IMDb 6.6 · RT 100%",
-   "imdbRating": 6.6,
-   "score": 1.55
-  },
-  {
    "imdb": "tt32368068",
    "tmdb": 1309373,
    "name": "Whispers in the Woods",
@@ -410,6 +386,18 @@
    "score": 1.53
   },
   {
+   "imdb": "tt36590417",
+   "tmdb": 1504358,
+   "name": "Don't Say Good Luck",
+   "year": "2026",
+   "poster": "/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
+   "overview": "Sophie Birenbaum is ready for the spotlight as the lead in her high school musical—until she's suddenly facing more drama at home than on the stage.",
+   "why": "Because you liked Lady Bird",
+   "ratings": "IMDb 6.8 · RT 93% · MC 73",
+   "imdbRating": 6.8,
+   "score": 1.5
+  },
+  {
    "imdb": "tt15047880",
    "tmdb": 1275779,
    "name": "Disclosure Day",
@@ -419,6 +407,18 @@
    "why": "For your taste in thriller and science fiction",
    "ratings": "IMDb 6.4 · RT 79% · MC 74",
    "imdbRating": 6.4,
+   "score": 1.44
+  },
+  {
+   "imdb": "tt13609648",
+   "tmdb": 1503762,
+   "name": "Sense and Sensibility",
+   "year": "2026",
+   "poster": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+   "overview": "A charming, witty, and deeply relatable story of love and sisterhood.",
+   "why": "For your taste in drama and romance",
+   "ratings": "IMDb 7.2 · RT 78% · MC 71",
+   "imdbRating": 7.2,
    "score": 1.44
   }
  ],
@@ -434,18 +434,6 @@
    "ratings": "IMDb 7.8 · RT 99% · MC 81",
    "imdbRating": 7.8,
    "score": 3.55
-  },
-  {
-   "imdb": "tt43476716",
-   "tmdb": 325188,
-   "name": "Worst Neighbor Ever",
-   "year": "2026",
-   "poster": "/1WarGMl1xR0l7ut72putZcgrCJS.jpg",
-   "overview": "This intense documentary series details true stories of neighbors gone bad, from heinous fraud schemes to senseless acts of violent retribution.",
-   "why": "Because you loved Tiger King",
-   "ratings": "IMDb 7.1 · RT 75%",
-   "imdbRating": 7.1,
-   "score": 3.44
   },
   {
    "imdb": "tt26598805",
@@ -574,10 +562,22 @@
    "year": "2011",
    "poster": "/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "why": "New episodes. For your taste in serial killer and anthology",
+   "why": "New episodes. For your taste in anthology and serial killer",
    "ratings": "IMDb 7.9 · RT 75% · MC 65",
    "imdbRating": 7.9,
    "score": 2.55
+  },
+  {
+   "imdb": "tt43661815",
+   "tmdb": 323557,
+   "name": "Lion",
+   "year": "2026",
+   "poster": "/mvFQIZo2DG1pyiINL2bDa5QNR4O.jpg",
+   "overview": "The extraordinary true story of lion cub Kio, on his journey to become a king.",
+   "why": "For your taste in nature documentary",
+   "ratings": "IMDb 8.1 · RT 100%",
+   "imdbRating": 8.1,
+   "score": 2.52
   },
   {
    "imdb": "tt27995113",
@@ -736,16 +736,16 @@
    "score": 2.24
   },
   {
-   "imdb": "tt21906238",
-   "tmdb": 208921,
-   "name": "Rivals",
-   "year": "2024",
-   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
-   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-   "why": "New episodes. Because you liked Halt and Catch Fire",
-   "ratings": "IMDb 7.9 · RT 95% · MC 85",
-   "imdbRating": 7.9,
-   "score": 2.23
+   "imdb": "tt36786185",
+   "tmdb": 308007,
+   "name": "The Altruists",
+   "year": "2026",
+   "poster": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+   "overview": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
+   "why": "Because you loved Chernobyl",
+   "ratings": "IMDb 6.3 · RT 77% · MC 65",
+   "imdbRating": 6.3,
+   "score": 2.22
   },
   {
    "imdb": "tt11218290",
