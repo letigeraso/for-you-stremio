@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01",
+ "built": "2026-12-03",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -24,6 +24,18 @@
    "ratings": "IMDb 6.4 · RT 92% · MC 67",
    "imdbRating": 6.4,
    "score": 3.28
+  },
+  {
+   "imdb": "tt29714073",
+   "tmdb": 1198654,
+   "name": "Bad Apples",
+   "year": "2026",
+   "poster": "/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+   "overview": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
+   "why": "For your taste in dark comedy and thriller",
+   "ratings": "IMDb 6.7 · RT 84% · MC 63",
+   "imdbRating": 6.7,
+   "score": 3.12
   },
   {
    "imdb": "tt1341338",
@@ -81,21 +93,9 @@
    "poster": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
    "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
    "why": "For your taste in psychological thriller and dark comedy",
-   "ratings": "IMDb 6.2 · RT 89%",
-   "imdbRating": 6.2,
+   "ratings": "IMDb 6.1 · RT 90%",
+   "imdbRating": 6.1,
    "score": 2.62
-  },
-  {
-   "imdb": "tt31189315",
-   "tmdb": 1159206,
-   "name": "Father Mother Sister Brother",
-   "year": "2025",
-   "poster": "/96O3Ol3f2veMxAxYqsML8rOumB9.jpg",
-   "overview": "Estranged siblings reunite after years apart, forced to confront unresolved tensions and reevaluate their strained relationships with their emotionally distant parents.",
-   "why": "Because you liked Aftersun",
-   "ratings": "IMDb 6.5 · RT 81% · MC 76",
-   "imdbRating": 6.5,
-   "score": 2.58
   },
   {
    "imdb": "tt14173636",
@@ -132,6 +132,18 @@
    "ratings": "IMDb 6.8 · RT 88% · MC 68",
    "imdbRating": 6.8,
    "score": 2.26
+  },
+  {
+   "imdb": "tt35298123",
+   "tmdb": 1240889,
+   "name": "Teenage Sex and Death at Camp Miasma",
+   "year": "2026",
+   "poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+   "overview": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+   "why": "For your taste in serial killer and horror",
+   "ratings": "IMDb 6.4 · RT 94% · MC 89",
+   "imdbRating": 6.4,
+   "score": 2.21
   },
   {
    "imdb": "tt32252801",
@@ -182,6 +194,18 @@
    "score": 2.06
   },
   {
+   "imdb": "tt35672862",
+   "tmdb": 1430077,
+   "name": "Hokum",
+   "year": "2026",
+   "poster": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
+   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
+   "why": "Because you liked The Wicker Man",
+   "ratings": "IMDb 6.6 · RT 90% · MC 76",
+   "imdbRating": 6.6,
+   "score": 2.06
+  },
+  {
    "imdb": "tt35237771",
    "tmdb": 1451867,
    "name": "Ghost Elephants",
@@ -213,9 +237,9 @@
    "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "why": "For your taste in documentary",
-   "ratings": "IMDb 8.9 · RT 97% · MC 97",
-   "imdbRating": 8.9,
-   "score": 1.97
+   "ratings": "IMDb 8.8 · RT 97% · MC 97",
+   "imdbRating": 8.8,
+   "score": 1.96
   },
   {
    "imdb": "tt33071426",
@@ -338,6 +362,18 @@
    "score": 1.72
   },
   {
+   "imdb": "tt35511966",
+   "tmdb": 1422041,
+   "name": "LA BOLA NEGRA",
+   "year": "2026",
+   "poster": "/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+   "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "why": "For your taste in drama",
+   "ratings": "IMDb 8.2 · RT 85% · MC 78",
+   "imdbRating": 8.2,
+   "score": 1.71
+  },
+  {
    "imdb": "tt26657236",
    "tmdb": 1083381,
    "name": "Backrooms",
@@ -362,18 +398,6 @@
    "score": 1.6
   },
   {
-   "imdb": "tt35672862",
-   "tmdb": 1430077,
-   "name": "Hokum",
-   "year": "2026",
-   "poster": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
-   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
-   "why": "For your taste in folk horror and thriller",
-   "ratings": "IMDb 6.6 · RT 90% · MC 76",
-   "imdbRating": 6.6,
-   "score": 1.56
-  },
-  {
    "imdb": "tt32368068",
    "tmdb": 1309373,
    "name": "Whispers in the Woods",
@@ -396,30 +420,6 @@
    "ratings": "IMDb 6.8 · RT 93% · MC 73",
    "imdbRating": 6.8,
    "score": 1.5
-  },
-  {
-   "imdb": "tt15047880",
-   "tmdb": 1275779,
-   "name": "Disclosure Day",
-   "year": "2026",
-   "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
-   "overview": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
-   "why": "For your taste in thriller and science fiction",
-   "ratings": "IMDb 6.4 · RT 79% · MC 74",
-   "imdbRating": 6.4,
-   "score": 1.44
-  },
-  {
-   "imdb": "tt13609648",
-   "tmdb": 1503762,
-   "name": "Sense and Sensibility",
-   "year": "2026",
-   "poster": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
-   "overview": "A charming, witty, and deeply relatable story of love and sisterhood.",
-   "why": "For your taste in drama and romance",
-   "ratings": "IMDb 7.2 · RT 78% · MC 71",
-   "imdbRating": 7.2,
-   "score": 1.44
   }
  ],
  "tv": [
@@ -445,7 +445,7 @@
    "why": "Because you loved Fargo",
    "ratings": "IMDb 7.4 · RT 84% · MC 70",
    "imdbRating": 7.4,
-   "score": 3.17
+   "score": 3.13
   },
   {
    "imdb": "tt31510819",
@@ -484,18 +484,6 @@
    "score": 2.9
   },
   {
-   "imdb": "tt39980704",
-   "tmdb": 314360,
-   "name": "YAGA",
-   "year": "2026",
-   "poster": "/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
-   "overview": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
-   "why": "Because you liked Dark",
-   "ratings": "IMDb 6.6 · RT 75% · MC 64",
-   "imdbRating": 6.6,
-   "score": 2.76
-  },
-  {
    "imdb": "tt36458668",
    "tmdb": 289517,
    "name": "Dead-End Job",
@@ -506,6 +494,18 @@
    "ratings": "IMDb 6.9 · RT 100%",
    "imdbRating": 6.9,
    "score": 2.76
+  },
+  {
+   "imdb": "tt39980704",
+   "tmdb": 314360,
+   "name": "YAGA",
+   "year": "2026",
+   "poster": "/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
+   "overview": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
+   "why": "Because you liked Dark",
+   "ratings": "IMDb 6.4 · RT 75% · MC 64",
+   "imdbRating": 6.4,
+   "score": 2.74
   },
   {
    "imdb": "tt2396135",
@@ -526,7 +526,7 @@
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked The Leftovers",
+   "why": "New episodes. Because you liked Twin Peaks",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
    "score": 2.68
@@ -580,6 +580,18 @@
    "score": 2.52
   },
   {
+   "imdb": "tt38336631",
+   "tmdb": 300523,
+   "name": "The Blue Road",
+   "year": "2026",
+   "poster": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+   "overview": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
+   "why": "For your taste in detective and crime",
+   "ratings": "IMDb 7.1",
+   "imdbRating": 7.1,
+   "score": 2.5
+  },
+  {
    "imdb": "tt27995113",
    "tmdb": 225385,
    "name": "Black Doves",
@@ -590,18 +602,6 @@
    "ratings": "IMDb 7.2 · RT 94% · MC 80",
    "imdbRating": 7.2,
    "score": 2.5
-  },
-  {
-   "imdb": "tt38336631",
-   "tmdb": 300523,
-   "name": "The Blue Road",
-   "year": "2026",
-   "poster": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-   "overview": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
-   "why": "For your taste in detective and crime",
-   "ratings": "IMDb 7.1",
-   "imdbRating": 7.1,
-   "score": 2.47
   },
   {
    "imdb": "tt0862614",
@@ -707,9 +707,9 @@
    "poster": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
    "overview": "Philomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of AI holds. Cunk will attempt to demystify it all while sitting in lumpy seats with stale popcorn, asking herself where did cinema come from? And why? What does it want? And why can't it tell us?",
    "why": "For your taste in deadpan and comedy",
-   "ratings": "IMDb 7.4 · RT 88% · MC 69",
+   "ratings": "IMDb 7.4 · RT 89% · MC 69",
    "imdbRating": 7.4,
-   "score": 2.27
+   "score": 2.28
   },
   {
    "imdb": "tt32066226",
@@ -779,9 +779,33 @@
    "poster": "/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
    "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
    "why": "New episodes. For your taste in psychological thriller and mystery",
-   "ratings": "IMDb 7.7 · RT 90% · MC 73",
+   "ratings": "IMDb 7.7 · RT 89% · MC 73",
    "imdbRating": 7.7,
-   "score": 2.16
+   "score": 2.15
+  },
+  {
+   "imdb": "tt33332385",
+   "tmdb": 270476,
+   "name": "Widow's Bay",
+   "year": "2026",
+   "poster": "/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+   "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
+   "why": "New episodes. For your taste in folk horror and mystery",
+   "ratings": "IMDb 8.1 · RT 98% · MC 78",
+   "imdbRating": 8.1,
+   "score": 2.14
+  },
+  {
+   "imdb": "tt11846996",
+   "tmdb": 126167,
+   "name": "Vigil",
+   "year": "2021",
+   "poster": "/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
+   "overview": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
+   "why": "New episodes. For your taste in crime and drama",
+   "ratings": "IMDb 7.3 · RT 66% · MC 83",
+   "imdbRating": 7.3,
+   "score": 2.07
   },
   {
    "imdb": "tt16418808",
@@ -818,30 +842,6 @@
    "ratings": "IMDb 7.5 · RT 98% · MC 79",
    "imdbRating": 7.5,
    "score": 1.99
-  },
-  {
-   "imdb": "tt35934755",
-   "tmdb": 285322,
-   "name": "Below",
-   "year": "2026",
-   "poster": "/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
-   "overview": "When a mysterious sea creature terrorizes a small Newfoundland town, a hard-bitten fisherman and his family fight to protect their close-knit community.",
-   "why": "For your taste in mystery and drama",
-   "ratings": "IMDb 6.2 · RT 87% · MC 70",
-   "imdbRating": 6.2,
-   "score": 1.98
-  },
-  {
-   "imdb": "tt11846996",
-   "tmdb": 126167,
-   "name": "Vigil",
-   "year": "2021",
-   "poster": "/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
-   "overview": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
-   "why": "New episodes. For your taste in crime and drama",
-   "ratings": "IMDb 7.4 · RT 66% · MC 73",
-   "imdbRating": 7.4,
-   "score": 1.98
   }
  ]
 }
