@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03",
+ "built": "2026-12-04",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -24,18 +24,6 @@
    "ratings": "IMDb 6.4 · RT 92% · MC 67",
    "imdbRating": 6.4,
    "score": 3.28
-  },
-  {
-   "imdb": "tt29714073",
-   "tmdb": 1198654,
-   "name": "Bad Apples",
-   "year": "2026",
-   "poster": "/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
-   "overview": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
-   "why": "For your taste in dark comedy and thriller",
-   "ratings": "IMDb 6.7 · RT 84% · MC 63",
-   "imdbRating": 6.7,
-   "score": 3.12
   },
   {
    "imdb": "tt1341338",
@@ -108,18 +96,6 @@
    "ratings": "IMDb 7.4 · RT 95% · MC 82",
    "imdbRating": 7.4,
    "score": 2.41
-  },
-  {
-   "imdb": "tt12042730",
-   "tmdb": 687163,
-   "name": "Project Hail Mary",
-   "year": "2026",
-   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-   "why": "Because you liked Interstellar",
-   "ratings": "IMDb 8.2 · RT 95% · MC 77",
-   "imdbRating": 8.2,
-   "score": 2.31
   },
   {
    "imdb": "tt32430579",
@@ -266,6 +242,18 @@
    "score": 1.92
   },
   {
+   "imdb": "tt38984577",
+   "tmdb": 1584619,
+   "name": "Murder in Monaco",
+   "year": "2025",
+   "poster": "/hW93OYJnnHwGaGa4S2mNxlEhgsF.jpg",
+   "overview": "Monaco, 1999. One of the world's richest men dies in his penthouse. This documentary unpacks the mysterious murder of billionaire banker, Edmond Safra.",
+   "why": "For your taste in true crime and documentary",
+   "ratings": "IMDb 6.5",
+   "imdbRating": 6.5,
+   "score": 1.9
+  },
+  {
    "imdb": "tt32358390",
    "tmdb": 1290418,
    "name": "The Cycle",
@@ -335,6 +323,18 @@
    "why": "For your taste in thriller and history",
    "ratings": "IMDb 7.3 · RT 89% · MC 69",
    "imdbRating": 7.3,
+   "score": 1.81
+  },
+  {
+   "imdb": "tt12042730",
+   "tmdb": 687163,
+   "name": "Project Hail Mary",
+   "year": "2026",
+   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "why": "For your taste in science fiction and adventure",
+   "ratings": "IMDb 8.2 · RT 95% · MC 77",
+   "imdbRating": 8.2,
    "score": 1.81
   },
   {
@@ -484,6 +484,18 @@
    "score": 2.9
   },
   {
+   "imdb": "tt43717420",
+   "tmdb": 323411,
+   "name": "The Vampire Lestat",
+   "year": "2026",
+   "poster": "/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
+   "overview": "The Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Conversion.",
+   "why": "Because you liked Severance",
+   "ratings": "IMDb 8.0 · RT 96%",
+   "imdbRating": 8.0,
+   "score": 2.79
+  },
+  {
    "imdb": "tt36458668",
    "tmdb": 289517,
    "name": "Dead-End Job",
@@ -526,7 +538,7 @@
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked Twin Peaks",
+   "why": "New episodes. Because you liked Dark",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
    "score": 2.68
@@ -566,18 +578,6 @@
    "ratings": "IMDb 7.9 · RT 75% · MC 65",
    "imdbRating": 7.9,
    "score": 2.55
-  },
-  {
-   "imdb": "tt43661815",
-   "tmdb": 323557,
-   "name": "Lion",
-   "year": "2026",
-   "poster": "/mvFQIZo2DG1pyiINL2bDa5QNR4O.jpg",
-   "overview": "The extraordinary true story of lion cub Kio, on his journey to become a king.",
-   "why": "For your taste in nature documentary",
-   "ratings": "IMDb 8.1 · RT 100%",
-   "imdbRating": 8.1,
-   "score": 2.52
   },
   {
    "imdb": "tt38336631",

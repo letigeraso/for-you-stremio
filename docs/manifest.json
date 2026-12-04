@@ -1,6 +1,6 @@
 {
  "id": "personal.taste.catalogs",
- "version": "1.0.20261203",
+ "version": "1.0.20261204",
  "name": "For You",
  "description": "Personal channels built from your own ratings: new releases picked for your taste, plus curated rows. Streams come from your other add-ons, such as Torrentio.",
  "resources": [
