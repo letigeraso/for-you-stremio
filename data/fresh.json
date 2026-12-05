@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04",
+ "built": "2026-12-05",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -98,6 +98,42 @@
    "score": 2.41
   },
   {
+   "imdb": "tt39140662",
+   "tmdb": 1595481,
+   "name": "Kidnapped: Elizabeth Smart",
+   "year": "2026",
+   "poster": "/8yuMPfz154d0PqX5PFXmgCCuTGd.jpg",
+   "overview": "Elizabeth Smart's harrowing abduction at 14 from her family's Utah home unfolds through her own words and never-before-seen material in this documentary.",
+   "why": "For your taste in true crime and documentary",
+   "ratings": "IMDb 6.7 · RT 100%",
+   "imdbRating": 6.7,
+   "score": 2.36
+  },
+  {
+   "imdb": "tt45368240",
+   "tmdb": 1765072,
+   "name": "You Can See Everything",
+   "year": "2026",
+   "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "why": "For your taste in documentary",
+   "ratings": "IMDb 8.8 · RT 97% · MC 97",
+   "imdbRating": 8.8,
+   "score": 2.36
+  },
+  {
+   "imdb": "tt12042730",
+   "tmdb": 687163,
+   "name": "Project Hail Mary",
+   "year": "2026",
+   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+   "why": "Because you liked Interstellar",
+   "ratings": "IMDb 8.2 · RT 95% · MC 77",
+   "imdbRating": 8.2,
+   "score": 2.31
+  },
+  {
    "imdb": "tt32430579",
    "tmdb": 1171145,
    "name": "Crime 101",
@@ -108,6 +144,18 @@
    "ratings": "IMDb 6.8 · RT 88% · MC 68",
    "imdbRating": 6.8,
    "score": 2.26
+  },
+  {
+   "imdb": "tt32572716",
+   "tmdb": 1629369,
+   "name": "The Truth and Tragedy of Moriah Wilson",
+   "year": "2026",
+   "poster": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
+   "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
+   "why": "For your taste in true crime and murder investigation",
+   "ratings": "IMDb 6.6 · RT 80%",
+   "imdbRating": 6.6,
+   "score": 2.22
   },
   {
    "imdb": "tt35298123",
@@ -174,7 +222,7 @@
    "tmdb": 1430077,
    "name": "Hokum",
    "year": "2026",
-   "poster": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
+   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
    "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
    "why": "Because you liked The Wicker Man",
    "ratings": "IMDb 6.6 · RT 90% · MC 76",
@@ -204,18 +252,6 @@
    "ratings": "IMDb 6.1 · RT 86% · MC 69",
    "imdbRating": 6.1,
    "score": 2.02
-  },
-  {
-   "imdb": "tt45368240",
-   "tmdb": 1765072,
-   "name": "You Can See Everything",
-   "year": "2026",
-   "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-   "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-   "why": "For your taste in documentary",
-   "ratings": "IMDb 8.8 · RT 97% · MC 97",
-   "imdbRating": 8.8,
-   "score": 1.96
   },
   {
    "imdb": "tt33071426",
@@ -251,18 +287,6 @@
    "why": "For your taste in true crime and documentary",
    "ratings": "IMDb 6.5",
    "imdbRating": 6.5,
-   "score": 1.9
-  },
-  {
-   "imdb": "tt32358390",
-   "tmdb": 1290418,
-   "name": "The Cycle",
-   "year": "2026",
-   "poster": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-   "overview": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
-   "why": "For your taste in thriller and horror",
-   "ratings": "IMDb 6.3 · RT 96% · MC 59",
-   "imdbRating": 6.3,
    "score": 1.9
   },
   {
@@ -302,6 +326,42 @@
    "score": 1.88
   },
   {
+   "imdb": "tt44568097",
+   "tmdb": 1758536,
+   "name": "The Widower: 'Til Death Do Us Part",
+   "year": "2026",
+   "poster": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+   "overview": "A journalist and a detective uncover the truth about a killer whose charm masked a trail of failed marriages and suspicious deaths.",
+   "why": "Because you liked American Murder: The Family Next Door",
+   "ratings": "IMDb 6.6",
+   "imdbRating": 6.6,
+   "score": 1.85
+  },
+  {
+   "imdb": "tt37281055",
+   "tmdb": 1514026,
+   "name": "Buddy",
+   "year": "2026",
+   "poster": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+   "overview": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+   "why": "For your taste in dark comedy and horror",
+   "ratings": "IMDb 6.6 · RT 89% · MC 68",
+   "imdbRating": 6.6,
+   "score": 1.85
+  },
+  {
+   "imdb": "tt32358390",
+   "tmdb": 1290418,
+   "name": "The Cycle",
+   "year": "2026",
+   "poster": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
+   "overview": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
+   "why": "For your taste in thriller and horror",
+   "ratings": "IMDb 6.3 · RT 96% · MC 59",
+   "imdbRating": 6.3,
+   "score": 1.84
+  },
+  {
    "imdb": "tt37287335",
    "tmdb": 1339713,
    "name": "Obsession",
@@ -312,6 +372,18 @@
    "ratings": "IMDb 7.8 · RT 93% · MC 77",
    "imdbRating": 7.8,
    "score": 1.84
+  },
+  {
+   "imdb": "tt35410859",
+   "tmdb": 1401459,
+   "name": "Fjord",
+   "year": "2026",
+   "poster": "/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
+   "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+   "why": "For your taste in small town and drama",
+   "ratings": "IMDb 7.5 · RT 91% · MC 78",
+   "imdbRating": 7.5,
+   "score": 1.82
   },
   {
    "imdb": "tt32547691",
@@ -326,18 +398,6 @@
    "score": 1.81
   },
   {
-   "imdb": "tt12042730",
-   "tmdb": 687163,
-   "name": "Project Hail Mary",
-   "year": "2026",
-   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-   "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-   "why": "For your taste in science fiction and adventure",
-   "ratings": "IMDb 8.2 · RT 95% · MC 77",
-   "imdbRating": 8.2,
-   "score": 1.81
-  },
-  {
    "imdb": "tt32642706",
    "tmdb": 1306368,
    "name": "The Rip",
@@ -347,7 +407,7 @@
    "why": "For your taste in thriller and crime",
    "ratings": "IMDb 6.7 · RT 77% · MC 63",
    "imdbRating": 6.7,
-   "score": 1.77
+   "score": 1.75
   },
   {
    "imdb": "tt39150234",
@@ -360,66 +420,6 @@
    "ratings": "IMDb 7.3 · RT 95% · MC 82",
    "imdbRating": 7.3,
    "score": 1.72
-  },
-  {
-   "imdb": "tt35511966",
-   "tmdb": 1422041,
-   "name": "LA BOLA NEGRA",
-   "year": "2026",
-   "poster": "/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
-   "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-   "why": "For your taste in drama",
-   "ratings": "IMDb 8.2 · RT 85% · MC 78",
-   "imdbRating": 8.2,
-   "score": 1.71
-  },
-  {
-   "imdb": "tt26657236",
-   "tmdb": 1083381,
-   "name": "Backrooms",
-   "year": "2026",
-   "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-   "overview": "A strange doorway appears in the basement of a furniture showroom.",
-   "why": "For your taste in horror and mystery",
-   "ratings": "IMDb 6.7 · RT 85% · MC 76",
-   "imdbRating": 6.7,
-   "score": 1.7
-  },
-  {
-   "imdb": "tt35538033",
-   "tmdb": 1423191,
-   "name": "Resident Evil",
-   "year": "2026",
-   "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-   "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-   "why": "For your taste in horror and science fiction",
-   "ratings": "IMDb 7.4 · RT 96% · MC 79",
-   "imdbRating": 7.4,
-   "score": 1.6
-  },
-  {
-   "imdb": "tt32368068",
-   "tmdb": 1309373,
-   "name": "Whispers in the Woods",
-   "year": "2025",
-   "poster": "/6UCVRxRpZRXfDUPu9vwoGUEPYQ3.jpg",
-   "overview": "In the heart of the tranquil Vosges forests, where lynxes, bears and deer roam freely, Vincent Munier accompanies his father on his expeditions. He not only seeks to capture the visual wonders of this forest kingdom, but also aims to make its sounds audible. Every whisper of the forest is a reminder of the knowledge of nature that his father once imbued in him – knowledge that Vincent now passes on to his own son. Vincent Munier combines breathtaking footage of nature and its sounds to create a fairytale-like cinematic experience that slows time down.",
-   "why": "For your taste in nature documentary",
-   "ratings": "IMDb 7.7",
-   "imdbRating": 7.7,
-   "score": 1.53
-  },
-  {
-   "imdb": "tt36590417",
-   "tmdb": 1504358,
-   "name": "Don't Say Good Luck",
-   "year": "2026",
-   "poster": "/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
-   "overview": "Sophie Birenbaum is ready for the spotlight as the lead in her high school musical—until she's suddenly facing more drama at home than on the stage.",
-   "why": "Because you liked Lady Bird",
-   "ratings": "IMDb 6.8 · RT 93% · MC 73",
-   "imdbRating": 6.8,
-   "score": 1.5
   }
  ],
  "tv": [
@@ -448,6 +448,18 @@
    "score": 3.13
   },
   {
+   "imdb": "tt44113382",
+   "tmdb": 331616,
+   "name": "Death of the Pastor's Wife",
+   "year": "2026",
+   "poster": "/o8H6HmQNt2qx5bIfmvuI6VJn13A.jpg",
+   "overview": "What happened to Mica Miller? This documentary series retraces her promising life, toxic marriage and the mysterious circumstances of her death.",
+   "why": "Because you loved The Staircase",
+   "ratings": "IMDb 6.7 · RT 100% · MC 66",
+   "imdbRating": 6.7,
+   "score": 3.01
+  },
+  {
    "imdb": "tt31510819",
    "tmdb": 247718,
    "name": "MobLand",
@@ -464,7 +476,7 @@
    "tmdb": 236235,
    "name": "The Gentlemen",
    "year": "2024",
-   "poster": "/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+   "poster": "/2l0gBLpjcWo4ivmbHUhFIw3KGDn.jpg",
    "overview": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire — and its proprietors aren't going anywhere.",
    "why": "New episodes. For your taste in dark comedy and crime",
    "ratings": "IMDb 8.1 · RT 81% · MC 67",
@@ -580,15 +592,15 @@
    "score": 2.55
   },
   {
-   "imdb": "tt38336631",
-   "tmdb": 300523,
-   "name": "The Blue Road",
+   "imdb": "tt36329495",
+   "tmdb": 287296,
+   "name": "Honey",
    "year": "2026",
-   "poster": "/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-   "overview": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
-   "why": "For your taste in detective and crime",
-   "ratings": "IMDb 7.1",
-   "imdbRating": 7.1,
+   "poster": "/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
+   "overview": "East Berlin, 1982. Marta, 24, is a deep cover agent for MI6. Surrounded by enemies and constantly under threat of her cover being blown, she tries her hardest to avoid detection by Friedrich Bauman, the new Head of Counter Espionage for the Stasi. Finding herself caught between Friedrich and the reckless, arrogant (and incredibly attractive…) CIA operative Aaron Neeland, she is blind-sided by desire in this Cold War menage-a-trois.",
+   "why": "For your taste in dark comedy and crime",
+   "ratings": "IMDb 6.4",
+   "imdbRating": 6.4,
    "score": 2.5
   },
   {
@@ -602,6 +614,18 @@
    "ratings": "IMDb 7.2 · RT 94% · MC 80",
    "imdbRating": 7.2,
    "score": 2.5
+  },
+  {
+   "imdb": "tt13138834",
+   "tmdb": 126116,
+   "name": "Time",
+   "year": "2021",
+   "poster": "/ozngyBGF4uuxIrs1ZpE8rbPus8S.jpg",
+   "overview": "Guilt, violence and impossible choices – what does it take to survive?",
+   "why": "New episodes. For your taste in crime and drama",
+   "ratings": "IMDb 8.2 · RT 97% · MC 83",
+   "imdbRating": 8.2,
+   "score": 2.46
   },
   {
    "imdb": "tt0862614",
@@ -676,15 +700,15 @@
    "score": 2.35
   },
   {
-   "imdb": "tt13138834",
-   "tmdb": 126116,
-   "name": "Time",
-   "year": "2021",
-   "poster": "/ozngyBGF4uuxIrs1ZpE8rbPus8S.jpg",
-   "overview": "Guilt, violence and impossible choices – what does it take to survive?",
-   "why": "New episodes. For your taste in crime and drama",
-   "ratings": "IMDb 8.2 · RT 97% · MC 83",
-   "imdbRating": 8.2,
+   "imdb": "tt31289994",
+   "tmdb": 273247,
+   "name": "The Lowdown",
+   "year": "2025",
+   "poster": "/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
+   "overview": "Follow the gritty exploits of citizen journalist Lee Raybon, a self-proclaimed Tulsa \"truthstorian\" whose obsession with the truth is always getting him into trouble.",
+   "why": "New episodes. For your taste in dark comedy and crime",
+   "ratings": "IMDb 7.3 · RT 99% · MC 87",
+   "imdbRating": 7.3,
    "score": 2.33
   },
   {
@@ -730,10 +754,22 @@
    "year": "2026",
    "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
    "overview": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
-   "why": "For your taste in psychological thriller and crime",
+   "why": "New episodes. For your taste in psychological thriller and crime",
    "ratings": "IMDb 6.7 · RT 74% · MC 68",
    "imdbRating": 6.7,
    "score": 2.24
+  },
+  {
+   "imdb": "tt21906238",
+   "tmdb": 208921,
+   "name": "Rivals",
+   "year": "2024",
+   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
+   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
+   "why": "New episodes. Because you liked Halt and Catch Fire",
+   "ratings": "IMDb 7.9 · RT 95% · MC 85",
+   "imdbRating": 7.9,
+   "score": 2.23
   },
   {
    "imdb": "tt36786185",
@@ -745,7 +781,7 @@
    "why": "Because you loved Chernobyl",
    "ratings": "IMDb 6.3 · RT 77% · MC 65",
    "imdbRating": 6.3,
-   "score": 2.22
+   "score": 2.2
   },
   {
    "imdb": "tt11218290",
@@ -757,18 +793,6 @@
    "why": "New episodes. For your taste in dark comedy and drama",
    "ratings": "IMDb 7.2 · RT 88% · MC 69",
    "imdbRating": 7.2,
-   "score": 2.19
-  },
-  {
-   "imdb": "tt31289994",
-   "tmdb": 273247,
-   "name": "The Lowdown",
-   "year": "2025",
-   "poster": "/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
-   "overview": "Follow the gritty exploits of citizen journalist Lee Raybon, a self-proclaimed Tulsa \"truthstorian\" whose obsession with the truth is always getting him into trouble.",
-   "why": "New episodes. For your taste in dark comedy and crime",
-   "ratings": "IMDb 7.3 · RT 99% · MC 87",
-   "imdbRating": 7.3,
    "score": 2.19
   },
   {
@@ -796,6 +820,18 @@
    "score": 2.14
   },
   {
+   "imdb": "tt2531336",
+   "tmdb": 96677,
+   "name": "Lupin",
+   "year": "2021",
+   "poster": "/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
+   "overview": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
+   "why": "New episodes. For your taste in crime and mystery",
+   "ratings": "IMDb 7.5 · RT 98% · MC 79",
+   "imdbRating": 7.5,
+   "score": 2.11
+  },
+  {
    "imdb": "tt11846996",
    "tmdb": 126167,
    "name": "Vigil",
@@ -806,42 +842,6 @@
    "ratings": "IMDb 7.3 · RT 66% · MC 83",
    "imdbRating": 7.3,
    "score": 2.07
-  },
-  {
-   "imdb": "tt16418808",
-   "tmdb": 203744,
-   "name": "Sugar",
-   "year": "2024",
-   "poster": "/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
-   "overview": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
-   "why": "New episodes. For your taste in mystery and drama",
-   "ratings": "IMDb 7.4 · RT 89% · MC 69",
-   "imdbRating": 7.4,
-   "score": 1.99
-  },
-  {
-   "imdb": "tt35949226",
-   "tmdb": 285418,
-   "name": "Youth",
-   "year": "2026",
-   "poster": "/bk1zbzbu0xaYQuIANv4Pe8HHyAY.jpg",
-   "overview": "A 50-year-old divorcee searches for sex and love whilst juggling caring for her ailing parents and parenting her should-be grown up son.",
-   "why": "For your taste in drama and comedy",
-   "ratings": "IMDb 6.8 · RT 94% · MC 82",
-   "imdbRating": 6.8,
-   "score": 1.99
-  },
-  {
-   "imdb": "tt2531336",
-   "tmdb": 96677,
-   "name": "Lupin",
-   "year": "2021",
-   "poster": "/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
-   "overview": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
-   "why": "New episodes. For your taste in crime and mystery",
-   "ratings": "IMDb 7.5 · RT 98% · MC 79",
-   "imdbRating": 7.5,
-   "score": 1.99
   }
  ]
 }
