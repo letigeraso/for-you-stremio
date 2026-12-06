@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05",
+ "built": "2026-12-06",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -14,16 +14,16 @@
    "score": 3.96
   },
   {
-   "imdb": "tt15181326",
-   "tmdb": 1263012,
-   "name": "Dead Man's Wire",
+   "imdb": "tt39140662",
+   "tmdb": 1595481,
+   "name": "Kidnapped: Elizabeth Smart",
    "year": "2026",
-   "poster": "/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
-   "overview": "In 1977, former real estate developer Tony Kiritsis puts a dead man's switch on himself and the mortgage banker who did him wrong, demanding $5 million and a personal apology.",
-   "why": "Because you loved Fargo",
-   "ratings": "IMDb 6.4 · RT 92% · MC 67",
-   "imdbRating": 6.4,
-   "score": 3.28
+   "poster": "/8yuMPfz154d0PqX5PFXmgCCuTGd.jpg",
+   "overview": "Elizabeth Smart's harrowing abduction at 14 from her family's Utah home unfolds through her own words and never-before-seen material in this documentary.",
+   "why": "Because you liked American Murder: The Family Next Door",
+   "ratings": "IMDb 6.7 · RT 100%",
+   "imdbRating": 6.7,
+   "score": 2.86
   },
   {
    "imdb": "tt1341338",
@@ -80,7 +80,7 @@
    "year": "2026",
    "poster": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
    "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-   "why": "For your taste in psychological thriller and dark comedy",
+   "why": "For your taste in dark comedy and psychological thriller",
    "ratings": "IMDb 6.1 · RT 90%",
    "imdbRating": 6.1,
    "score": 2.62
@@ -98,18 +98,6 @@
    "score": 2.41
   },
   {
-   "imdb": "tt39140662",
-   "tmdb": 1595481,
-   "name": "Kidnapped: Elizabeth Smart",
-   "year": "2026",
-   "poster": "/8yuMPfz154d0PqX5PFXmgCCuTGd.jpg",
-   "overview": "Elizabeth Smart's harrowing abduction at 14 from her family's Utah home unfolds through her own words and never-before-seen material in this documentary.",
-   "why": "For your taste in true crime and documentary",
-   "ratings": "IMDb 6.7 · RT 100%",
-   "imdbRating": 6.7,
-   "score": 2.36
-  },
-  {
    "imdb": "tt45368240",
    "tmdb": 1765072,
    "name": "You Can See Everything",
@@ -117,8 +105,8 @@
    "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "why": "For your taste in documentary",
-   "ratings": "IMDb 8.8 · RT 97% · MC 97",
-   "imdbRating": 8.8,
+   "ratings": "IMDb 8.7 · RT 97% · MC 97",
+   "imdbRating": 8.7,
    "score": 2.36
   },
   {
@@ -152,7 +140,7 @@
    "year": "2026",
    "poster": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
    "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in true crime and murder investigation",
+   "why": "For your taste in murder investigation and true crime",
    "ratings": "IMDb 6.6 · RT 80%",
    "imdbRating": 6.6,
    "score": 2.22
@@ -215,18 +203,6 @@
    "why": "Because you loved Fargo",
    "ratings": "IMDb 6.3 · RT 78% · MC 63",
    "imdbRating": 6.3,
-   "score": 2.06
-  },
-  {
-   "imdb": "tt35672862",
-   "tmdb": 1430077,
-   "name": "Hokum",
-   "year": "2026",
-   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
-   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
-   "why": "Because you liked The Wicker Man",
-   "ratings": "IMDb 6.6 · RT 90% · MC 76",
-   "imdbRating": 6.6,
    "score": 2.06
   },
   {
@@ -420,6 +396,30 @@
    "ratings": "IMDb 7.3 · RT 95% · MC 82",
    "imdbRating": 7.3,
    "score": 1.72
+  },
+  {
+   "imdb": "tt35511966",
+   "tmdb": 1422041,
+   "name": "LA BOLA NEGRA",
+   "year": "2026",
+   "poster": "/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+   "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "why": "For your taste in drama",
+   "ratings": "IMDb 8.1 · RT 86% · MC 78",
+   "imdbRating": 8.1,
+   "score": 1.71
+  },
+  {
+   "imdb": "tt26657236",
+   "tmdb": 1083381,
+   "name": "Backrooms",
+   "year": "2026",
+   "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+   "overview": "A strange doorway appears in the basement of a furniture showroom.",
+   "why": "For your taste in horror and mystery",
+   "ratings": "IMDb 6.7 · RT 85% · MC 76",
+   "imdbRating": 6.7,
+   "score": 1.7
   }
  ],
  "tv": [
@@ -443,21 +443,9 @@
    "poster": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
    "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
    "why": "Because you loved Fargo",
-   "ratings": "IMDb 7.4 · RT 84% · MC 70",
+   "ratings": "IMDb 7.4 · RT 85% · MC 70",
    "imdbRating": 7.4,
    "score": 3.13
-  },
-  {
-   "imdb": "tt44113382",
-   "tmdb": 331616,
-   "name": "Death of the Pastor's Wife",
-   "year": "2026",
-   "poster": "/o8H6HmQNt2qx5bIfmvuI6VJn13A.jpg",
-   "overview": "What happened to Mica Miller? This documentary series retraces her promising life, toxic marriage and the mysterious circumstances of her death.",
-   "why": "Because you loved The Staircase",
-   "ratings": "IMDb 6.7 · RT 100% · MC 66",
-   "imdbRating": 6.7,
-   "score": 3.01
   },
   {
    "imdb": "tt31510819",
@@ -467,9 +455,9 @@
    "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
    "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
    "why": "New episodes. Because you loved The Sopranos",
-   "ratings": "IMDb 8.4 · RT 83% · MC 65",
+   "ratings": "IMDb 8.4 · RT 84% · MC 65",
    "imdbRating": 8.4,
-   "score": 2.98
+   "score": 2.99
   },
   {
    "imdb": "tt13210838",
@@ -494,18 +482,6 @@
    "ratings": "IMDb 7.9",
    "imdbRating": 7.9,
    "score": 2.9
-  },
-  {
-   "imdb": "tt43717420",
-   "tmdb": 323411,
-   "name": "The Vampire Lestat",
-   "year": "2026",
-   "poster": "/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
-   "overview": "The Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Conversion.",
-   "why": "Because you liked Severance",
-   "ratings": "IMDb 8.0 · RT 96%",
-   "imdbRating": 8.0,
-   "score": 2.79
   },
   {
    "imdb": "tt36458668",
@@ -550,7 +526,7 @@
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked Dark",
+   "why": "New episodes. Because you liked Twin Peaks",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
    "score": 2.68
@@ -712,18 +688,6 @@
    "score": 2.33
   },
   {
-   "imdb": "tt9165134",
-   "tmdb": 91605,
-   "name": "I Am...",
-   "year": "2019",
-   "poster": "/s1W8U5W85e2zXdDqxWEoP6JFj3j.jpg",
-   "overview": "Each hour-long film follows a different woman as they experience \"moments that are emotionally raw, thought-provoking and utterly personal\".",
-   "why": "New episodes. For your taste in anthology and drama",
-   "ratings": "IMDb 7.2 · RT 91%",
-   "imdbRating": 7.2,
-   "score": 2.32
-  },
-  {
    "imdb": "tt47021035",
    "tmdb": 335981,
    "name": "Cunk on Cinema",
@@ -731,9 +695,9 @@
    "poster": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
    "overview": "Philomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of AI holds. Cunk will attempt to demystify it all while sitting in lumpy seats with stale popcorn, asking herself where did cinema come from? And why? What does it want? And why can't it tell us?",
    "why": "For your taste in deadpan and comedy",
-   "ratings": "IMDb 7.4 · RT 89% · MC 69",
+   "ratings": "IMDb 7.4 · RT 90% · MC 69",
    "imdbRating": 7.4,
-   "score": 2.28
+   "score": 2.29
   },
   {
    "imdb": "tt32066226",
@@ -842,6 +806,42 @@
    "ratings": "IMDb 7.3 · RT 66% · MC 83",
    "imdbRating": 7.3,
    "score": 2.07
+  },
+  {
+   "imdb": "tt16418808",
+   "tmdb": 203744,
+   "name": "Sugar",
+   "year": "2024",
+   "poster": "/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
+   "overview": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
+   "why": "New episodes. For your taste in mystery and drama",
+   "ratings": "IMDb 7.4 · RT 89% · MC 69",
+   "imdbRating": 7.4,
+   "score": 1.99
+  },
+  {
+   "imdb": "tt35949226",
+   "tmdb": 285418,
+   "name": "Youth",
+   "year": "2026",
+   "poster": "/bk1zbzbu0xaYQuIANv4Pe8HHyAY.jpg",
+   "overview": "A 50-year-old divorcee searches for sex and love whilst juggling caring for her ailing parents and parenting her should-be grown up son.",
+   "why": "For your taste in drama and comedy",
+   "ratings": "IMDb 6.8 · RT 94% · MC 82",
+   "imdbRating": 6.8,
+   "score": 1.99
+  },
+  {
+   "imdb": "tt35934755",
+   "tmdb": 285322,
+   "name": "Below",
+   "year": "2026",
+   "poster": "/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
+   "overview": "When a mysterious sea creature terrorizes a small Newfoundland town, a hard-bitten fisherman and his family fight to protect their close-knit community.",
+   "why": "For your taste in mystery and drama",
+   "ratings": "IMDb 6.2 · RT 85% · MC 70",
+   "imdbRating": 6.2,
+   "score": 1.96
   }
  ]
 }
