@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06",
+ "built": "2026-12-07",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -12,6 +12,18 @@
    "ratings": "IMDb 8.0",
    "imdbRating": 8.0,
    "score": 3.96
+  },
+  {
+   "imdb": "tt15181326",
+   "tmdb": 1263012,
+   "name": "Dead Man's Wire",
+   "year": "2026",
+   "poster": "/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
+   "overview": "In 1977, former real estate developer Tony Kiritsis puts a dead man's switch on himself and the mortgage banker who did him wrong, demanding $5 million and a personal apology.",
+   "why": "Because you loved Fargo",
+   "ratings": "IMDb 6.4 · RT 92% · MC 67",
+   "imdbRating": 6.4,
+   "score": 3.28
   },
   {
    "imdb": "tt39140662",
@@ -140,7 +152,7 @@
    "year": "2026",
    "poster": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
    "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in murder investigation and true crime",
+   "why": "For your taste in true crime and murder investigation",
    "ratings": "IMDb 6.6 · RT 80%",
    "imdbRating": 6.6,
    "score": 2.22
@@ -408,18 +420,6 @@
    "ratings": "IMDb 8.1 · RT 86% · MC 78",
    "imdbRating": 8.1,
    "score": 1.71
-  },
-  {
-   "imdb": "tt26657236",
-   "tmdb": 1083381,
-   "name": "Backrooms",
-   "year": "2026",
-   "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-   "overview": "A strange doorway appears in the basement of a furniture showroom.",
-   "why": "For your taste in horror and mystery",
-   "ratings": "IMDb 6.7 · RT 85% · MC 76",
-   "imdbRating": 6.7,
-   "score": 1.7
   }
  ],
  "tv": [
@@ -446,6 +446,18 @@
    "ratings": "IMDb 7.4 · RT 85% · MC 70",
    "imdbRating": 7.4,
    "score": 3.13
+  },
+  {
+   "imdb": "tt44113382",
+   "tmdb": 331616,
+   "name": "Death of the Pastor's Wife",
+   "year": "2026",
+   "poster": "/o8H6HmQNt2qx5bIfmvuI6VJn13A.jpg",
+   "overview": "What happened to Mica Miller? This documentary series retraces her promising life, toxic marriage and the mysterious circumstances of her death.",
+   "why": "Because you loved The Staircase",
+   "ratings": "IMDb 6.7 · RT 100% · MC 66",
+   "imdbRating": 6.7,
+   "score": 3.01
   },
   {
    "imdb": "tt31510819",
@@ -482,6 +494,18 @@
    "ratings": "IMDb 7.9",
    "imdbRating": 7.9,
    "score": 2.9
+  },
+  {
+   "imdb": "tt43717420",
+   "tmdb": 323411,
+   "name": "The Vampire Lestat",
+   "year": "2026",
+   "poster": "/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
+   "overview": "The Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Conversion.",
+   "why": "Because you liked Severance",
+   "ratings": "IMDb 8.0 · RT 96%",
+   "imdbRating": 8.0,
+   "score": 2.79
   },
   {
    "imdb": "tt36458668",
@@ -526,7 +550,7 @@
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked Twin Peaks",
+   "why": "New episodes. Because you liked The Leftovers",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
    "score": 2.68
@@ -556,13 +580,25 @@
    "score": 2.58
   },
   {
+   "imdb": "tt15203646",
+   "tmdb": 130853,
+   "name": "Bad Monkey",
+   "year": "2024",
+   "poster": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+   "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "why": "New episodes. For your taste in detective and murder investigation",
+   "ratings": "IMDb 7.4 · RT 92% · MC 74",
+   "imdbRating": 7.4,
+   "score": 2.56
+  },
+  {
    "imdb": "tt1844624",
    "tmdb": 1413,
    "name": "American Horror Story",
    "year": "2011",
    "poster": "/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "why": "New episodes. For your taste in anthology and serial killer",
+   "why": "New episodes. For your taste in serial killer and anthology",
    "ratings": "IMDb 7.9 · RT 75% · MC 65",
    "imdbRating": 7.9,
    "score": 2.55
@@ -724,18 +760,6 @@
    "score": 2.24
   },
   {
-   "imdb": "tt21906238",
-   "tmdb": 208921,
-   "name": "Rivals",
-   "year": "2024",
-   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
-   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-   "why": "New episodes. Because you liked Halt and Catch Fire",
-   "ratings": "IMDb 7.9 · RT 95% · MC 85",
-   "imdbRating": 7.9,
-   "score": 2.23
-  },
-  {
    "imdb": "tt36786185",
    "tmdb": 308007,
    "name": "The Altruists",
@@ -808,40 +832,16 @@
    "score": 2.07
   },
   {
-   "imdb": "tt16418808",
-   "tmdb": 203744,
-   "name": "Sugar",
-   "year": "2024",
-   "poster": "/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
-   "overview": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose.",
-   "why": "New episodes. For your taste in mystery and drama",
-   "ratings": "IMDb 7.4 · RT 89% · MC 69",
-   "imdbRating": 7.4,
-   "score": 1.99
-  },
-  {
-   "imdb": "tt35949226",
-   "tmdb": 285418,
-   "name": "Youth",
+   "imdb": "tt50986405",
+   "tmdb": 343798,
+   "name": "World War II: Behind Enemy Lines",
    "year": "2026",
-   "poster": "/bk1zbzbu0xaYQuIANv4Pe8HHyAY.jpg",
-   "overview": "A 50-year-old divorcee searches for sex and love whilst juggling caring for her ailing parents and parenting her should-be grown up son.",
-   "why": "For your taste in drama and comedy",
-   "ratings": "IMDb 6.8 · RT 94% · MC 82",
-   "imdbRating": 6.8,
-   "score": 1.99
-  },
-  {
-   "imdb": "tt35934755",
-   "tmdb": 285322,
-   "name": "Below",
-   "year": "2026",
-   "poster": "/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
-   "overview": "When a mysterious sea creature terrorizes a small Newfoundland town, a hard-bitten fisherman and his family fight to protect their close-knit community.",
-   "why": "For your taste in mystery and drama",
-   "ratings": "IMDb 6.2 · RT 85% · MC 70",
-   "imdbRating": 6.2,
-   "score": 1.96
+   "poster": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+   "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+   "why": "For your taste in documentary and war & politics",
+   "ratings": "IMDb 7.7",
+   "imdbRating": 7.7,
+   "score": 2.03
   }
  ]
 }
