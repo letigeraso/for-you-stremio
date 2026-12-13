@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -36,18 +36,6 @@
    "ratings": "IMDb 7.3 · RT 95% · MC 72",
    "imdbRating": 7.3,
    "score": 2.71
-  },
-  {
-   "imdb": "tt35766629",
-   "tmdb": 1435092,
-   "name": "Goodbye June",
-   "year": "2025",
-   "poster": "/ygsMOnttVCekvJZgvmnvaemxPHA.jpg",
-   "overview": "Four siblings' lives change drastically when their ailing mother takes a turn for the worse over the holiday season.",
-   "why": "Because you loved The Royal Tenenbaums",
-   "ratings": "IMDb 6.7 · RT 65% · MC 54",
-   "imdbRating": 6.7,
-   "score": 2.69
   },
   {
    "imdb": "tt32141377",
@@ -98,18 +86,6 @@
    "score": 2.26
   },
   {
-   "imdb": "tt32572716",
-   "tmdb": 1629369,
-   "name": "The Truth and Tragedy of Moriah Wilson",
-   "year": "2026",
-   "poster": "/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
-   "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in true crime and murder investigation",
-   "ratings": "IMDb 6.6 · RT 80%",
-   "imdbRating": 6.6,
-   "score": 2.22
-  },
-  {
    "imdb": "tt32252801",
    "tmdb": 1184941,
    "name": "Blue Heron",
@@ -132,6 +108,18 @@
    "ratings": "IMDb 6.4 · RT 94% · MC 90",
    "imdbRating": 6.4,
    "score": 2.16
+  },
+  {
+   "imdb": "tt11995650",
+   "tmdb": 1286656,
+   "name": "I Play Rocky",
+   "year": "2026",
+   "poster": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+   "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+   "why": "Because you loved The Social Network",
+   "ratings": "IMDb 8.2 · RT 87% · MC 68",
+   "imdbRating": 8.2,
+   "score": 2.15
   },
   {
    "imdb": "tt40792117",
@@ -167,18 +155,6 @@
    "why": "Because you loved Fargo",
    "ratings": "IMDb 6.3 · RT 78% · MC 63",
    "imdbRating": 6.3,
-   "score": 2.06
-  },
-  {
-   "imdb": "tt35672862",
-   "tmdb": 1430077,
-   "name": "Hokum",
-   "year": "2026",
-   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
-   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
-   "why": "Because you liked The Wicker Man",
-   "ratings": "IMDb 6.6 · RT 90% · MC 76",
-   "imdbRating": 6.6,
    "score": 2.06
   },
   {
@@ -420,6 +396,30 @@
    "ratings": "IMDb 7.3 · RT 95% · MC 82",
    "imdbRating": 7.3,
    "score": 1.72
+  },
+  {
+   "imdb": "tt26657236",
+   "tmdb": 1083381,
+   "name": "Backrooms",
+   "year": "2026",
+   "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+   "overview": "A strange doorway appears in the basement of a furniture showroom.",
+   "why": "For your taste in horror and mystery",
+   "ratings": "IMDb 6.7 · RT 85% · MC 76",
+   "imdbRating": 6.7,
+   "score": 1.7
+  },
+  {
+   "imdb": "tt35511966",
+   "tmdb": 1422041,
+   "name": "LA BOLA NEGRA",
+   "year": "2026",
+   "poster": "/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
+   "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "why": "For your taste in drama",
+   "ratings": "IMDb 8.1 · RT 86% · MC 78",
+   "imdbRating": 8.1,
+   "score": 1.62
   }
  ],
  "tv": [
@@ -508,18 +508,6 @@
    "score": 2.79
   },
   {
-   "imdb": "tt36458668",
-   "tmdb": 289517,
-   "name": "Dead-End Job",
-   "year": "2026",
-   "poster": "/wUvzMC7EToPgci31ZZRCeqCmQ6d.jpg",
-   "overview": "Drowning in debt, a young man takes lucrative part-time jobs from a mysterious agency — only to find his hustle for more money turning nightmarish.",
-   "why": "For your taste in dark comedy and mystery",
-   "ratings": "IMDb 6.9 · RT 100%",
-   "imdbRating": 6.9,
-   "score": 2.76
-  },
-  {
    "imdb": "tt2396135",
    "tmdb": 46923,
    "name": "Shetland",
@@ -538,7 +526,7 @@
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked Twin Peaks",
+   "why": "New episodes. Because you liked The Leftovers",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
    "score": 2.68
@@ -625,6 +613,18 @@
    "why": "New episodes. Because you loved Fleabag",
    "ratings": "IMDb 7.6",
    "imdbRating": 7.6,
+   "score": 2.44
+  },
+  {
+   "imdb": "tt31438328",
+   "tmdb": 255570,
+   "name": "This City Is Ours",
+   "year": "2025",
+   "poster": "/75BwofwAZbf6GlhP2m6NPpP3bW2.jpg",
+   "overview": "After trying to leave a world of crime, Michael is dragged back into the fold to answer questions. Back in Liverpool tensions continue to bubble amongst the remaining members of the gang, and a gangster who's just been let out of prison wants answers.",
+   "why": "New episodes. Because you liked Line of Duty",
+   "ratings": "IMDb 7.8 · RT 93% · MC 74",
+   "imdbRating": 7.8,
    "score": 2.44
   },
   {
@@ -784,6 +784,18 @@
    "score": 2.11
   },
   {
+   "imdb": "tt1129398",
+   "tmdb": 51976,
+   "name": "Maria Wern",
+   "year": "2008",
+   "poster": "/zQOLTJjCqJGuRLwlDNme6wgVpCQ.jpg",
+   "overview": "Crime Inspector Maria Wern returns to duty at the Police Department on the island of Gotland, and is immediately thrown into a murder investigation.",
+   "why": "New episodes. For your taste in detective and murder investigation",
+   "ratings": "IMDb 6.8",
+   "imdbRating": 6.8,
+   "score": 2.09
+  },
+  {
    "imdb": "tt50986405",
    "tmdb": 343798,
    "name": "World War II: Behind Enemy Lines",
@@ -820,28 +832,16 @@
    "score": 1.99
   },
   {
-   "imdb": "tt11846996",
-   "tmdb": 126167,
-   "name": "Vigil",
-   "year": "2021",
-   "poster": "/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
-   "overview": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
-   "why": "New episodes. For your taste in crime and drama",
-   "ratings": "IMDb 7.3 · RT 66% · MC 73",
-   "imdbRating": 7.3,
-   "score": 1.97
-  },
-  {
-   "imdb": "tt35934755",
-   "tmdb": 285322,
-   "name": "Below",
+   "imdb": "tt35617054",
+   "tmdb": 283319,
+   "name": "Marble Hall Murders",
    "year": "2026",
-   "poster": "/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
-   "overview": "When a mysterious sea creature terrorizes a small Newfoundland town, a hard-bitten fisherman and his family fight to protect their close-knit community.",
-   "why": "For your taste in mystery and drama",
-   "ratings": "IMDb 6.2 · RT 85% · MC 70",
-   "imdbRating": 6.2,
-   "score": 1.96
+   "poster": "/3WfgRJBIaOTsiu2bQO23xWb08ro.jpg",
+   "overview": "Returning to England, Susan Ryeland is reluctantly drawn into a new Atticus Pünd mystery, this time written by a new, young writer. 'Pünd’s Last Case\" is a story set in 1955, in an exotic villa in Corfu – but the identity of a real killer is hidden in the text, and once again Susan is going to find herself in grave danger.",
+   "why": "For your taste in crime and mystery",
+   "ratings": "IMDb 7.6 · RT 75%",
+   "imdbRating": 7.6,
+   "score": 1.98
   }
  ]
 }
