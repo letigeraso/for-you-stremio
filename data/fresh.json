@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -92,7 +92,7 @@
    "year": "2026",
    "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
    "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-   "why": "For your taste in dark comedy and serial killer",
+   "why": "For your taste in serial killer and dark comedy",
    "ratings": "IMDb 7.8 · RT 100%",
    "imdbRating": 7.8,
    "score": 2.65
@@ -170,18 +170,6 @@
    "score": 2.18
   },
   {
-   "imdb": "tt11995650",
-   "tmdb": 1286656,
-   "name": "I Play Rocky",
-   "year": "2026",
-   "poster": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-   "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-   "why": "Because you loved The Social Network",
-   "ratings": "IMDb 8.2 · RT 87% · MC 68",
-   "imdbRating": 8.2,
-   "score": 2.15
-  },
-  {
    "imdb": "tt35298123",
    "tmdb": 1240889,
    "name": "Teenage Sex and Death at Camp Miasma",
@@ -227,18 +215,6 @@
    "why": "Because you loved Fargo",
    "ratings": "IMDb 6.3 · RT 78% · MC 63",
    "imdbRating": 6.3,
-   "score": 2.06
-  },
-  {
-   "imdb": "tt35672862",
-   "tmdb": 1430077,
-   "name": "Hokum",
-   "year": "2026",
-   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
-   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
-   "why": "Because you liked The Wicker Man",
-   "ratings": "IMDb 6.6 · RT 90% · MC 76",
-   "imdbRating": 6.6,
    "score": 2.06
   },
   {
@@ -420,6 +396,30 @@
    "ratings": "IMDb 7.3 · RT 88% · MC 69",
    "imdbRating": 7.3,
    "score": 1.8
+  },
+  {
+   "imdb": "tt32642706",
+   "tmdb": 1306368,
+   "name": "The Rip",
+   "year": "2026",
+   "poster": "/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
+   "overview": "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone — and everything — into question.",
+   "why": "For your taste in thriller and crime",
+   "ratings": "IMDb 6.7 · RT 77% · MC 63",
+   "imdbRating": 6.7,
+   "score": 1.75
+  },
+  {
+   "imdb": "tt39150234",
+   "tmdb": 1596296,
+   "name": "The History of Concrete",
+   "year": "2026",
+   "poster": "/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+   "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
+   "why": "For your taste in comedy and documentary",
+   "ratings": "IMDb 7.3 · RT 95% · MC 82",
+   "imdbRating": 7.3,
+   "score": 1.72
   }
  ],
  "tv": [
@@ -508,16 +508,16 @@
    "score": 2.9
   },
   {
-   "imdb": "tt39980704",
-   "tmdb": 314360,
-   "name": "YAGA",
+   "imdb": "tt43717420",
+   "tmdb": 323411,
+   "name": "The Vampire Lestat",
    "year": "2026",
-   "poster": "/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
-   "overview": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
-   "why": "Because you liked Dark",
-   "ratings": "IMDb 6.4 · RT 76% · MC 64",
-   "imdbRating": 6.4,
-   "score": 2.75
+   "poster": "/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
+   "overview": "The Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Conversion.",
+   "why": "New episodes. Because you liked Severance",
+   "ratings": "IMDb 8.0 · RT 96%",
+   "imdbRating": 8.0,
+   "score": 2.79
   },
   {
    "imdb": "tt9813792",
@@ -550,7 +550,7 @@
    "year": "2024",
    "poster": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
    "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "why": "New episodes. For your taste in murder investigation and detective",
+   "why": "New episodes. For your taste in detective and murder investigation",
    "ratings": "IMDb 7.4 · RT 96% · MC 76",
    "imdbRating": 7.4,
    "score": 2.62
@@ -784,18 +784,6 @@
    "score": 2.17
   },
   {
-   "imdb": "tt33332385",
-   "tmdb": 270476,
-   "name": "Widow's Bay",
-   "year": "2026",
-   "poster": "/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
-   "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
-   "why": "New episodes. For your taste in folk horror and mystery",
-   "ratings": "IMDb 8.1 · RT 98% · MC 78",
-   "imdbRating": 8.1,
-   "score": 2.14
-  },
-  {
    "imdb": "tt2531336",
    "tmdb": 96677,
    "name": "Lupin",
@@ -842,6 +830,18 @@
    "ratings": "IMDb 7.6 · RT 75%",
    "imdbRating": 7.6,
    "score": 1.98
+  },
+  {
+   "imdb": "tt11846996",
+   "tmdb": 126167,
+   "name": "Vigil",
+   "year": "2021",
+   "poster": "/mmNjcRq47U1UVPnOuD2EYxx6Dno.jpg",
+   "overview": "The mysterious disappearance of a Scottish fishing trawler and a death on-board the submarine HMS Vigil bring the police into conflict with the Navy and British security services. DCI Amy Silva and DS Kirsten Longacre lead an investigation on land and at sea into a conspiracy that goes to the very heart of Britain’s national security.",
+   "why": "New episodes. For your taste in crime and drama",
+   "ratings": "IMDb 7.3 · RT 66% · MC 73",
+   "imdbRating": 7.3,
+   "score": 1.97
   }
  ]
 }
