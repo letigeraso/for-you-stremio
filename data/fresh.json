@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18",
+ "built": "2026-12-19",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -74,6 +74,18 @@
    "score": 2.88
   },
   {
+   "imdb": "tt39140662",
+   "tmdb": 1595481,
+   "name": "Kidnapped: Elizabeth Smart",
+   "year": "2026",
+   "poster": "/8yuMPfz154d0PqX5PFXmgCCuTGd.jpg",
+   "overview": "Elizabeth Smart's harrowing abduction at 14 from her family's Utah home unfolds through her own words and never-before-seen material in this documentary.",
+   "why": "Because you liked American Murder: The Family Next Door",
+   "ratings": "IMDb 6.7 · RT 100%",
+   "imdbRating": 6.7,
+   "score": 2.86
+  },
+  {
    "imdb": "tt1341338",
    "tmdb": 1119449,
    "name": "Good Luck, Have Fun, Don't Die",
@@ -104,7 +116,7 @@
    "year": "2026",
    "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
    "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-   "why": "For your taste in serial killer and dark comedy",
+   "why": "For your taste in dark comedy and serial killer",
    "ratings": "IMDb 7.8 · RT 100%",
    "imdbRating": 7.8,
    "score": 2.65
@@ -182,18 +194,6 @@
    "score": 2.18
   },
   {
-   "imdb": "tt35298123",
-   "tmdb": 1240889,
-   "name": "Teenage Sex and Death at Camp Miasma",
-   "year": "2026",
-   "poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
-   "overview": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
-   "why": "For your taste in serial killer and horror",
-   "ratings": "IMDb 6.4 · RT 94% · MC 90",
-   "imdbRating": 6.4,
-   "score": 2.15
-  },
-  {
    "imdb": "tt40792117",
    "tmdb": 1662317,
    "name": "The Crash",
@@ -206,16 +206,16 @@
    "score": 2.14
   },
   {
-   "imdb": "tt27543632",
-   "tmdb": 1368166,
-   "name": "The Housemaid",
-   "year": "2025",
-   "poster": "/cWsBscZzwu5brg9YjNkGewRUvJX.jpg",
-   "overview": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
-   "why": "For your taste in psychological thriller and mystery",
-   "ratings": "IMDb 6.7 · RT 74% · MC 65",
-   "imdbRating": 6.7,
-   "score": 2.08
+   "imdb": "tt35298123",
+   "tmdb": 1240889,
+   "name": "Teenage Sex and Death at Camp Miasma",
+   "year": "2026",
+   "poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+   "overview": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+   "why": "For your taste in serial killer and horror",
+   "ratings": "IMDb 6.4 · RT 93% · MC 90",
+   "imdbRating": 6.4,
+   "score": 2.14
   },
   {
    "imdb": "tt31195136",
@@ -251,7 +251,7 @@
    "why": "For your taste in psychological thriller and horror",
    "ratings": "IMDb 6.1 · RT 90%",
    "imdbRating": 6.1,
-   "score": 1.98
+   "score": 1.96
   },
   {
    "imdb": "tt33071426",
@@ -479,9 +479,9 @@
    "poster": "/2l0gBLpjcWo4ivmbHUhFIw3KGDn.jpg",
    "overview": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire — and its proprietors aren't going anywhere.",
    "why": "New episodes. For your taste in dark comedy and crime",
-   "ratings": "IMDb 8.1 · RT 81% · MC 66",
+   "ratings": "IMDb 8.1 · RT 81% · MC 67",
    "imdbRating": 8.1,
-   "score": 2.9
+   "score": 2.91
   },
   {
    "imdb": "tt0118401",
@@ -574,7 +574,7 @@
    "year": "2011",
    "poster": "/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "why": "New episodes. For your taste in serial killer and anthology",
+   "why": "New episodes. For your taste in anthology and serial killer",
    "ratings": "IMDb 7.9 · RT 75% · MC 65",
    "imdbRating": 7.9,
    "score": 2.55
@@ -662,18 +662,6 @@
    "ratings": "IMDb 9.1",
    "imdbRating": 9.1,
    "score": 2.4
-  },
-  {
-   "imdb": "tt6037988",
-   "tmdb": 258230,
-   "name": "Last Seen",
-   "year": "2026",
-   "poster": "/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
-   "overview": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her.",
-   "why": "Because you liked The Leftovers",
-   "ratings": "IMDb 7.0 · RT 89% · MC 78",
-   "imdbRating": 7.0,
-   "score": 2.36
   },
   {
    "imdb": "tt33043892",
@@ -782,6 +770,18 @@
    "ratings": "IMDb 7.5 · RT 98% · MC 79",
    "imdbRating": 7.5,
    "score": 2.11
+  },
+  {
+   "imdb": "tt50986405",
+   "tmdb": 343798,
+   "name": "World War II: Behind Enemy Lines",
+   "year": "2026",
+   "poster": "/gzLIWGxiZmK5QmNdUu4kg55wJT4.jpg",
+   "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+   "why": "For your taste in documentary and war & politics",
+   "ratings": "IMDb 7.6",
+   "imdbRating": 7.6,
+   "score": 2.0
   },
   {
    "imdb": "tt16418808",
