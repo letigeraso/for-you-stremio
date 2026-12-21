@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20",
+ "built": "2026-12-21",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -131,7 +131,19 @@
    "why": "For your taste in serial killer and dark comedy",
    "ratings": "IMDb 7.8 · RT 100%",
    "imdbRating": 7.8,
-   "score": 2.65
+   "score": 2.71
+  },
+  {
+   "imdb": "tt32252801",
+   "tmdb": 1184941,
+   "name": "Blue Heron",
+   "year": "2026",
+   "poster": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
+   "overview": "In the late 1990s, eight-year-old Sasha and her Hungarian immigrant family relocate to a new home on Vancouver Island. Their fresh start is interrupted by increasingly dangerous behaviour from Jeremy, the family’s oldest child…",
+   "why": "Because you liked Aftersun",
+   "ratings": "IMDb 7.1 · RT 97% · MC 92",
+   "imdbRating": 7.1,
+   "score": 2.66
   },
   {
    "imdb": "tt32141377",
@@ -176,7 +188,7 @@
    "year": "2026",
    "poster": "/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
    "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in murder investigation and true crime",
+   "why": "For your taste in true crime and murder investigation",
    "ratings": "IMDb 6.6 · RT 80%",
    "imdbRating": 6.6,
    "score": 2.22
@@ -191,18 +203,6 @@
    "why": "For your taste in time travel and thriller",
    "ratings": "IMDb 6.1 · RT 86% · MC 69",
    "imdbRating": 6.1,
-   "score": 2.2
-  },
-  {
-   "imdb": "tt32252801",
-   "tmdb": 1184941,
-   "name": "Blue Heron",
-   "year": "2026",
-   "poster": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
-   "overview": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
-   "why": "Because you liked Aftersun",
-   "ratings": "IMDb 7.1 · RT 97% · MC 92",
-   "imdbRating": 7.1,
    "score": 2.18
   },
   {
@@ -230,6 +230,18 @@
    "score": 2.06
   },
   {
+   "imdb": "tt35672862",
+   "tmdb": 1430077,
+   "name": "Hokum",
+   "year": "2026",
+   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
+   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
+   "why": "Because you liked The Wicker Man",
+   "ratings": "IMDb 6.6 · RT 90% · MC 76",
+   "imdbRating": 6.6,
+   "score": 2.06
+  },
+  {
    "imdb": "tt35237771",
    "tmdb": 1451867,
    "name": "Ghost Elephants",
@@ -240,18 +252,6 @@
    "ratings": "IMDb 7.0 · RT 98% · MC 79",
    "imdbRating": 7.0,
    "score": 2.03
-  },
-  {
-   "imdb": "tt9213874",
-   "tmdb": 1496696,
-   "name": "Breeder",
-   "year": "2026",
-   "poster": "/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
-   "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-   "why": "For your taste in psychological thriller and horror",
-   "ratings": "IMDb 6.1 · RT 90%",
-   "imdbRating": 6.1,
-   "score": 1.96
   },
   {
    "imdb": "tt33071426",
@@ -288,6 +288,18 @@
    "ratings": "IMDb 8.4 · RT 100% · MC 94",
    "imdbRating": 8.4,
    "score": 1.92
+  },
+  {
+   "imdb": "tt9213874",
+   "tmdb": 1496696,
+   "name": "Breeder",
+   "year": "2026",
+   "poster": "/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+   "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+   "why": "For your taste in psychological thriller and horror",
+   "ratings": "IMDb 6.1 · RT 90%",
+   "imdbRating": 6.1,
+   "score": 1.9
   },
   {
    "imdb": "tt33978029",
@@ -330,7 +342,7 @@
    "tmdb": 687163,
    "name": "Project Hail Mary",
    "year": "2026",
-   "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+   "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
    "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
    "why": "For your taste in science fiction and comedy",
    "ratings": "IMDb 8.2 · RT 95% · MC 77",
@@ -355,7 +367,7 @@
    "name": "The Cycle",
    "year": "2026",
    "poster": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-   "overview": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
+   "overview": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave.",
    "why": "For your taste in thriller and horror",
    "ratings": "IMDb 6.3 · RT 96% · MC 59",
    "imdbRating": 6.3,
@@ -366,7 +378,7 @@
    "tmdb": 1620034,
    "name": "Marty, Life Is Short",
    "year": "2026",
-   "poster": "/5u8r3iMUVeVejv8G2PrRvlTbogC.jpg",
+   "poster": "/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
    "overview": "Martin Short looks back on a life fueled by joy in this documentary with classic clips, fresh interviews and star-studded, never-before-seen home movies.",
    "why": "Because you liked Man on Wire",
    "ratings": "IMDb 7.7 · RT 97% · MC 68",
@@ -378,7 +390,7 @@
    "tmdb": 1401459,
    "name": "Fjord",
    "year": "2026",
-   "poster": "/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
+   "poster": "/2U5VsaHRWXu2pNUzBbpJINUoUCU.jpg",
    "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
    "why": "For your taste in small town and drama",
    "ratings": "IMDb 7.5 · RT 91% · MC 78",
@@ -408,18 +420,6 @@
    "ratings": "IMDb 7.3 · RT 88% · MC 69",
    "imdbRating": 7.3,
    "score": 1.8
-  },
-  {
-   "imdb": "tt32642706",
-   "tmdb": 1306368,
-   "name": "The Rip",
-   "year": "2026",
-   "poster": "/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-   "overview": "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone — and everything — into question.",
-   "why": "For your taste in thriller and crime",
-   "ratings": "IMDb 6.7 · RT 77% · MC 63",
-   "imdbRating": 6.7,
-   "score": 1.75
   }
  ],
  "tv": [
@@ -434,18 +434,6 @@
    "ratings": "IMDb 7.8 · RT 99% · MC 81",
    "imdbRating": 7.8,
    "score": 3.55
-  },
-  {
-   "imdb": "tt34675596",
-   "tmdb": 277439,
-   "name": "Cape Fear",
-   "year": "2026",
-   "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
-   "overview": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
-   "why": "New episodes. Because you loved MINDHUNTER",
-   "ratings": "IMDb 6.7 · RT 74% · MC 68",
-   "imdbRating": 6.7,
-   "score": 3.24
   },
   {
    "imdb": "tt26598805",
@@ -488,7 +476,7 @@
    "tmdb": 236235,
    "name": "The Gentlemen",
    "year": "2024",
-   "poster": "/2l0gBLpjcWo4ivmbHUhFIw3KGDn.jpg",
+   "poster": "/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
    "overview": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire — and its proprietors aren't going anywhere.",
    "why": "New episodes. For your taste in dark comedy and crime",
    "ratings": "IMDb 8.1 · RT 81% · MC 67",
@@ -508,25 +496,13 @@
    "score": 2.9
   },
   {
-   "imdb": "tt43717420",
-   "tmdb": 323411,
-   "name": "The Vampire Lestat",
-   "year": "2026",
-   "poster": "/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
-   "overview": "The Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Conversion.",
-   "why": "New episodes. Because you liked Severance",
-   "ratings": "IMDb 8.0 · RT 96%",
-   "imdbRating": 8.0,
-   "score": 2.79
-  },
-  {
    "imdb": "tt9813792",
    "tmdb": 124364,
    "name": "FROM",
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked Dark",
+   "why": "New episodes. Because you liked Twin Peaks",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
    "score": 2.68
@@ -544,18 +520,6 @@
    "score": 2.66
   },
   {
-   "imdb": "tt15203646",
-   "tmdb": 130853,
-   "name": "Bad Monkey",
-   "year": "2024",
-   "poster": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-   "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "why": "New episodes. For your taste in murder investigation and detective",
-   "ratings": "IMDb 7.4 · RT 96% · MC 76",
-   "imdbRating": 7.4,
-   "score": 2.62
-  },
-  {
    "imdb": "tt36329495",
    "tmdb": 287296,
    "name": "Honey",
@@ -563,9 +527,21 @@
    "poster": "/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
    "overview": "East Berlin, 1982. Marta, 24, is a deep cover agent for MI6. Surrounded by enemies and constantly under threat of her cover being blown, she tries her hardest to avoid detection by Friedrich Bauman, the new Head of Counter Espionage for the Stasi. Finding herself caught between Friedrich and the reckless, arrogant (and incredibly attractive…) CIA operative Aaron Neeland, she is blind-sided by desire in this Cold War menage-a-trois.",
    "why": "For your taste in dark comedy and crime",
-   "ratings": "IMDb 6.7",
-   "imdbRating": 6.7,
-   "score": 2.59
+   "ratings": "IMDb 6.8",
+   "imdbRating": 6.8,
+   "score": 2.62
+  },
+  {
+   "imdb": "tt15203646",
+   "tmdb": 130853,
+   "name": "Bad Monkey",
+   "year": "2024",
+   "poster": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+   "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+   "why": "New episodes. For your taste in detective and murder investigation",
+   "ratings": "IMDb 7.4 · RT 96% · MC 76",
+   "imdbRating": 7.4,
+   "score": 2.62
   },
   {
    "imdb": "tt27846061",
@@ -652,18 +628,6 @@
    "score": 2.4
   },
   {
-   "imdb": "tt5622316",
-   "tmdb": 85077,
-   "name": "The Chosen",
-   "year": "2019",
-   "poster": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-   "overview": "The life of Christ through the eyes of those who encountered him.",
-   "why": "New episodes. For your taste in drama and family",
-   "ratings": "IMDb 9.1",
-   "imdbRating": 9.1,
-   "score": 2.4
-  },
-  {
    "imdb": "tt33043892",
    "tmdb": 259909,
    "name": "Dexter: Resurrection",
@@ -673,7 +637,31 @@
    "why": "New episodes. For your taste in serial killer and crime",
    "ratings": "IMDb 9.0 · RT 90% · MC 67",
    "imdbRating": 9.0,
-   "score": 2.35
+   "score": 2.37
+  },
+  {
+   "imdb": "tt5622316",
+   "tmdb": 85077,
+   "name": "The Chosen",
+   "year": "2019",
+   "poster": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+   "overview": "The life of Christ through the eyes of those who encountered him.",
+   "why": "New episodes. For your taste in drama and family",
+   "ratings": "IMDb 9.1",
+   "imdbRating": 9.1,
+   "score": 2.36
+  },
+  {
+   "imdb": "tt4276618",
+   "tmdb": 72748,
+   "name": "Strike",
+   "year": "2017",
+   "poster": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+   "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+   "why": "New episodes. Because you liked Twin Peaks",
+   "ratings": "IMDb 7.9 · RT 77% · MC 59",
+   "imdbRating": 7.9,
+   "score": 2.33
   },
   {
    "imdb": "tt31289994",
@@ -700,18 +688,6 @@
    "score": 2.29
   },
   {
-   "imdb": "tt4276618",
-   "tmdb": 72748,
-   "name": "Strike",
-   "year": "2017",
-   "poster": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-   "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-   "why": "New episodes. Because you liked Slow Horses",
-   "ratings": "IMDb 7.9 · MC 59",
-   "imdbRating": 7.9,
-   "score": 2.25
-  },
-  {
    "imdb": "tt32066226",
    "tmdb": 251597,
    "name": "Bookish",
@@ -722,6 +698,18 @@
    "ratings": "IMDb 6.9 · RT 100% · MC 78",
    "imdbRating": 6.9,
    "score": 2.25
+  },
+  {
+   "imdb": "tt34675596",
+   "tmdb": 277439,
+   "name": "Cape Fear",
+   "year": "2026",
+   "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
+   "overview": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
+   "why": "New episodes. For your taste in psychological thriller and crime",
+   "ratings": "IMDb 6.7 · RT 74% · MC 68",
+   "imdbRating": 6.7,
+   "score": 2.24
   },
   {
    "imdb": "tt21906238",
@@ -743,9 +731,9 @@
    "poster": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
    "overview": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
    "why": "Because you loved Chernobyl",
-   "ratings": "IMDb 6.4 · RT 74% · MC 65",
+   "ratings": "IMDb 6.4 · RT 72% · MC 65",
    "imdbRating": 6.4,
-   "score": 2.19
+   "score": 2.17
   },
   {
    "imdb": "tt11041332",
@@ -841,6 +829,18 @@
    "why": "For your taste in mystery and drama",
    "ratings": "IMDb 6.2 · RT 85% · MC 70",
    "imdbRating": 6.2,
+   "score": 1.96
+  },
+  {
+   "imdb": "tt5332206",
+   "tmdb": 64840,
+   "name": "Signal",
+   "year": "2016",
+   "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+   "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+   "why": "New episodes. For your taste in crime and mystery",
+   "ratings": "IMDb 8.4",
+   "imdbRating": 8.4,
    "score": 1.96
   }
  ]
