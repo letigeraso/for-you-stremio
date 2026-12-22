@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "movie": [
   {
    "imdb": "tt39314348",
@@ -14,6 +14,30 @@
    "score": 3.96
   },
   {
+   "imdb": "tt32565993",
+   "tmdb": 1301421,
+   "name": "The Sheep Detectives",
+   "year": "2026",
+   "poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+   "overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
+   "why": "Because you loved Murder by Death",
+   "ratings": "IMDb 7.3 · RT 95% · MC 72",
+   "imdbRating": 7.3,
+   "score": 3.71
+  },
+  {
+   "imdb": "tt36482679",
+   "tmdb": 1458099,
+   "name": "The Only Living Pickpocket in New York",
+   "year": "2026",
+   "poster": "/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+   "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+   "why": "Because you loved Parasite",
+   "ratings": "IMDb 7.1 · RT 97% · MC 82",
+   "imdbRating": 7.1,
+   "score": 3.66
+  },
+  {
    "imdb": "tt15181326",
    "tmdb": 1263012,
    "name": "Dead Man's Wire",
@@ -24,18 +48,6 @@
    "ratings": "IMDb 6.4 · RT 92% · MC 67",
    "imdbRating": 6.4,
    "score": 3.28
-  },
-  {
-   "imdb": "tt36482679",
-   "tmdb": 1458099,
-   "name": "The Only Living Pickpocket in New York",
-   "year": "2026",
-   "poster": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-   "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-   "why": "Because you loved Parasite",
-   "ratings": "IMDb 7.1 · RT 97% · MC 82",
-   "imdbRating": 7.1,
-   "score": 3.19
   },
   {
    "imdb": "tt45368240",
@@ -110,18 +122,6 @@
    "score": 2.81
   },
   {
-   "imdb": "tt32565993",
-   "tmdb": 1301421,
-   "name": "The Sheep Detectives",
-   "year": "2026",
-   "poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
-   "overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
-   "why": "For your taste in mystery and comedy",
-   "ratings": "IMDb 7.3 · RT 95% · MC 72",
-   "imdbRating": 7.3,
-   "score": 2.71
-  },
-  {
    "imdb": "tt38192494",
    "tmdb": 1402181,
    "name": "Scene",
@@ -188,7 +188,7 @@
    "year": "2026",
    "poster": "/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
    "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in true crime and murder investigation",
+   "why": "For your taste in murder investigation and true crime",
    "ratings": "IMDb 6.6 · RT 80%",
    "imdbRating": 6.6,
    "score": 2.22
@@ -386,18 +386,6 @@
    "score": 1.83
   },
   {
-   "imdb": "tt35410859",
-   "tmdb": 1401459,
-   "name": "Fjord",
-   "year": "2026",
-   "poster": "/2U5VsaHRWXu2pNUzBbpJINUoUCU.jpg",
-   "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
-   "why": "For your taste in small town and drama",
-   "ratings": "IMDb 7.5 · RT 91% · MC 78",
-   "imdbRating": 7.5,
-   "score": 1.82
-  },
-  {
    "imdb": "tt37287335",
    "tmdb": 1339713,
    "name": "Obsession",
@@ -408,6 +396,18 @@
    "ratings": "IMDb 7.8 · RT 93% · MC 77",
    "imdbRating": 7.8,
    "score": 1.82
+  },
+  {
+   "imdb": "tt35410859",
+   "tmdb": 1401459,
+   "name": "Fjord",
+   "year": "2026",
+   "poster": "/2U5VsaHRWXu2pNUzBbpJINUoUCU.jpg",
+   "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+   "why": "For your taste in small town and drama",
+   "ratings": "IMDb 7.4 · RT 91% · MC 78",
+   "imdbRating": 7.4,
+   "score": 1.81
   },
   {
    "imdb": "tt32547691",
@@ -496,13 +496,25 @@
    "score": 2.9
   },
   {
+   "imdb": "tt36458668",
+   "tmdb": 289517,
+   "name": "Dead-End Job",
+   "year": "2026",
+   "poster": "/wUvzMC7EToPgci31ZZRCeqCmQ6d.jpg",
+   "overview": "Drowning in debt, a young man takes lucrative part-time jobs from a mysterious agency — only to find his hustle for more money turning nightmarish.",
+   "why": "For your taste in dark comedy and mystery",
+   "ratings": "IMDb 6.9 · RT 100%",
+   "imdbRating": 6.9,
+   "score": 2.76
+  },
+  {
    "imdb": "tt9813792",
    "tmdb": 124364,
    "name": "FROM",
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked Twin Peaks",
+   "why": "New episodes. Because you liked Dark",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
    "score": 2.68
@@ -538,7 +550,7 @@
    "year": "2024",
    "poster": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
    "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "why": "New episodes. For your taste in detective and murder investigation",
+   "why": "New episodes. For your taste in murder investigation and detective",
    "ratings": "IMDb 7.4 · RT 96% · MC 76",
    "imdbRating": 7.4,
    "score": 2.62
@@ -616,18 +628,6 @@
    "score": 2.42
   },
   {
-   "imdb": "tt32409123",
-   "tmdb": 254897,
-   "name": "Death Valley",
-   "year": "2025",
-   "poster": "/vFRBR439sIshJenXDM0TqxyULyl.jpg",
-   "overview": "Thrown together by the murder of John's neighbour, John and Janie are an odd, yet hilarious duo with opposing instincts. Every week, they get to the bottom of gripping murders, with various stunning Welsh locations providing a backdrop to their investigations.",
-   "why": "New episodes. For your taste in detective and mystery",
-   "ratings": "IMDb 7.1 · RT 77% · MC 64",
-   "imdbRating": 7.1,
-   "score": 2.4
-  },
-  {
    "imdb": "tt33043892",
    "tmdb": 259909,
    "name": "Dexter: Resurrection",
@@ -638,6 +638,18 @@
    "ratings": "IMDb 9.0 · RT 90% · MC 67",
    "imdbRating": 9.0,
    "score": 2.37
+  },
+  {
+   "imdb": "tt6037988",
+   "tmdb": 258230,
+   "name": "Last Seen",
+   "year": "2026",
+   "poster": "/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
+   "overview": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her.",
+   "why": "Because you liked The Leftovers",
+   "ratings": "IMDb 7.0 · RT 89% · MC 78",
+   "imdbRating": 7.0,
+   "score": 2.36
   },
   {
    "imdb": "tt5622316",
@@ -658,7 +670,7 @@
    "year": "2017",
    "poster": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
    "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-   "why": "New episodes. Because you liked Twin Peaks",
+   "why": "New episodes. Because you liked Slow Horses",
    "ratings": "IMDb 7.9 · RT 77% · MC 59",
    "imdbRating": 7.9,
    "score": 2.33
@@ -683,8 +695,8 @@
    "poster": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
    "overview": "Philomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of AI holds. Cunk will attempt to demystify it all while sitting in lumpy seats with stale popcorn, asking herself where did cinema come from? And why? What does it want? And why can't it tell us?",
    "why": "For your taste in deadpan and comedy",
-   "ratings": "IMDb 7.4 · RT 91% · MC 69",
-   "imdbRating": 7.4,
+   "ratings": "IMDb 7.3 · RT 91% · MC 69",
+   "imdbRating": 7.3,
    "score": 2.29
   },
   {
@@ -712,18 +724,6 @@
    "score": 2.24
   },
   {
-   "imdb": "tt21906238",
-   "tmdb": 208921,
-   "name": "Rivals",
-   "year": "2024",
-   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
-   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-   "why": "New episodes. Because you liked Halt and Catch Fire",
-   "ratings": "IMDb 7.9 · RT 95% · MC 85",
-   "imdbRating": 7.9,
-   "score": 2.23
-  },
-  {
    "imdb": "tt36786185",
    "tmdb": 308007,
    "name": "The Altruists",
@@ -743,9 +743,9 @@
    "poster": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
    "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
    "why": "New episodes. For your taste in psychological thriller and mystery",
-   "ratings": "IMDb 7.7 · RT 91% · MC 73",
-   "imdbRating": 7.7,
-   "score": 2.17
+   "ratings": "IMDb 7.6 · RT 91% · MC 73",
+   "imdbRating": 7.6,
+   "score": 2.16
   },
   {
    "imdb": "tt2531336",
