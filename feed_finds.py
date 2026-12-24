@@ -20,22 +20,22 @@ POOL = 60
 KIDS = [16, 10751, 10762]
 CHAT = [10763, 10767]                 # news, talk
 # Same rule format as FINDS in curated.py, plus: max_votes, within (days since release),
-# digital (films already out to watch at home), learn_from (rows whose taste to follow).
+# by_genre (also search each of these genres), digital (films already out to watch at home), learn_from (rows whose taste to follow).
 RULES = {
     "all/ryan-docs": {"all_genres": [99], "votes": 40, "min": 7.0, "not_genres": CHAT, "linked": True},
     "movie/ryan-foryou": {"votes": 500, "min": 6.9, "linked": True},
     "movie/ryan-because": {"votes": 300, "min": 6.7, "linked": True},
-    "movie/ryan-fresh": {"votes": 40, "min": 6.8, "within": 365, "digital": True, "settle": 0,
+    "movie/ryan-fresh": {"votes": 25, "min": 6.6, "within": 365, "by_genre": [18, 53, 27, 80, 99, 9648, 35, 878], "digital": True, "settle": 0,
                          "learn_from": ["movie/ryan-fresh", "movie/ryan-foryou", "movie/ryan-because"]},
     "movie/ryan-gems": {"votes": 100, "max_votes": 2500, "min": 7.0, "linked": True},
     "movie/ryan-romps": {"all_genres": [35], "from": 1980, "to": 1999, "votes": 200, "min": 6.4, "linked": True},
     "movie/ryan-horror": {"all_genres": [27], "votes": 400, "min": 6.6, "linked": True},
-    "movie/ryan-offbeat": {"from": 1986, "votes": 200, "min": 6.8, "linked": True,
+    "movie/ryan-offbeat": {"from": 1986, "votes": 200, "min": 6.8,
                            "any_keywords": ["dark comedy", "satire", "absurdism", "deadpan", "surrealism"]},
     "movie/ryan-mystery": {"all_genres": [9648], "votes": 300, "min": 6.7, "linked": True},
     "series/ryan-foryou": {"votes": 150, "min": 7.2, "not_genres": KIDS + CHAT, "linked": True},
     "series/ryan-because": {"votes": 60, "min": 6.8, "not_genres": KIDS + CHAT, "linked": True},
-    "series/ryan-fresh": {"votes": 15, "min": 6.8, "within": 400, "settle": 0, "not_genres": KIDS + CHAT + [10764, 10766],
+    "series/ryan-fresh": {"votes": 8, "min": 6.75, "within": 400, "by_genre": [18, 80, 99, 9648, 35, 10765], "settle": 0, "not_genres": KIDS + CHAT + [10764, 10766],
                           "learn_from": ["series/ryan-fresh", "series/ryan-foryou", "series/ryan-because"]},
     "series/ryan-gems": {"votes": 20, "max_votes": 600, "min": 7.0, "not_genres": KIDS + CHAT, "linked": True},
     "series/ryan-mystery": {"all_genres": [9648], "votes": 50, "min": 6.8, "linked": True},
@@ -100,7 +100,7 @@ def card(d, kind, because):
     imdb = d["external_ids"]["imdb_id"]
     art = "https://images.metahub.space"
     genres = [g["name"] for g in d.get("genres", [])]
-    why = f"Fans of {because} like this" if because else "New release"
+    why = f"Fans of {because} like this" if because else "Picked to match this row"
     return {"id": imdb, "type": "movie" if kind == "movie" else "series", "name": d.get("title") or d.get("name"),
             "poster": B.IMG + d["poster_path"], "posterShape": "poster",
             "background": f"{art}/background/medium/{imdb}/img", "logo": f"{art}/logo/medium/{imdb}/img",
@@ -121,11 +121,14 @@ def find(row, rule, rows, known, keyword_ids, pmap):
                 links.setdefault(r, []).append(name)
         cands = sorted(links, key=lambda i: -len(links[i]))
         if not rule.get("linked"):
-            pages = pmap(lambda p: (B.tmdb(f"/discover/{kind}", **p) or {}).get("results", []),
-                         B.discover_params(kind, dict(rule, **({"from": dt.date.today().year - 1} if rule.get("within") else {})), keyword_ids))
+            base = dict(rule, **({"from": dt.date.today().year - 1} if rule.get("within") else {}))
+            searches = B.discover_params(kind, base, keyword_ids)
+            for g in rule.get("by_genre", []):
+                searches += B.discover_params(kind, dict(base, all_genres=[g]), keyword_ids)
+            pages = pmap(lambda p: (B.tmdb(f"/discover/{kind}", **p) or {}).get("results", []), searches)
             cands += [r["id"] for page in pages for r in page if r["id"] not in links]
         mine = {i for i, _ in seeds}
-        cands = [i for i in dict.fromkeys(cands) if i not in mine][:400]
+        cands = [i for i in dict.fromkeys(cands) if i not in mine][:1000 if rule.get("by_genre") else 400]
         share = learn([d for d in pmap(lambda s: B.details(kind, s[0], max_age_days=30), seeds) if d])
         age = 4 if rule.get("within") else 30
         good = []
