@@ -1,8 +1,8 @@
 """Builds a static Stremio add-on tuned to one viewer's taste.
 
-  python build.py all      learn profile, resolve channels, find new releases, write site
-  python build.py daily    find new releases and rewrite the site (what the scheduled job runs)
-  python build.py profile | curated | fresh | site
+  python build.py all      learn profile, resolve channels, find titles, write site
+  python build.py daily    find titles for every row and rewrite the site (what the scheduled job runs)
+  python build.py profile | curated | fresh | finds | site
 
 Needs TMDB_API_KEY (and optionally MDBLIST_API_KEY) in the environment or in .env.
 Standard library only.
@@ -475,13 +475,167 @@ def step_fresh():
                           "poster": d.get("poster_path"), "overview": d.get("overview", ""), "why": x["why"],
                           "ratings": line, "imdbRating": imdb_rating, "score": round(final, 2)})
         picks.sort(key=lambda p: -p["score"])
-        picks = [p for p in picks if p["score"] > 1.2][:35]
+        picks = [p for p in picks if p["score"] > 1.2][:FRESH_POOL]
         if len(picks) < 8 and len(previous.get(kind, [])) >= 8:
             print(f"  Only {len(picks)} picks today; keeping the previous {len(previous[kind])} instead.")
             picks = previous[kind]
         result[kind] = picks
         print(f"  {len(picks)} picks. Top: " + "; ".join(f"{p['name']} ({p['score']})" for p in picks[:12]))
     write_json(os.path.join(DATA, "fresh.json"), {"built": today.isoformat(), **result})
+
+
+# ---------------------------------------------------------------- step: finds
+FRESH_POOL = 60     # New for You keeps this many candidates...
+FRESH_SHOWN = 35    # ...and shows this many a day
+FINDS_POOL = 60     # extra titles kept in reserve for each hand-picked row
+FINDS_SHOWN = 6     # extra titles added to each hand-picked row a day
+LEAD = 10           # titles at the front of a row that change every day
+FINDS_PATH = os.path.join(DATA, "finds.json")
+ROTATION_PATH = os.path.join(DATA, "rotation.json")
+
+
+def fits(d, kind, rule, linked):
+    """Does a title belong in a row? `linked` means TMDB recommends it from one of the row's own picks."""
+    genres = {g["id"] for g in d.get("genres", [])}
+    kw = d.get("keywords") or {}
+    words = {k["name"].lower() for k in (kw.get("keywords") or kw.get("results") or [])}
+    if not set(rule.get("all_genres", ())) <= genres:
+        return False
+    if rule.get("any_genres") and not genres & set(rule["any_genres"]):
+        return False
+    if genres & set(rule.get("not_genres", (16, 10751, 10762))):
+        return False
+    if rule.get("any_keywords") and not words & set(rule["any_keywords"]):
+        return False
+    if rule.get("linked") and not linked:
+        return False
+    countries = d.get("origin_country") or [c["iso_3166_1"] for c in d.get("production_countries", [])]
+    if rule.get("country") and rule["country"] not in countries:
+        return False
+    date = d.get("release_date" if kind == "movie" else "first_air_date") or ""
+    if not date[:4].isdigit() or not rule.get("from", 0) <= int(date[:4]) <= rule.get("to", 9999):
+        return False
+    if date > (dt.date.today() - dt.timedelta(days=120)).isoformat():
+        return False  # New for You covers the newest releases
+    return (d.get("vote_count") or 0) >= rule.get("votes", 300) and acclaim(d) >= rule.get("min", 7.0)
+
+
+def discover_params(kind, rule, keyword_ids):
+    """TMDB discover queries for a row's rule; fits() then checks every result."""
+    base = {"vote_count.gte": rule.get("votes", 300)}
+    if rule.get("not_genres", True):
+        base["without_genres"] = ",".join(map(str, rule.get("not_genres", (16, 10751, 10762))))
+    if rule.get("all_genres"):
+        base["with_genres"] = ",".join(map(str, rule["all_genres"]))
+    elif rule.get("any_genres"):
+        base["with_genres"] = "|".join(map(str, rule["any_genres"]))
+    if rule.get("country"):
+        base["with_origin_country"] = rule["country"]
+    field = "primary_release_date" if kind == "movie" else "first_air_date"
+    if rule.get("from"):
+        base[field + ".gte"] = f"{rule['from']}-01-01"
+    if rule.get("to"):
+        base[field + ".lte"] = f"{rule['to']}-12-31"
+    ids = [keyword_ids[w] for w in rule.get("any_keywords", ()) if w in keyword_ids]
+    if ids:
+        base["with_keywords"] = "|".join(ids)
+    return [dict(base, sort_by=order, page=pg) for order in ("vote_average.desc", "popularity.desc") for pg in (1, 2, 3)]
+
+
+def step_finds():
+    """Look for extra titles that fit each hand-picked row's theme and the viewer's taste."""
+    prof = read_json(os.path.join(DATA, "profile.json"), {"weights": {}, "rated": [], "boost_keywords": {}})
+    cur = read_json(os.path.join(DATA, "curated.json"), {})
+    previous = read_json(FINDS_PATH, {})
+    W = prof["weights"]
+    keyword_ids = {name: i for i, name in prof["boost_keywords"].items()}
+    rated = {(r["kind"], r["tmdb"]) for r in prof["rated"]}
+    out = {}
+    print("Finding titles for the hand-picked rows…")
+    for ch in C.CHANNELS:
+        out[ch["id"]] = {}
+        for kind, rule in C.FINDS.get(ch["id"], {}).items():
+            own = cur.get(ch["id"], {}).get(kind, [])
+            skip = {i["tmdb"] for i in own}
+            links = {}
+
+            def recs(item):
+                return item, (tmdb(f"/{kind}/{item['tmdb']}/recommendations") or {}).get("results", [])
+            with ThreadPoolExecutor(8) as ex:
+                for item, res in ex.map(recs, own):
+                    for r in res:
+                        links.setdefault(r["id"], []).append(item["name"])
+                found = ex.map(lambda p: (tmdb(f"/discover/{kind}", **p) or {}).get("results", []),
+                               discover_params(kind, rule, keyword_ids))
+                ids = list(dict.fromkeys(r["id"] for res in found for r in res))
+            # Most-recommended first, then discovery order; capped to keep the daily job quick.
+            order = sorted(links, key=lambda t: -len(links[t]))[:150] + [t for t in ids if t not in links]
+            order = [t for t in order if t not in skip and (kind, t) not in rated]
+            with ThreadPoolExecutor(8) as ex:
+                dets = list(ex.map(lambda t: details(kind, t, max_age_days=30), order))
+            pool = []
+            for tid, d in zip(order, dets):
+                imdb = ((d or {}).get("external_ids") or {}).get("imdb_id")
+                if not imdb or excluded(d, kind) or not fits(d, kind, rule, tid in links):
+                    continue
+                pool.append({"imdb": imdb, "tmdb": tid, "name": d.get("title") or d.get("name"),
+                             "year": (d.get("release_date") or d.get("first_air_date") or "")[:4],
+                             "poster": d.get("poster_path"), "overview": d.get("overview", ""),
+                             "rank": round(taste(d, W) + 1.2 * (acclaim(d) - 6.8) + min(1.0, 0.25 * len(links.get(tid, []))), 3)})
+            pool.sort(key=lambda i: -i["rank"])
+            pool = pool[:FINDS_POOL]
+            old = previous.get(ch["id"], {}).get(kind, [])
+            if len(pool) < len(old) / 2:
+                print(f"  ! {ch['name']} ({kind}): only {len(pool)} found; keeping the previous {len(old)}.")
+                pool = old
+            out[ch["id"]][kind] = pool
+            print(f"  {ch['name']} ({kind}): {len(pool)} in reserve")
+    write_json(FINDS_PATH, out)
+
+
+# ---------------------------------------------------------------- daily rotation
+class Rotation:
+    """Remembers when each title last had a turn, so rows change daily and every title gets one."""
+
+    def __init__(self, saved, today):
+        self.today = today
+        # Forget turns taken today, so running twice in one day gives the same rows.
+        self.past = {row: {i: [d for d in ds if d < today] for i, ds in turns.items()} for row, turns in saved.items()}
+        self.now = {}
+
+    def pick(self, row, items, n):
+        """The n items that have waited longest; ties go to the best ranked (items arrive best first)."""
+        turns = self.past.get(row, {})
+        chosen = sorted(items, key=lambda i: (turns.get(i["imdb"]) or [""])[-1])[:n]
+        self.now[row] = [i["imdb"] for i in chosen]
+        return chosen
+
+    def lead(self, row, items):
+        """Put today's leaders first. Short rows swap half at a time so the front still changes."""
+        front = self.pick(row, items, min(LEAD, max(1, len(items) // 2)))
+        ids = {i["imdb"] for i in front}
+        return front + [i for i in items if i["imdb"] not in ids]
+
+    def saved(self):
+        cutoff = (dt.date.fromisoformat(self.today) - dt.timedelta(days=120)).isoformat()
+        out = {}
+        for row in sorted(set(self.past) | set(self.now)):
+            turns = {i: list(ds) for i, ds in self.past.get(row, {}).items()}
+            for i in self.now.get(row, []):
+                turns.setdefault(i, []).append(self.today)
+            turns = {i: ds[-2:] for i, ds in turns.items() if ds and ds[-1] >= cutoff}
+            out[row] = dict(sorted(turns.items()))
+        return out
+
+
+def mix(items, extras):
+    """Slot extras in at every third place, so new finds are visible from the start of the row."""
+    out, extras = [], list(extras)
+    for i in items:
+        out.append(i)
+        if extras and len(out) % 3 == 2:
+            out.append(extras.pop(0))
+    return out + extras
 
 
 # ---------------------------------------------------------------- step: site
@@ -501,7 +655,10 @@ def step_site():
     prof = read_json(os.path.join(DATA, "profile.json"), {"rated": []})
     cur = read_json(os.path.join(DATA, "curated.json"), {})
     fresh = read_json(os.path.join(DATA, "fresh.json"), {})
+    finds = read_json(FINDS_PATH, {})
     rating_of = {r["imdb"]: r["rating"] for r in prof["rated"] if r.get("imdb")}
+    turn = Rotation(read_json(ROTATION_PATH, {}), dt.date.today().isoformat())
+    used = set()  # extra titles already placed in a row today
     catalogs = []
 
     def emit(cid, kind, name, metas):
@@ -509,24 +666,33 @@ def step_site():
         write_json(os.path.join(DOCS, "catalog", t, cid + ".json"), {"metas": metas}, pretty=False)
         catalogs.append({"type": t, "id": cid, "name": name})
     for kind in ("movie", "tv"):
-        picks = fresh.get(kind, [])
+        picks = turn.lead(f"new-for-you/{kind}", fresh.get(kind, []))[:FRESH_SHOWN]
+        used.update(p["imdb"] for p in picks)
         if picks:
             emit("new-for-you", kind, "New for You",
                  [meta(p, kind, f"{p['why']}." + (f"  {p['ratings']}" if p["ratings"] else "") + "\n\n" + p["overview"]) for p in picks])
-    # Your Favourites: everything rated love or favourite, for rewatching. Favourites first, then by acclaim.
+    # Your Favourites: everything rated love or favourite, for rewatching. Same titles, new leaders daily.
     for kind in ("movie", "tv"):
         favs = [r for r in prof["rated"] if r["kind"] == kind and r["rating"] in ("fave", "love") and r.get("imdb")]
         favs.sort(key=lambda r: (r["rating"] != "fave", -r.get("rank", 0)))
         if favs:
-            emit("favourites", kind, "Your Favourites", [meta(r, kind) for r in favs])
+            emit("favourites", kind, "Your Favourites", [meta(r, kind) for r in turn.lead(f"favourites/{kind}", favs)])
     for ch in C.CHANNELS:
         for kind in ("movie", "tv"):
             items = [i for i in cur.get(ch["id"], {}).get(kind, []) if rating_of.get(i["imdb"]) != "dislike"]
             if not items:
                 continue
-            # Unseen first, then best fit for this viewer plus acclaim (not by year).
-            items.sort(key=lambda i: (i["imdb"] in rating_of, -i.get("rank", 0)))
-            emit(ch["id"], kind, ch["name"], [meta(i, kind) for i in items])
+            # Unseen titles take turns at the front, best fit first; ones already rated follow.
+            items.sort(key=lambda i: -i.get("rank", 0))
+            row = f"{ch['id']}/{kind}"
+            unseen = turn.lead(row, [i for i in items if i["imdb"] not in rating_of])
+            seen = [i for i in items if i["imdb"] in rating_of]
+            own = {i["imdb"] for i in items}
+            spare = [i for i in finds.get(ch["id"], {}).get(kind, [])
+                     if i["imdb"] not in own and i["imdb"] not in used and i["imdb"] not in rating_of]
+            extras = turn.pick(row + "/finds", spare, FINDS_SHOWN)
+            used.update(i["imdb"] for i in extras)
+            emit(ch["id"], kind, ch["name"], [meta(i, kind) for i in mix(unseen + seen, extras)])
     manifest = {
         "id": "personal.taste.catalogs",
         "version": "1.0." + dt.date.today().strftime("%Y%m%d"),
@@ -539,6 +705,7 @@ def step_site():
         "behaviorHints": {"configurable": False},
     }
     write_json(os.path.join(DOCS, "manifest.json"), manifest)
+    write_json(ROTATION_PATH, turn.saved())
     open(os.path.join(DOCS, ".nojekyll"), "w").close()
     print(f"Site written: {len(catalogs)} rows in {DOCS}")
 
@@ -547,7 +714,8 @@ if __name__ == "__main__":
     if not TMDB_KEY and (len(sys.argv) < 2 or sys.argv[1] != "site"):
         sys.exit("TMDB_API_KEY is not set.")
     cmd = sys.argv[1] if len(sys.argv) > 1 else "daily"
-    steps = {"profile": [step_profile], "curated": [step_curated], "fresh": [step_fresh], "site": [step_site],
-             "daily": [step_fresh, step_site], "all": [step_profile, step_curated, step_fresh, step_site]}[cmd]
+    steps = {"profile": [step_profile], "curated": [step_curated], "fresh": [step_fresh],
+             "finds": [step_finds], "site": [step_site], "daily": [step_fresh, step_finds, step_site],
+             "all": [step_profile, step_curated, step_fresh, step_finds, step_site]}[cmd]
     for s in steps:
         s()

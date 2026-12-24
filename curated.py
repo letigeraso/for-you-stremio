@@ -186,6 +186,34 @@ CHANNELS = [
     },
 ]
 
+# What the daily job may add to each row above. A title must meet every condition given.
+# TMDB genres: 18 drama, 27 horror, 35 comedy, 53 thriller, 80 crime, 99 documentary, 878 sci-fi (films),
+# 9648 mystery, 10765 sci-fi & fantasy (series). Family and children's titles and animation are always left out
+# unless a rule sets its own not_genres. "linked" = TMDB must recommend it from one of the row's own picks.
+# "votes" = fewest TMDB votes, "min" = lowest rating allowed (pulled toward 6.8 when votes are few).
+FINDS = {
+    "modern": {"movie": {"any_genres": [18, 35, 80], "from": 1995, "votes": 1000, "min": 7.2, "linked": True}},
+    "twists": {"movie": {"any_genres": [53, 9648], "votes": 500,
+                         "any_keywords": ["twist ending", "plot twist", "whodunit", "psychological thriller"]}},
+    "nhu": {"tv": {"all_genres": [99], "votes": 10, "min": 6.8, "not_genres": [],
+                   "any_keywords": ["nature documentary", "wildlife"]},
+            "movie": {"all_genres": [99], "votes": 20, "min": 6.8, "not_genres": [],
+                      "any_keywords": ["nature documentary", "wildlife"]}},
+    "casefiles": {"tv": {"all_genres": [99], "votes": 15, "min": 6.8, "any_keywords": ["true crime", "serial killer", "murder investigation"]},
+                  "movie": {"all_genres": [99], "votes": 50, "min": 6.8, "any_keywords": ["true crime", "serial killer", "murder investigation"]}},
+    "unexpected": {"movie": {"any_genres": [27, 53, 9648], "to": 1990, "votes": 200},
+                   "tv": {"any_genres": [18, 9648, 10765], "votes": 40, "min": 6.9, "any_keywords": ["anthology"]}},
+    "comedy": {"movie": {"all_genres": [35], "votes": 700, "min": 7.2, "linked": True},
+               "tv": {"all_genres": [35], "votes": 100, "min": 7.2, "linked": True}},
+    "britcrime": {"tv": {"any_genres": [80, 9648], "country": "GB", "votes": 40, "min": 6.9},
+                  "movie": {"any_genres": [80, 9648], "country": "GB", "votes": 200, "min": 6.9}},
+    "darkwit": {"movie": {"all_genres": [35, 80], "from": 1980, "votes": 400, "min": 6.9},
+                "tv": {"all_genres": [80], "votes": 150, "min": 7.2, "linked": True}},
+    "newhollywood": {"movie": {"any_genres": [18, 53, 80], "country": "US", "from": 1967, "to": 1982, "votes": 150}},
+    "smartscifi": {"movie": {"all_genres": [878], "votes": 700, "min": 6.9, "linked": True},
+                   "tv": {"all_genres": [10765], "votes": 150, "min": 7.0, "linked": True}},
+}
+
 # Favourites the viewer named in conversation, treated as ratings when learning their taste.
 STATED = [
     ("movie", "As Good as It Gets", 1997, "love"),
