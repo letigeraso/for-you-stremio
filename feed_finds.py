@@ -30,7 +30,7 @@ RULES = {
     "movie/ryan-gems": {"votes": 100, "max_votes": 2500, "min": 7.0, "linked": True},
     "movie/ryan-romps": {"all_genres": [35], "from": 1980, "to": 1999, "votes": 200, "min": 6.4, "linked": True},
     "movie/ryan-horror": {"all_genres": [27], "votes": 400, "min": 6.6, "linked": True},
-    "movie/ryan-offbeat": {"from": 1986, "votes": 200, "min": 6.8,
+    "movie/ryan-offbeat": {"from": 1986, "votes": 200, "min": 6.8, "by_genre": [18, 35, 80, 53],
                            "any_keywords": ["dark comedy", "satire", "absurdism", "deadpan", "surrealism"]},
     "movie/ryan-mystery": {"all_genres": [9648], "votes": 300, "min": 6.7, "linked": True},
     "series/ryan-foryou": {"votes": 150, "min": 7.2, "not_genres": KIDS + CHAT, "linked": True},
@@ -128,7 +128,7 @@ def find(row, rule, rows, known, keyword_ids, pmap):
             pages = pmap(lambda p: (B.tmdb(f"/discover/{kind}", **p) or {}).get("results", []), searches)
             cands += [r["id"] for page in pages for r in page if r["id"] not in links]
         mine = {i for i, _ in seeds}
-        cands = [i for i in dict.fromkeys(cands) if i not in mine][:1000 if rule.get("by_genre") else 400]
+        cands = [i for i in dict.fromkeys(cands) if i not in mine][:400 if rule.get("linked") else 1500]
         share = learn([d for d in pmap(lambda s: B.details(kind, s[0], max_age_days=30), seeds) if d])
         age = 4 if rule.get("within") else 30
         good = []
