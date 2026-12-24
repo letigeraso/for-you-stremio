@@ -14,6 +14,7 @@ Every row refreshes daily. Up to 10 titles take a turn at the front, and the one
 - `build.py`: the builder (Python standard library only).
 - `data/export/ratings/`: ratings exported from the Taste Calibrator.
 - `data/profile.json`: learned trait weights.
+- `feed_finds.py`: finds new titles for the separate `feed` add-on and writes `docs/feed-finds.json`.
 - `data/finds.json`, `data/rotation.json`: reserve titles for each row, and when each title last had a turn.
 - `docs/`: the add-on itself, served by GitHub Pages.
 

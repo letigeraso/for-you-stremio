@@ -515,7 +515,7 @@ def fits(d, kind, rule, linked):
     date = d.get("release_date" if kind == "movie" else "first_air_date") or ""
     if not date[:4].isdigit() or not rule.get("from", 0) <= int(date[:4]) <= rule.get("to", 9999):
         return False
-    if date > (dt.date.today() - dt.timedelta(days=120)).isoformat():
+    if date > (dt.date.today() - dt.timedelta(days=rule.get("settle", 120))).isoformat():
         return False  # New for You covers the newest releases
     return (d.get("vote_count") or 0) >= rule.get("votes", 300) and acclaim(d) >= rule.get("min", 7.0)
 

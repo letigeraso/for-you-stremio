@@ -97,7 +97,7 @@ class Site(Base):
     def test_every_new_for_you_title_gets_a_turn(self):
         want = {p["imdb"] for p in B.read_json(os.path.join(B.DATA, "fresh.json"), {})["movie"]}
         led = set()
-        for _ in range(4):
+        for _ in range(-(-len(want) // 10)):  # 10 lead each day
             led |= set(self.site()["movie", "new-for-you"][:10])
             Day.now += dt.timedelta(days=1)
         self.assertEqual(led, want)

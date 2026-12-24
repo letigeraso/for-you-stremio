@@ -3,6 +3,9 @@ name: Refresh every row
 on:
   schedule:
     - cron: "15 5 * * *"   # every day, 05:15 UTC
+  push:
+    branches: [main]
+    paths: ["build.py", "curated.py", "feed_finds.py"]
   workflow_dispatch:        # "Run workflow" button for a manual refresh
 
 permissions:
@@ -30,6 +33,11 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           MDBLIST_API_KEY: ${{ secrets.MDBLIST_API_KEY }}
         run: python build.py daily
+      - name: Find new titles for the feed add-on
+        continue-on-error: true   # this add-on still publishes if the other one can't be read
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python feed_finds.py
       - name: Publish
         run: |
           git config user.name "refresh-bot"
