@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "movie": [
   {
    "imdb": "tt36408401",
@@ -24,6 +24,18 @@
    "ratings": "IMDb 8.0",
    "imdbRating": 8.0,
    "score": 3.96
+  },
+  {
+   "imdb": "tt32565993",
+   "tmdb": 1301421,
+   "name": "The Sheep Detectives",
+   "year": "2026",
+   "poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+   "overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
+   "why": "Because you loved Murder by Death",
+   "ratings": "IMDb 7.3 · RT 95% · MC 72",
+   "imdbRating": 7.3,
+   "score": 3.71
   },
   {
    "imdb": "tt36482679",
@@ -122,18 +134,6 @@
    "score": 2.79
   },
   {
-   "imdb": "tt32565993",
-   "tmdb": 1301421,
-   "name": "The Sheep Detectives",
-   "year": "2026",
-   "poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
-   "overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.",
-   "why": "For your taste in mystery and comedy",
-   "ratings": "IMDb 7.3 · RT 95% · MC 72",
-   "imdbRating": 7.3,
-   "score": 2.71
-  },
-  {
    "imdb": "tt38192494",
    "tmdb": 1402181,
    "name": "Scene",
@@ -200,7 +200,7 @@
    "year": "2026",
    "poster": "/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
    "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in true crime and murder investigation",
+   "why": "For your taste in murder investigation and true crime",
    "ratings": "IMDb 6.6 · RT 80%",
    "imdbRating": 6.6,
    "score": 2.22
@@ -242,18 +242,6 @@
    "score": 2.06
   },
   {
-   "imdb": "tt35672862",
-   "tmdb": 1430077,
-   "name": "Hokum",
-   "year": "2026",
-   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
-   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
-   "why": "Because you liked The Wicker Man",
-   "ratings": "IMDb 6.6 · RT 90% · MC 76",
-   "imdbRating": 6.6,
-   "score": 2.06
-  },
-  {
    "imdb": "tt35237771",
    "tmdb": 1451867,
    "name": "Ghost Elephants",
@@ -264,6 +252,18 @@
    "ratings": "IMDb 7.0 · RT 98% · MC 79",
    "imdbRating": 7.0,
    "score": 2.03
+  },
+  {
+   "imdb": "tt27041231",
+   "tmdb": 1096228,
+   "name": "Musk",
+   "year": "2026",
+   "poster": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+   "overview": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
+   "why": "Because you loved Blackfish",
+   "ratings": "IMDb 7.1 · RT 95% · MC 77",
+   "imdbRating": 7.1,
+   "score": 1.97
   },
   {
    "imdb": "tt33071426",
@@ -518,13 +518,25 @@
    "score": 1.57
   },
   {
+   "imdb": "tt35672862",
+   "tmdb": 1430077,
+   "name": "Hokum",
+   "year": "2026",
+   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
+   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
+   "why": "For your taste in folk horror and thriller",
+   "ratings": "IMDb 6.6 · RT 90% · MC 76",
+   "imdbRating": 6.6,
+   "score": 1.56
+  },
+  {
    "imdb": "tt43619305",
    "tmdb": 1723460,
    "name": "A Toxic Love Story",
    "year": "2026",
    "poster": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
    "overview": "A string of threatening emails escalates into a revenge plot involving a newly married US marshal and his ex-girlfriend.",
-   "why": "Because you liked Seven Up!",
+   "why": "Because you liked American Murder: The Family Next Door",
    "ratings": "IMDb 6.6 · RT 100%",
    "imdbRating": 6.6,
    "score": 1.55
@@ -602,18 +614,6 @@
    "score": 1.32
   },
   {
-   "imdb": "tt15047880",
-   "tmdb": 1275779,
-   "name": "Disclosure Day",
-   "year": "2026",
-   "poster": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
-   "overview": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
-   "why": "For your taste in thriller and science fiction",
-   "ratings": "IMDb 6.3 · RT 79% · MC 74",
-   "imdbRating": 6.3,
-   "score": 1.26
-  },
-  {
    "imdb": "tt33612209",
    "tmdb": 1314481,
    "name": "The Devil Wears Prada 2",
@@ -638,6 +638,18 @@
    "ratings": "IMDb 7.8 · RT 99% · MC 81",
    "imdbRating": 7.8,
    "score": 3.55
+  },
+  {
+   "imdb": "tt34675596",
+   "tmdb": 277439,
+   "name": "Cape Fear",
+   "year": "2026",
+   "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
+   "overview": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
+   "why": "New episodes. Because you loved MINDHUNTER",
+   "ratings": "IMDb 6.7 · RT 74% · MC 68",
+   "imdbRating": 6.7,
+   "score": 3.24
   },
   {
    "imdb": "tt26598805",
@@ -742,7 +754,7 @@
    "year": "2022",
    "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
    "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-   "why": "New episodes. Because you liked Dark",
+   "why": "New episodes. Because you liked Twin Peaks",
    "ratings": "IMDb 7.7 · RT 96% · MC 63",
    "imdbRating": 7.7,
    "score": 2.68
@@ -778,7 +790,7 @@
    "year": "2024",
    "poster": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
    "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "why": "New episodes. For your taste in detective and murder investigation",
+   "why": "New episodes. For your taste in murder investigation and detective",
    "ratings": "IMDb 7.4 · RT 96% · MC 76",
    "imdbRating": 7.4,
    "score": 2.62
@@ -802,7 +814,7 @@
    "year": "2011",
    "poster": "/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "why": "New episodes. For your taste in serial killer and anthology",
+   "why": "New episodes. For your taste in anthology and serial killer",
    "ratings": "IMDb 7.9 · RT 75% · MC 65",
    "imdbRating": 7.9,
    "score": 2.55
@@ -886,7 +898,7 @@
    "year": "2017",
    "poster": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
    "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-   "why": "New episodes. Because you liked Slow Horses",
+   "why": "New episodes. Because you liked Twin Peaks",
    "ratings": "IMDb 7.9 · RT 77% · MC 59",
    "imdbRating": 7.9,
    "score": 2.33
@@ -928,15 +940,15 @@
    "score": 2.25
   },
   {
-   "imdb": "tt34675596",
-   "tmdb": 277439,
-   "name": "Cape Fear",
-   "year": "2026",
-   "poster": "/3ZLy3cfQa9prahoRq1teMmr5pvW.jpg",
-   "overview": "When convicted murderer Max Cady is released from prison, he begins infiltrating the family of the married attorneys who helped put him behind bars.",
-   "why": "New episodes. For your taste in psychological thriller and crime",
-   "ratings": "IMDb 6.7 · RT 74% · MC 68",
-   "imdbRating": 6.7,
+   "imdb": "tt21906238",
+   "tmdb": 208921,
+   "name": "Rivals",
+   "year": "2024",
+   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
+   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
+   "why": "New episodes. Because you liked Halt and Catch Fire",
+   "ratings": "IMDb 8.0 · RT 95% · MC 85",
+   "imdbRating": 8.0,
    "score": 2.24
   },
   {
@@ -974,6 +986,18 @@
    "ratings": "IMDb 7.5 · RT 98% · MC 79",
    "imdbRating": 7.5,
    "score": 2.11
+  },
+  {
+   "imdb": "tt13875494",
+   "tmdb": 211288,
+   "name": "Tracker",
+   "year": "2024",
+   "poster": "/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+   "overview": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
+   "why": "New episodes. Because you loved Chernobyl",
+   "ratings": "IMDb 7.2 · MC 64",
+   "imdbRating": 7.2,
+   "score": 2.07
   },
   {
    "imdb": "tt50986405",
@@ -1060,30 +1084,6 @@
    "score": 1.96
   },
   {
-   "imdb": "tt11231226",
-   "tmdb": 205272,
-   "name": "Reasonable Doubt",
-   "year": "2022",
-   "poster": "/v9p9VbljJdJ9GjLqp3l5YpWJ8HO.jpg",
-   "overview": "In this legal drama, you’ll judge Jax Stewart for her questionable ethics and wild interpretations of the law… until you’re the one in trouble. Then you’ll see her for what she is: the most brilliant and fearless defense attorney in Los Angeles who bucks the justice system at every chance she gets.",
-   "why": "New episodes. Because you loved Better Call Saul",
-   "ratings": "IMDb 6.7 · MC 76",
-   "imdbRating": 6.7,
-   "score": 1.93
-  },
-  {
-   "imdb": "tt9340526",
-   "tmdb": 87017,
-   "name": "P-Valley",
-   "year": "2020",
-   "poster": "/hzPPQDIQ0enPkJj9ufCGJtgi570.jpg",
-   "overview": "Down deep in the Mississippi Delta, Trap music meets film noir in this kaleidoscopic story of a little-strip-club-that-could and the big characters who come through its doors—the hopeful, the lost, the broken, the ballers, the beautiful, and the damned.",
-   "why": "New episodes. For your taste in crime and drama",
-   "ratings": "IMDb 7.4 · RT 95% · MC 83",
-   "imdbRating": 7.4,
-   "score": 1.89
-  },
-  {
    "imdb": "tt45584297",
    "tmdb": 334888,
    "name": "Africa Earth's Wild Home",
@@ -1106,18 +1106,6 @@
    "ratings": "IMDb 8.4 · RT 100%",
    "imdbRating": 8.4,
    "score": 1.88
-  },
-  {
-   "imdb": "tt6037988",
-   "tmdb": 258230,
-   "name": "Last Seen",
-   "year": "2026",
-   "poster": "/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
-   "overview": "When emergency dispatcher Ian Ridley receives a frantic call from a teenager he believes could be his long-missing daughter, he stops at nothing to find her.",
-   "why": "For your taste in crime and mystery",
-   "ratings": "IMDb 7.0 · RT 89% · MC 78",
-   "imdbRating": 7.0,
-   "score": 1.86
   },
   {
    "imdb": "tt37972251",
@@ -1165,18 +1153,6 @@
    "why": "Because you loved The Sopranos",
    "ratings": "IMDb 7.2 · RT 74% · MC 61",
    "imdbRating": 7.2,
-   "score": 1.74
-  },
-  {
-   "imdb": "tt21906238",
-   "tmdb": 208921,
-   "name": "Rivals",
-   "year": "2024",
-   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
-   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-   "why": "New episodes. For your taste in drama",
-   "ratings": "IMDb 8.0 · RT 95% · MC 85",
-   "imdbRating": 8.0,
    "score": 1.74
   },
   {
@@ -1312,18 +1288,6 @@
    "score": 1.52
   },
   {
-   "imdb": "tt31038430",
-   "tmdb": 244447,
-   "name": "The Hunting Wives",
-   "year": "2025",
-   "poster": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
-   "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
-   "why": "New episodes. Because you liked Halt and Catch Fire",
-   "ratings": "IMDb 6.8 · RT 83% · MC 71",
-   "imdbRating": 6.8,
-   "score": 1.49
-  },
-  {
    "imdb": "tt11379026",
    "tmdb": 126027,
    "name": "Ghosts",
@@ -1346,6 +1310,42 @@
    "ratings": "IMDb 7.4",
    "imdbRating": 7.4,
    "score": 1.47
+  },
+  {
+   "imdb": "tt37063558",
+   "tmdb": 302074,
+   "name": "R.J. Decker",
+   "year": "2026",
+   "poster": "/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+   "overview": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
+   "why": "New episodes. Because you liked Only Murders in the Building",
+   "ratings": "IMDb 7.1 · RT 80% · MC 67",
+   "imdbRating": 7.1,
+   "score": 1.42
+  },
+  {
+   "imdb": "tt30796986",
+   "tmdb": 243006,
+   "name": "NCIS: Origins",
+   "year": "2024",
+   "poster": "/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
+   "overview": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
+   "why": "New episodes. For your taste in police procedural and crime",
+   "ratings": "IMDb 7.6 · MC 62",
+   "imdbRating": 7.6,
+   "score": 1.39
+  },
+  {
+   "imdb": "tt11540908",
+   "tmdb": 288673,
+   "name": "Carrie",
+   "year": "2026",
+   "poster": "/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+   "overview": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+   "why": "Because you liked The Leftovers",
+   "ratings": "IMDb 7.8 · RT 85% · MC 71",
+   "imdbRating": 7.8,
+   "score": 1.38
   }
  ]
 }
