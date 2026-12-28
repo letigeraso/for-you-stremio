@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27",
+ "built": "2026-12-28",
  "movie": [
   {
    "imdb": "tt36408401",
@@ -11,7 +11,7 @@
    "why": "From David Fincher",
    "ratings": "IMDb 7.4 · RT 78% · MC 68",
    "imdbRating": 7.4,
-   "score": 4.47
+   "score": 4.38
   },
   {
    "imdb": "tt39314348",
@@ -86,18 +86,6 @@
    "score": 2.88
   },
   {
-   "imdb": "tt29714073",
-   "tmdb": 1198654,
-   "name": "Bad Apples",
-   "year": "2026",
-   "poster": "/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
-   "overview": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
-   "why": "For your taste in dark comedy and thriller",
-   "ratings": "IMDb 6.7 · RT 84% · MC 63",
-   "imdbRating": 6.7,
-   "score": 2.86
-  },
-  {
    "imdb": "tt38973703",
    "tmdb": 1623160,
    "name": "Proxies",
@@ -107,7 +95,19 @@
    "why": "From Oriol Paulo",
    "ratings": "IMDb 7.5 · RT 80%",
    "imdbRating": 7.5,
-   "score": 2.85
+   "score": 2.83
+  },
+  {
+   "imdb": "tt29714073",
+   "tmdb": 1198654,
+   "name": "Bad Apples",
+   "year": "2026",
+   "poster": "/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+   "overview": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
+   "why": "For your taste in dark comedy and thriller",
+   "ratings": "IMDb 6.7 · RT 84% · MC 63",
+   "imdbRating": 6.7,
+   "score": 2.81
   },
   {
    "imdb": "tt1341338",
@@ -152,7 +152,7 @@
    "year": "2026",
    "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
    "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-   "why": "For your taste in serial killer and dark comedy",
+   "why": "For your taste in dark comedy and serial killer",
    "ratings": "IMDb 7.7 · RT 100%",
    "imdbRating": 7.7,
    "score": 2.7
@@ -224,7 +224,7 @@
    "year": "2026",
    "poster": "/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
    "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
-   "why": "For your taste in murder investigation and true crime",
+   "why": "For your taste in true crime and murder investigation",
    "ratings": "IMDb 6.6 · RT 80%",
    "imdbRating": 6.6,
    "score": 2.22
@@ -242,16 +242,16 @@
    "score": 2.14
   },
   {
-   "imdb": "tt35672862",
-   "tmdb": 1430077,
-   "name": "Hokum",
+   "imdb": "tt31450459",
+   "tmdb": 1248832,
+   "name": "Digger",
    "year": "2026",
-   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
-   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
-   "why": "Because you liked The Wicker Man",
-   "ratings": "IMDb 6.6 · RT 90% · MC 76",
-   "imdbRating": 6.6,
-   "score": 2.06
+   "poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+   "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+   "why": "For your taste in dark comedy and drama",
+   "ratings": "IMDb 7.5 · RT 52% · MC 46",
+   "imdbRating": 7.5,
+   "score": 2.05
   },
   {
    "imdb": "tt35237771",
@@ -434,18 +434,6 @@
    "score": 1.81
   },
   {
-   "imdb": "tt14129116",
-   "tmdb": 1084409,
-   "name": "A Talent for Murder",
-   "year": "2026",
-   "poster": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
-   "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
-   "why": "Because you loved The Game",
-   "ratings": "IMDb 6.2 · RT 79% · MC 67",
-   "imdbRating": 6.2,
-   "score": 1.77
-  },
-  {
    "imdb": "tt37281055",
    "tmdb": 1514026,
    "name": "Buddy",
@@ -482,18 +470,6 @@
    "score": 1.75
   },
   {
-   "imdb": "tt35511966",
-   "tmdb": 1422041,
-   "name": "LA BOLA NEGRA",
-   "year": "2026",
-   "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
-   "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-   "why": "For your taste in drama",
-   "ratings": "IMDb 8.0 · RT 87% · MC 78",
-   "imdbRating": 8.0,
-   "score": 1.72
-  },
-  {
    "imdb": "tt26657236",
    "tmdb": 1083381,
    "name": "Backrooms",
@@ -503,6 +479,18 @@
    "why": "For your taste in horror and mystery",
    "ratings": "IMDb 6.7 · RT 85% · MC 76",
    "imdbRating": 6.7,
+   "score": 1.7
+  },
+  {
+   "imdb": "tt35511966",
+   "tmdb": 1422041,
+   "name": "LA BOLA NEGRA",
+   "year": "2026",
+   "poster": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+   "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+   "why": "For your taste in drama",
+   "ratings": "IMDb 8.0 · RT 87% · MC 78",
+   "imdbRating": 8.0,
    "score": 1.7
   },
   {
@@ -530,6 +518,18 @@
    "score": 1.57
   },
   {
+   "imdb": "tt35672862",
+   "tmdb": 1430077,
+   "name": "Hokum",
+   "year": "2026",
+   "poster": "/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
+   "overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
+   "why": "For your taste in folk horror and thriller",
+   "ratings": "IMDb 6.6 · RT 90% · MC 76",
+   "imdbRating": 6.6,
+   "score": 1.56
+  },
+  {
    "imdb": "tt7526136",
    "tmdb": 1263337,
    "name": "Heart of the Beast",
@@ -548,7 +548,7 @@
    "year": "2026",
    "poster": "/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
    "overview": "A string of threatening emails escalates into a revenge plot involving a newly married US marshal and his ex-girlfriend.",
-   "why": "Because you liked American Murder: The Family Next Door",
+   "why": "Because you liked Seven Up!",
    "ratings": "IMDb 6.6 · RT 100%",
    "imdbRating": 6.6,
    "score": 1.55
@@ -688,18 +688,6 @@
    "score": 2.99
   },
   {
-   "imdb": "tt31438328",
-   "tmdb": 255570,
-   "name": "This City Is Ours",
-   "year": "2025",
-   "poster": "/75BwofwAZbf6GlhP2m6NPpP3bW2.jpg",
-   "overview": "After trying to leave a world of crime, Michael is dragged back into the fold to answer questions. Back in Liverpool tensions continue to bubble amongst the remaining members of the gang, and a gangster who's just been let out of prison wants answers.",
-   "why": "New episodes. Because you loved The Sopranos",
-   "ratings": "IMDb 7.8 · RT 93% · MC 74",
-   "imdbRating": 7.8,
-   "score": 2.94
-  },
-  {
    "imdb": "tt13210838",
    "tmdb": 236235,
    "name": "The Gentlemen",
@@ -724,6 +712,18 @@
    "score": 2.9
   },
   {
+   "imdb": "tt43717420",
+   "tmdb": 323411,
+   "name": "The Vampire Lestat",
+   "year": "2026",
+   "poster": "/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
+   "overview": "The Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Conversion.",
+   "why": "New episodes. Because you liked Severance",
+   "ratings": "IMDb 8.0 · RT 96%",
+   "imdbRating": 8.0,
+   "score": 2.79
+  },
+  {
    "imdb": "tt36458668",
    "tmdb": 289517,
    "name": "Dead-End Job",
@@ -734,6 +734,18 @@
    "ratings": "IMDb 6.9 · RT 100%",
    "imdbRating": 6.9,
    "score": 2.76
+  },
+  {
+   "imdb": "tt39980704",
+   "tmdb": 314360,
+   "name": "YAGA",
+   "year": "2026",
+   "poster": "/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
+   "overview": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
+   "why": "Because you liked Dark",
+   "ratings": "IMDb 6.3 · RT 76% · MC 64",
+   "imdbRating": 6.3,
+   "score": 2.74
   },
   {
    "imdb": "tt2396135",
@@ -778,7 +790,7 @@
    "year": "2024",
    "poster": "/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
    "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-   "why": "New episodes. For your taste in detective and murder investigation",
+   "why": "New episodes. For your taste in murder investigation and detective",
    "ratings": "IMDb 7.4 · RT 96% · MC 76",
    "imdbRating": 7.4,
    "score": 2.62
@@ -802,7 +814,7 @@
    "year": "2011",
    "poster": "/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "why": "New episodes. For your taste in serial killer and anthology",
+   "why": "New episodes. For your taste in anthology and serial killer",
    "ratings": "IMDb 7.9 · RT 75% · MC 65",
    "imdbRating": 7.9,
    "score": 2.53
@@ -887,9 +899,9 @@
    "poster": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
    "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
    "why": "New episodes. Because you liked Slow Horses",
-   "ratings": "IMDb 7.9 · RT 77% · MC 59",
-   "imdbRating": 7.9,
-   "score": 2.33
+   "ratings": "IMDb 8.0 · RT 77% · MC 59",
+   "imdbRating": 8.0,
+   "score": 2.34
   },
   {
    "imdb": "tt31289994",
@@ -940,18 +952,6 @@
    "score": 2.24
   },
   {
-   "imdb": "tt21906238",
-   "tmdb": 208921,
-   "name": "Rivals",
-   "year": "2024",
-   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
-   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-   "why": "New episodes. Because you liked Halt and Catch Fire",
-   "ratings": "IMDb 8.0 · RT 95% · MC 85",
-   "imdbRating": 8.0,
-   "score": 2.24
-  },
-  {
    "imdb": "tt36786185",
    "tmdb": 308007,
    "name": "The Altruists",
@@ -986,6 +986,18 @@
    "ratings": "IMDb 7.5 · RT 98% · MC 79",
    "imdbRating": 7.5,
    "score": 2.11
+  },
+  {
+   "imdb": "tt50986405",
+   "tmdb": 343798,
+   "name": "World War II: Behind Enemy Lines",
+   "year": "2026",
+   "poster": "/gzLIWGxiZmK5QmNdUu4kg55wJT4.jpg",
+   "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+   "why": "For your taste in documentary and war & politics",
+   "ratings": "IMDb 7.6",
+   "imdbRating": 7.6,
+   "score": 2.0
   },
   {
    "imdb": "tt16418808",
@@ -1060,6 +1072,18 @@
    "score": 1.96
   },
   {
+   "imdb": "tt31438328",
+   "tmdb": 255570,
+   "name": "This City Is Ours",
+   "year": "2025",
+   "poster": "/75BwofwAZbf6GlhP2m6NPpP3bW2.jpg",
+   "overview": "After trying to leave a world of crime, Michael is dragged back into the fold to answer questions. Back in Liverpool tensions continue to bubble amongst the remaining members of the gang, and a gangster who's just been let out of prison wants answers.",
+   "why": "New episodes. For your taste in crime and drama",
+   "ratings": "IMDb 7.8 · RT 93% · MC 74",
+   "imdbRating": 7.8,
+   "score": 1.94
+  },
+  {
    "imdb": "tt30413181",
    "tmdb": 220074,
    "name": "Flex X Cop",
@@ -1132,16 +1156,16 @@
    "score": 1.77
   },
   {
-   "imdb": "tt18332852",
-   "tmdb": 207484,
-   "name": "Outlander: Blood of My Blood",
-   "year": "2025",
-   "poster": "/1pGBdq4ssO2p5H2WFMlADH6pwZ6.jpg",
-   "overview": "From the battlefields of World War I to the rugged Highlands of 18th century Scotland, two fated couples must defy the forces that seek to tear them apart, unfolding in surprising and unforeseen ways in this romantic saga that unfolds across time.",
-   "why": "New episodes. Because you liked Baby Reindeer",
-   "ratings": "IMDb 8.1 · RT 94% · MC 71",
-   "imdbRating": 8.1,
-   "score": 1.75
+   "imdb": "tt21906238",
+   "tmdb": 208921,
+   "name": "Rivals",
+   "year": "2024",
+   "poster": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
+   "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
+   "why": "New episodes. For your taste in drama",
+   "ratings": "IMDb 8.0 · RT 95% · MC 85",
+   "imdbRating": 8.0,
+   "score": 1.76
   },
   {
    "imdb": "tt31849235",
@@ -1276,6 +1300,18 @@
    "score": 1.56
   },
   {
+   "imdb": "tt32378211",
+   "tmdb": 261317,
+   "name": "Mistletoe Murders",
+   "year": "2024",
+   "poster": "/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
+   "overview": "Emily Lane is a good-natured Christmas shop owner with a secret past. When local murders begin to pop up in Fletcher’s Grove, Emily can’t help but to use her unique talents from her past life to help solve murders that affect people in her new life. She crosses paths with Detective Sam Wilner who she starts to make a connection with, until he comes to learn there is more to Emily than meets the eye.",
+   "why": "New episodes. For your taste in small town and mystery",
+   "ratings": "IMDb 7.5",
+   "imdbRating": 7.5,
+   "score": 1.52
+  },
+  {
    "imdb": "tt31038430",
    "tmdb": 244447,
    "name": "The Hunting Wives",
@@ -1322,42 +1358,6 @@
    "ratings": "IMDb 7.6",
    "imdbRating": 7.6,
    "score": 1.44
-  },
-  {
-   "imdb": "tt37063558",
-   "tmdb": 302074,
-   "name": "R.J. Decker",
-   "year": "2026",
-   "poster": "/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
-   "overview": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
-   "why": "New episodes. Because you liked Only Murders in the Building",
-   "ratings": "IMDb 7.1 · RT 80% · MC 67",
-   "imdbRating": 7.1,
-   "score": 1.42
-  },
-  {
-   "imdb": "tt30796986",
-   "tmdb": 243006,
-   "name": "NCIS: Origins",
-   "year": "2024",
-   "poster": "/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
-   "overview": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
-   "why": "New episodes. For your taste in police procedural and crime",
-   "ratings": "IMDb 7.6 · MC 62",
-   "imdbRating": 7.6,
-   "score": 1.39
-  },
-  {
-   "imdb": "tt6294706",
-   "tmdb": 72071,
-   "name": "The Chi",
-   "year": "2018",
-   "poster": "/niD8X5pEXpmRUDhSPdDOgI3Gw5Q.jpg",
-   "overview": "A relevant, timely and distinctive coming-of-age story following a half dozen interrelated characters in the South Side of Chicago. The story centers on Brandon, an ambitious and confident young man who dreams about opening a restaurant of his own someday, but is conflicted between the promise of a new life and his responsibility to his mother and teenage brother back in the South Side.",
-   "why": "New episodes. Because you liked The Bear",
-   "ratings": "IMDb 7.5 · MC 73",
-   "imdbRating": 7.5,
-   "score": 1.37
   }
  ]
 }
