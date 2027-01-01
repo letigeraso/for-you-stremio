@@ -29,13 +29,13 @@
     "rank": 2.7
    },
    {
-    "imdb": "tt0485947",
-    "tmdb": 31011,
-    "name": "Mr. Nobody",
-    "year": "2009",
-    "poster": "/qNkIONc4Rgmzo23ph7qWp9QfVnW.jpg",
-    "overview": "Nemo Nobody leads an ordinary existence with his wife and 3 children; one day, he wakes up as a mortal centenarian in the year 2092.",
-    "rank": 2.656
+    "imdb": "tt1798709",
+    "tmdb": 152601,
+    "name": "Her",
+    "year": "2013",
+    "poster": "/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
+    "overview": "In the not so distant future, Theodore, a lonely writer, purchases a newly developed operating system designed to meet the user's every need. To Theodore's surprise, a romantic relationship develops between him and his operating system. This unconventional love story blends science fiction and romance in a sweet tale that explores the nature of love and the ways that technology isolates and connects us all.",
+    "rank": 2.618
    },
    {
     "imdb": "tt12300742",
@@ -44,7 +44,7 @@
     "year": "2025",
     "poster": "/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
     "overview": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
-    "rank": 2.588
+    "rank": 2.587
    },
    {
     "imdb": "tt7405458",
@@ -93,7 +93,7 @@
     "year": "1997",
     "poster": "/5POhfNeFPIi4VUNwCTaK85sh98r.jpg",
     "overview": "A tormented jazz musician finds himself lost in an enigmatic story involving murder, surveillance, gangsters, doppelgängers, and an impossible transformation inside a prison cell.",
-    "rank": 3.363
+    "rank": 3.362
    },
    {
     "imdb": "tt0134119",
@@ -105,15 +105,6 @@
     "rank": 3.354
    },
    {
-    "imdb": "tt0167404",
-    "tmdb": 745,
-    "name": "The Sixth Sense",
-    "year": "1999",
-    "poster": "/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
-    "overview": "Following an unexpected tragedy, child psychologist Malcolm Crowe meets a nine year old boy named Cole Sear, who is hiding a dark secret.",
-    "rank": 3.192
-   },
-   {
     "imdb": "tt0101540",
     "tmdb": 1598,
     "name": "Cape Fear",
@@ -123,15 +114,6 @@
     "rank": 3.19
    },
    {
-    "imdb": "tt0070334",
-    "tmdb": 1847,
-    "name": "The Long Goodbye",
-    "year": "1973",
-    "poster": "/16Gu0Vg7tBdoRxg1NJDwlTKx1hG.jpg",
-    "overview": "In 1970s Hollywood, Detective Philip Marlowe tries to help a friend who is accused of murdering his wife.",
-    "rank": 3.182
-   },
-   {
     "imdb": "tt0033870",
     "tmdb": 963,
     "name": "The Maltese Falcon",
@@ -139,6 +121,15 @@
     "poster": "/bf4o6Uzw5wqLjdKwRuiDrN1xyvl.jpg",
     "overview": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
     "rank": 3.18
+   },
+   {
+    "imdb": "tt0072890",
+    "tmdb": 968,
+    "name": "Dog Day Afternoon",
+    "year": "1975",
+    "poster": "/mavrhr0ig2aCRR8d48yaxtD5aMQ.jpg",
+    "overview": "Based on the true story of would-be Brooklyn bank robbers John Wojtowicz and Salvatore Naturile. Sonny and Sal attempt a bank heist which quickly turns sour and escalates into a hostage situation and stand-off with the police. As Sonny's motives for the robbery are slowly revealed and things become more complicated, the heist turns into a media circus.",
+    "rank": 3.125
    },
    {
     "imdb": "tt0049470",
@@ -159,6 +150,24 @@
     "rank": 3.079
    },
    {
+    "imdb": "tt0144084",
+    "tmdb": 1359,
+    "name": "American Psycho",
+    "year": "2000",
+    "poster": "/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
+    "overview": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
+    "rank": 3.059
+   },
+   {
+    "imdb": "tt0038355",
+    "tmdb": 910,
+    "name": "The Big Sleep",
+    "year": "1946",
+    "poster": "/lraHo9D8c0YWfxsKqT5P5sVqMKN.jpg",
+    "overview": "Private Investigator Philip Marlowe is hired by wealthy General Sternwood regarding a matter involving his youngest daughter Carmen. Before the complex case is over, Marlowe sees murder, blackmail, deception, and what might be love.",
+    "rank": 3.003
+   },
+   {
     "imdb": "tt0309698",
     "tmdb": 2832,
     "name": "Identity",
@@ -175,15 +184,6 @@
     "poster": "/hy49xJiKN1nakkN1ZmKuOf6vQYR.jpg",
     "overview": "Joong-ho is a dirty detective turned pimp, who's in financial trouble as several of his girls have recently disappeared without clearing their debts. While trying to track them down, he finds a clue that the vanished girls were all called up by the same client, whom one of his girls is meeting with right now.",
     "rank": 2.944
-   },
-   {
-    "imdb": "tt0144084",
-    "tmdb": 1359,
-    "name": "American Psycho",
-    "year": "2000",
-    "poster": "/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
-    "overview": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
-    "rank": 2.928
    },
    {
     "imdb": "tt0246578",
@@ -211,15 +211,6 @@
     "poster": "/r2pFUXKK20KD9RE3yybpQsNynRE.jpg",
     "overview": "Swedish thriller based on Stieg Larsson's novel about a male journalist and a young female hacker. In the opening of the movie, Mikael Blomkvist, a middle-aged publisher for the magazine Millennium, loses a libel case brought by corrupt Swedish industrialist Hans-Erik Wennerström. Nevertheless, he is hired by Henrik Vanger in order to solve a cold case, the disappearance of Vanger's niece",
     "rank": 2.751
-   },
-   {
-    "imdb": "tt0055824",
-    "tmdb": 11349,
-    "name": "Cape Fear",
-    "year": "1962",
-    "poster": "/xDqaHjMbnebtB05QWgAR8wW86sb.jpg",
-    "overview": "Sam Bowden witnesses a rape committed by Max Cady and testifies against him. When released after 8 years in prison, Cady begins stalking Bowden and his family but is always clever enough not to violate the law.",
-    "rank": 2.667
    },
    {
     "imdb": "tt4972582",
@@ -294,15 +285,6 @@
     "rank": 2.141
    },
    {
-    "imdb": "tt27543632",
-    "tmdb": 1368166,
-    "name": "The Housemaid",
-    "year": "2025",
-    "poster": "/cWsBscZzwu5brg9YjNkGewRUvJX.jpg",
-    "overview": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
-    "rank": 2.098
-   },
-   {
     "imdb": "tt0061811",
     "tmdb": 10633,
     "name": "In the Heat of the Night",
@@ -319,6 +301,15 @@
     "poster": "/u2L4Foderu7SCPci5c3jsUfEJPP.jpg",
     "overview": "Two con artists try to swindle a stamp collector by selling him a sheet of counterfeit rare stamps, the \"nine queens\".",
     "rank": 2.046
+   },
+   {
+    "imdb": "tt27543632",
+    "tmdb": 1368166,
+    "name": "The Housemaid",
+    "year": "2025",
+    "poster": "/cWsBscZzwu5brg9YjNkGewRUvJX.jpg",
+    "overview": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
+    "rank": 2.005
    },
    {
     "imdb": "tt0054167",
@@ -346,15 +337,6 @@
     "poster": "/gXKszCl5Q1KrgWRWpPcqn94CP58.jpg",
     "overview": "A newlywed fears she's going mad when strange things start happening at the family mansion.",
     "rank": 1.901
-   },
-   {
-    "imdb": "tt0082085",
-    "tmdb": 11644,
-    "name": "Blow Out",
-    "year": "1981",
-    "poster": "/eaX40QqDv5uKeM8ZI9EAPN3yU87.jpg",
-    "overview": "While recording sound effects for a slasher flick, Jack Terry stumbles upon a real-life horror: a car careening off a bridge and into a river. Jack jumps into the water and fishes out Sally from the car, but the other passenger is already dead — a governor intending to run for president. As Jack does some investigating of his tapes, and starts a perilous romance with Sally, he enters a tangled web of conspiracy that might leave him dead.",
-    "rank": 1.567
    },
    {
     "imdb": "tt0088930",
@@ -451,13 +433,13 @@
     "rank": 2.908
    },
    {
-    "imdb": "tt23181400",
-    "tmdb": 213611,
-    "name": "Our Oceans",
-    "year": "2024",
-    "poster": "/5S1xVcfCXPzBeAluiTWKGqwMmRz.jpg",
-    "overview": "Discover the stories beneath the surface of the water in this stunning nature documentary series, which explores each of the Earth's five oceans.",
-    "rank": 2.901
+    "imdb": "tt0996614",
+    "tmdb": 16591,
+    "name": "Galapagos",
+    "year": "2006",
+    "poster": "/tLRHZWTAR96mbKoQMlY3j2uWJSa.jpg",
+    "overview": "The history of these beautiful Islands from their creation as uprising lava to their being studied by Darwin to their modern day inhabitants.",
+    "rank": 2.869
    },
    {
     "imdb": "tt1415175",
@@ -496,6 +478,15 @@
     "rank": 2.656
    },
    {
+    "imdb": "tt23181400",
+    "tmdb": 213611,
+    "name": "Our Oceans",
+    "year": "2024",
+    "poster": "/5S1xVcfCXPzBeAluiTWKGqwMmRz.jpg",
+    "overview": "Discover the stories beneath the surface of the water in this stunning nature documentary series, which explores each of the Earth's five oceans.",
+    "rank": 2.651
+   },
+   {
     "imdb": "tt19398016",
     "tmdb": 201006,
     "name": "Wild Babies",
@@ -511,7 +502,7 @@
     "year": "2022",
     "poster": "/h2vjL6bUmoTu3vLVrkgoNjTgIhN.jpg",
     "overview": "Witness the remarkable story of our universe over billions of years and its inextricable link to life on Earth in this sweeping documentary series.",
-    "rank": 2.609
+    "rank": 2.613
    },
    {
     "imdb": "tt13007904",
@@ -539,15 +530,6 @@
     "poster": "/8HwciAncgZF9BecOna3Qryy70S0.jpg",
     "overview": "Shot from land and air, in trees and cliff-blinds, on ice floes and underwater, this documentary tells the powerful stories of many of the planet's species and their movements, while revealing new scientific insights with breathtaking high-definition clarity and emotional impact. The beauty of these stories is underscored by a new focus into these species; fragile existence and their life-and-death quest for survival in an ever-changing world.",
     "rank": 2.472
-   },
-   {
-    "imdb": "tt0996614",
-    "tmdb": 16591,
-    "name": "Galapagos",
-    "year": "2006",
-    "poster": "/tLRHZWTAR96mbKoQMlY3j2uWJSa.jpg",
-    "overview": "The history of these beautiful Islands from their creation as uprising lava to their being studied by Darwin to their modern day inhabitants.",
-    "rank": 2.369
    },
    {
     "imdb": "tt1458521",
@@ -586,6 +568,15 @@
     "rank": 2.275
    },
    {
+    "imdb": "tt32564124",
+    "tmdb": 256924,
+    "name": "Walking with Dinosaurs",
+    "year": "2025",
+    "poster": "/9Z2t1iExz3fw54JPA9j3CyQp6Pv.jpg",
+    "overview": "Each episode tells the dramatic story of an individual dinosaur whose remains are currently being unearthed by world-leading dinosaur hunters. As the dinosaurs' bones emerge from the ground, their prehistoric stories are brought to life with state-of-the-art visual effects - making each episode a gripping dinosaur drama based on the very latest evidence.",
+    "rank": 2.228
+   },
+   {
     "imdb": "tt0884762",
     "tmdb": 20574,
     "name": "Wild China",
@@ -602,6 +593,15 @@
     "poster": "/bLtoGQM3WhVFKtTk1h8w0lGH1n7.jpg",
     "overview": "A mind-bending, thrilling journey exploring the fragility and wonder of planet Earth, one of the most peculiar, unique places in the entire universe, brought to life by the only people to have left it behind – the world’s most well known and leading astronauts.",
     "rank": 2.17
+   },
+   {
+    "imdb": "tt31186319",
+    "tmdb": 245782,
+    "name": "Secret World of Sound",
+    "year": "2024",
+    "poster": "/xNvSfPXty29S7SuBpvp8Thg0EJ7.jpg",
+    "overview": "Anthony Morgan explores the extraordinary ways that animals hear and produce sound, and the crucial role sound plays in the lives of animals around the globe - from birth to surviving adulthood and finding a mate.",
+    "rank": 2.15
    },
    {
     "imdb": "tt26351137",
@@ -665,15 +665,6 @@
     "poster": "/czorJe5tld7NUBwZubwxDZksxrL.jpg",
     "overview": "Explore wild, wondrous Vancouver Island, where the ocean nurtures all life, from bald eagles who go fishing to sea wolves who swim in frigid waters.",
     "rank": 1.915
-   },
-   {
-    "imdb": "tt31186319",
-    "tmdb": 245782,
-    "name": "Secret World of Sound",
-    "year": "2024",
-    "poster": "/xNvSfPXty29S7SuBpvp8Thg0EJ7.jpg",
-    "overview": "Anthony Morgan explores the extraordinary ways that animals hear and produce sound, and the crucial role sound plays in the lives of animals around the globe - from birth to surviving adulthood and finding a mate.",
-    "rank": 1.9
    },
    {
     "imdb": "tt6498784",
@@ -811,6 +802,15 @@
     "rank": 1.427
    },
    {
+    "imdb": "tt7860116",
+    "tmdb": 76304,
+    "name": "Big Cats",
+    "year": "2018",
+    "poster": "/o42jQAv2GNShybESPuzfCJrvpEI.jpg",
+    "overview": "Documentary series uncovering the secret lives of big cats, using the latest technology and scientific research to bring these animal superstars out of the shadows.",
+    "rank": 1.417
+   },
+   {
     "imdb": "tt1146333",
     "tmdb": 15871,
     "name": "Shark Week",
@@ -874,15 +874,6 @@
     "rank": 1.17
    },
    {
-    "imdb": "tt0765725",
-    "tmdb": 1934,
-    "name": "Meerkat Manor",
-    "year": "2005",
-    "poster": "/uLhIQxM5IZlW6qeYgXOv4CLuP4z.jpg",
-    "overview": "Meerkat Manor is a British television programme produced by Oxford Scientific Films for Animal Planet International that premiered in September 2005 and ran for four series until its cancellation in August 2008. Blending more traditional animal documentary style footage with dramatic narration, the series told the story of the Whiskers, one of more than a dozen families of meerkats in the Kalahari Desert being studied as part of the Kalahari Meerkat Project, a long-term field study into the ecological causes and evolutionary consequences of the cooperative nature of meerkats. The original programme was narrated by Bill Nighy, with the narration redubbed by Mike Goldman for the Australian airings and Sean Astin for the American broadcasts. The fourth series, subtitled The Next Generation, saw Stockard Channing replacing Astin as the narrator in the American dubbing.",
-    "rank": 1.061
-   },
-   {
     "imdb": "tt27371495",
     "tmdb": 223528,
     "name": "Big Beasts",
@@ -917,15 +908,6 @@
     "poster": "/youExJaJ4EW8jjDllu0emOJAIKi.jpg",
     "overview": "Australian host Steve Irwin and his wife Terri run a wildlife refuge. Their shared passion is educating the world about wildlife, including the much feared crocodile and numerous venomous snakes. Steve's specialty is the capture and relocation of crocodiles. No animal appears too threatening to Steve, his true respect for animals is the foundation for everything he does.",
     "rank": 0.864
-   },
-   {
-    "imdb": "tt21157588",
-    "tmdb": 205002,
-    "name": "Surviving Earth",
-    "year": "2026",
-    "poster": "/n5rV0z2cPJf7Sn7Io6VR0RzrShK.jpg",
-    "overview": "Meet the bizarre, amazing and breathtaking creatures and landscapes of a vibrant lost world; and discover how life not only survived during the cataclysmic events of this prehistoric era, but thrived.",
-    "rank": 0.827
    }
   ],
   "movie": [
@@ -946,6 +928,15 @@
     "poster": "/cLwQRXfzPjmpU6I78TCkoHazO0A.jpg",
     "overview": "Never-before-seen footage shows how our living in lockdown opened the door for nature to bounce back and thrive. Across the seas, skies, and lands, Earth found its rhythm when we came to a stop.",
     "rank": 2.445
+   },
+   {
+    "imdb": "tt0085809",
+    "tmdb": 11314,
+    "name": "Koyaanisqatsi",
+    "year": "1983",
+    "poster": "/6zCNciRcob8lwuydVXgq0esla8L.jpg",
+    "overview": "Takes us to locations all around the US and shows us the heavy toll that modern technology is having on humans and the earth. The visual tone poem contains neither dialogue nor a vocalized narration: its tone is set by the juxtaposition of images and the exceptional music by Philip Glass.",
+    "rank": 2.418
    },
    {
     "imdb": "tt2458776",
@@ -1038,15 +1029,6 @@
     "rank": 1.922
    },
    {
-    "imdb": "tt0085809",
-    "tmdb": 11314,
-    "name": "Koyaanisqatsi",
-    "year": "1983",
-    "poster": "/6zCNciRcob8lwuydVXgq0esla8L.jpg",
-    "overview": "Takes us to locations all around the US and shows us the heavy toll that modern technology is having on humans and the earth. The visual tone poem contains neither dialogue nor a vocalized narration: its tone is set by the juxtaposition of images and the exceptional music by Philip Glass.",
-    "rank": 1.918
-   },
-   {
     "imdb": "tt4417352",
     "tmdb": 335016,
     "name": "Attenborough's Paradise Birds",
@@ -1135,15 +1117,6 @@
     "poster": "/o9xJ1xG1WKlHkl8ACqq0LShOuMu.jpg",
     "overview": "Every year, thousands of Antarctica's emperor penguins make an astonishing journey to breed their young. They walk, marching day and night in single file 70 miles into the darkest, driest and coldest continent on Earth.  This amazing, true-life tale is touched with humour and alive with thrills. Breathtaking photography captures the transcendent beauty and staggering drama of devoted parent penguins who, in the fierce polar winter, take turns guarding their egg and trekking to the ocean in search of food. Predators hunt them, storms lash them. But the safety of their adorable chicks makes it all worthwhile. So follow the leader... to adventure!!",
     "rank": 1.604
-   },
-   {
-    "imdb": "tt8618654",
-    "tmdb": 737157,
-    "name": "Kiss the Ground",
-    "year": "2020",
-    "poster": "/a1fUwIQpJPOYNcDeFzX1o7Gd6J9.jpg",
-    "overview": "Sheds light on an alternative approach to farming called “regenerative agriculture” that could balance our climate, replenish our vast water supplies, and feed the world.",
-    "rank": 1.574
    },
    {
     "imdb": "tt33038092",
@@ -1254,6 +1227,24 @@
     "rank": 1.357
    },
    {
+    "imdb": "tt8618654",
+    "tmdb": 737157,
+    "name": "Kiss the Ground",
+    "year": "2020",
+    "poster": "/a1fUwIQpJPOYNcDeFzX1o7Gd6J9.jpg",
+    "overview": "Sheds light on an alternative approach to farming called “regenerative agriculture” that could balance our climate, replenish our vast water supplies, and feed the world.",
+    "rank": 1.324
+   },
+   {
+    "imdb": "tt7860270",
+    "tmdb": 497802,
+    "name": "Pandas",
+    "year": "2018",
+    "poster": "/htfqp08gdzv9TTYNTFW0iBk7RB7.jpg",
+    "overview": "In the mountains of Sichuan, China, a researcher forms a bond with Qian Qian, a panda who is about to experience nature for the first time.",
+    "rank": 1.294
+   },
+   {
     "imdb": "tt4629266",
     "tmdb": 355277,
     "name": "Born in China",
@@ -1308,6 +1299,15 @@
     "rank": 1.151
    },
    {
+    "imdb": "tt21340412",
+    "tmdb": 1003180,
+    "name": "Inside the Mind of a Cat",
+    "year": "2022",
+    "poster": "/lqngTIvF2UdcK9uTZ8nLX3AfbHp.jpg",
+    "overview": "Cat experts dive into the mind of the feline to reveal the true capabilities of the pouncing pet in this captivating and cuddly documentary.",
+    "rank": 1.138
+   },
+   {
     "imdb": "tt4449576",
     "tmdb": 371492,
     "name": "Tomorrow",
@@ -1326,15 +1326,6 @@
     "rank": 1.126
    },
    {
-    "imdb": "tt35237771",
-    "tmdb": 1451867,
-    "name": "Ghost Elephants",
-    "year": "2026",
-    "poster": "/h2zN5Oo89DjwY9Q4F8zto5MlnNb.jpg",
-    "overview": "In Angola's mist-shrouded highlands, three KhoiSan master trackers embark on a spiritual quest to rediscover the legendary \"ghost elephants\" of Lisima, creatures presumed lost but remembered in ancestral trance, ritual, and memory.",
-    "rank": 1.123
-   },
-   {
     "imdb": "tt6332994",
     "tmdb": 444246,
     "name": "Growing Up Wild",
@@ -1351,6 +1342,24 @@
     "poster": "/3IxGhQEzLWOxkZlcNMAIiYlOT8D.jpg",
     "overview": "When nomadic beekeepers break Honeyland’s basic rule (take half of the honey, but leave half to the bees), the last female beehunter in Europe must save the bees and restore natural balance.",
     "rank": 1.108
+   },
+   {
+    "imdb": "tt35237771",
+    "tmdb": 1451867,
+    "name": "Ghost Elephants",
+    "year": "2026",
+    "poster": "/h2zN5Oo89DjwY9Q4F8zto5MlnNb.jpg",
+    "overview": "In Angola's mist-shrouded highlands, three KhoiSan master trackers embark on a spiritual quest to rediscover the legendary \"ghost elephants\" of Lisima, creatures presumed lost but remembered in ancestral trance, ritual, and memory.",
+    "rank": 1.103
+   },
+   {
+    "imdb": "tt0053977",
+    "tmdb": 179188,
+    "name": "Jungle Cat",
+    "year": "1960",
+    "poster": "/poEszXVyBTs2zE4lCInKpMOdHsd.jpg",
+    "overview": "This final True-Life Adventure would also appear to be one of the best, as we go into the South American jungle to observe the jaguar. Jungle Cat is more intimate than its kin, allowing individual animal characters to be developed. Central to the cast is a pair of jaguars (one ebony), whose fighting leads to love and, not long after, two babies (one resembling each parent).",
+    "rank": 1.084
    },
    {
     "imdb": "tt11937680",
@@ -1380,15 +1389,6 @@
     "rank": 1.045
    },
    {
-    "imdb": "tt7860270",
-    "tmdb": 497802,
-    "name": "Pandas",
-    "year": "2018",
-    "poster": "/htfqp08gdzv9TTYNTFW0iBk7RB7.jpg",
-    "overview": "In the mountains of Sichuan, China, a researcher forms a bond with Qian Qian, a panda who is about to experience nature for the first time.",
-    "rank": 1.044
-   },
-   {
     "imdb": "tt6722976",
     "tmdb": 541572,
     "name": "The Elephant Queen",
@@ -1413,7 +1413,7 @@
     "year": "2025",
     "poster": "/6UCVRxRpZRXfDUPu9vwoGUEPYQ3.jpg",
     "overview": "In the heart of the tranquil Vosges forests, where lynxes, bears and deer roam freely, Vincent Munier accompanies his father on his expeditions. He not only seeks to capture the visual wonders of this forest kingdom, but also aims to make its sounds audible. Every whisper of the forest is a reminder of the knowledge of nature that his father once imbued in him – knowledge that Vincent now passes on to his own son. Vincent Munier combines breathtaking footage of nature and its sounds to create a fairytale-like cinematic experience that slows time down.",
-    "rank": 1.005
+    "rank": 1.015
    },
    {
     "imdb": "tt31189897",
@@ -1423,6 +1423,15 @@
     "poster": "/ksvg5VoDKcGBFt3Q2aLT2wOMKG.jpg",
     "overview": "A man forms an unlikely friendship with a wild otter while living in the remote Shetland Islands.",
     "rank": 0.999
+   },
+   {
+    "imdb": "tt0109049",
+    "tmdb": 13794,
+    "name": "Africa: The Serengeti",
+    "year": "1994",
+    "poster": "/cVcLCA0ZUMaVzRn7qwxrLXyurI1.jpg",
+    "overview": "Africa the Serengeti takes you on an extraordinary journey to view a spectacle few humans have ever witnessed: The Great Migration. Journey with more than two million wildebeests, zebras and antelopes as in their annual 500 mile trek across the Serengeti plains.",
+    "rank": 0.87
    },
    {
     "imdb": "tt39227311",
@@ -1441,47 +1450,11 @@
     "poster": "/giIGfFqirPk3I2azp8Ow98oOnzG.jpg",
     "overview": "A vivid journey into the mysterious subterranean world of mycelium and its fruit— the mushroom. A story that begins 3.5 billion years ago, fungi makes the soil that supports life, connecting vast systems of roots from plants and trees all over the planet, like an underground Internet.  Through the eyes of renowned mycologist Paul Stamets, professor of forest ecology Suzanne Simard, best selling author Michael Pollan, food naturalist Eugenia Bone and others, we experience the power, beauty and complexity of the fungi kingdom.",
     "rank": 0.824
-   },
-   {
-    "imdb": "tt11867404",
-    "tmdb": 813881,
-    "name": "The Real Black Panther",
-    "year": "2020",
-    "poster": "/egklJGMJguEvyG3bxSqrhxXi3Af.jpg",
-    "overview": "In the Nagarhole Tiger Reserve, there is a kingdom named Kabini, which is home to a rogue confederation of animal tribes vying for dominance. But, a lone black panther named Saya is challenging the status quo by staking his claim to the throne.",
-    "rank": 0.811
-   },
-   {
-    "imdb": "tt17048514",
-    "tmdb": 927085,
-    "name": "The Biggest Little Farm: The Return",
-    "year": "2022",
-    "poster": "/flYXs99WoDlc1TnO8x0bELX6Qdx.jpg",
-    "overview": "This special follows the farmers' 10-year tireless journey as they transform the land into a magical working farm and document the whole process in this heartwarming special that is akin to a real-life \"Charlotte’s Web.\"",
-    "rank": 0.806
-   },
-   {
-    "imdb": "tt2705326",
-    "tmdb": 236827,
-    "name": "Land of the Bears",
-    "year": "2014",
-    "poster": "/pQr542U7tsOLOgEi9H48PfWXvoC.jpg",
-    "overview": "Set in the wilderness of the Kamchatka Peninsula, the land of legends and the kingdom of wild brown bears, we follow the daily adventures of five wild brown bears.",
-    "rank": 0.751
    }
   ]
  },
  "casefiles": {
   "tv": [
-   {
-    "imdb": "tt29333646",
-    "tmdb": 236006,
-    "name": "Get Gotti",
-    "year": "2023",
-    "poster": "/sfhxVG05LeWqwyMPxPJnQRfDgL5.jpg",
-    "overview": "Murder. Extortion. Drug smuggling. Racketeering. The charges are mounting against John Gotti — but will any of them stick to the \"Teflon Don\"? Told from both sides of the law, this docuseries from the makers of \"Fear City\" follows the FBI's battle to bring down infamous mob boss.",
-    "rank": 3.452
-   },
    {
     "imdb": "tt33480540",
     "tmdb": 272299,
@@ -1492,13 +1465,13 @@
     "rank": 3.383
    },
    {
-    "imdb": "tt36985714",
-    "tmdb": 291926,
-    "name": "The Mortician",
-    "year": "2025",
-    "poster": "/vhJ3FFCtL5I3FKJmJ75WL5xdQgy.jpg",
-    "overview": "A trusted family-owned funeral home hides behind a façade of decency and propriety to take advantage of loved ones at their most vulnerable moments.",
-    "rank": 3.289
+    "imdb": "tt29333646",
+    "tmdb": 236006,
+    "name": "Get Gotti",
+    "year": "2023",
+    "poster": "/sfhxVG05LeWqwyMPxPJnQRfDgL5.jpg",
+    "overview": "Murder. Extortion. Drug smuggling. Racketeering. The charges are mounting against John Gotti — but will any of them stick to the \"Teflon Don\"? Told from both sides of the law, this docuseries from the makers of \"Fear City\" follows the FBI's battle to bring down infamous mob boss.",
+    "rank": 3.202
    },
    {
     "imdb": "tt20560404",
@@ -1534,7 +1507,7 @@
     "year": "2017",
     "poster": "/ehmyF13Wre9bLcOR11BrmNakfc8.jpg",
     "overview": "There are over 100,000 cold cases in America, and only about 1% are ever solved. With recent advancements in technology and the methods used to solve these cases, as well as the unwavering dedication of victims’ families, law enforcement and the public, “Cold Case Files” explores the cases that defied the odds.\n\nEach episode of the Emmy-nominated series examines the twists and turns of one murder case that remained unsolved for years, and the critical element that heated it up, leading to the evidence that finally solved it. Featuring interviews with family members, friends, detectives, and others close to the cases, the refreshed classic series examines all facets of the crime and shines a light on a range of voices and victims.",
-    "rank": 2.906
+    "rank": 2.899
    },
    {
     "imdb": "tt33473000",
@@ -1544,6 +1517,15 @@
     "poster": "/zvozYQ1idmnkF0ugfTud82lpNIJ.jpg",
     "overview": "A revealing look at Sean 'Diddy' Combs' journey from music mogul to high-profile sexual offender, featuring footage and insider accounts that expose both his groundbreaking success with Bad Boy Entertainment and the troubling shadows behind his empire.",
     "rank": 2.79
+   },
+   {
+    "imdb": "tt36985714",
+    "tmdb": 291926,
+    "name": "The Mortician",
+    "year": "2025",
+    "poster": "/vhJ3FFCtL5I3FKJmJ75WL5xdQgy.jpg",
+    "overview": "A trusted family-owned funeral home hides behind a façade of decency and propriety to take advantage of loved ones at their most vulnerable moments.",
+    "rank": 2.789
    },
    {
     "imdb": "tt31556143",
@@ -1564,22 +1546,13 @@
     "rank": 2.775
    },
    {
-    "imdb": "tt37439438",
-    "tmdb": 294726,
-    "name": "Amy Bradley Is Missing",
+    "imdb": "tt35629774",
+    "tmdb": 285084,
+    "name": "Gone Girls: The Long Island Serial Killer",
     "year": "2025",
-    "poster": "/lCtKXEGecg8adhKbPblj28g6GmR.jpg",
-    "overview": "This true-crime series investigates the 1998 disappearance of a 23-year-old woman from a Caribbean cruise and her family's tireless search for answers.",
-    "rank": 2.693
-   },
-   {
-    "imdb": "tt32932523",
-    "tmdb": 259259,
-    "name": "Worst Ex Ever",
-    "year": "2024",
-    "poster": "/s7D1qWOGSFyicpToIfXL0HRMCT7.jpg",
-    "overview": "From chilling betrayals to murder plots, this true-crime docuseries dissects the dark side of love through eyewitness testimonies.",
-    "rank": 2.661
+    "poster": "/vWTep5omXCxFtf5hlUc8VlmFI0u.jpg",
+    "overview": "This tense true-crime series examines the hunt for the Long Island serial killer through the perspective of his victims, their loved ones and the police.",
+    "rank": 2.658
    },
    {
     "imdb": "tt2402569",
@@ -1627,6 +1600,15 @@
     "rank": 2.449
    },
    {
+    "imdb": "tt37439438",
+    "tmdb": 294726,
+    "name": "Amy Bradley Is Missing",
+    "year": "2025",
+    "poster": "/lCtKXEGecg8adhKbPblj28g6GmR.jpg",
+    "overview": "This true-crime series investigates the 1998 disappearance of a 23-year-old woman from a Caribbean cruise and her family's tireless search for answers.",
+    "rank": 2.443
+   },
+   {
     "imdb": "tt11822998",
     "tmdb": 99626,
     "name": "The Trials of Gabriel Fernandez",
@@ -1645,13 +1627,13 @@
     "rank": 2.421
    },
    {
-    "imdb": "tt35629774",
-    "tmdb": 285084,
-    "name": "Gone Girls: The Long Island Serial Killer",
-    "year": "2025",
-    "poster": "/vWTep5omXCxFtf5hlUc8VlmFI0u.jpg",
-    "overview": "This tense true-crime series examines the hunt for the Long Island serial killer through the perspective of his victims, their loved ones and the police.",
-    "rank": 2.408
+    "imdb": "tt32932523",
+    "tmdb": 259259,
+    "name": "Worst Ex Ever",
+    "year": "2024",
+    "poster": "/s7D1qWOGSFyicpToIfXL0HRMCT7.jpg",
+    "overview": "From chilling betrayals to murder plots, this true-crime docuseries dissects the dark side of love through eyewitness testimonies.",
+    "rank": 2.411
    },
    {
     "imdb": "tt44113382",
@@ -1679,6 +1661,15 @@
     "poster": "/5Hbir2fSCFr52t3snqMnzKRreV7.jpg",
     "overview": "Award winning journalist Paula Zahn unravels shocking crimes interviewing those closest to the case including lawyers, the victim's family, detectives and the convicted murderer themselves.",
     "rank": 2.227
+   },
+   {
+    "imdb": "tt35590630",
+    "tmdb": 283197,
+    "name": "American Murder: Gabby Petito",
+    "year": "2025",
+    "poster": "/83PrIV5PH124m1sR4UIubm7E9sO.jpg",
+    "overview": "What happened in the final days of Gabby Petito's life? In this gripping true-crime series, her loved ones reveal the untold story of her tragic murder.",
+    "rank": 2.208
    },
    {
     "imdb": "tt35309276",
@@ -1771,15 +1762,6 @@
     "rank": 2.028
    },
    {
-    "imdb": "tt20782578",
-    "tmdb": 203282,
-    "name": "Mind Over Murder",
-    "year": "2022",
-    "poster": "/qDhVWwcRCXSFJuIOfLyvj1buTzY.jpg",
-    "overview": "Chronicles the bizarre and psychologically complex story of six individuals who were convicted for the 1985 murder of a beloved 68- year-old grandmother, Helen Wilson, in Beatrice, Nebraska.",
-    "rank": 2.016
-   },
-   {
     "imdb": "tt28145016",
     "tmdb": 229166,
     "name": "Last Call: When a Serial Killer Stalked Queer New York",
@@ -1805,15 +1787,6 @@
     "poster": "/summ8ctaf2Ho8qpmpqkFNtw5KZg.jpg",
     "overview": "The personal stories behind eight cases of wrongful conviction that the Innocence Project and organizations within the Innocence Network have worked to highlight and overturn.",
     "rank": 1.994
-   },
-   {
-    "imdb": "tt35590630",
-    "tmdb": 283197,
-    "name": "American Murder: Gabby Petito",
-    "year": "2025",
-    "poster": "/83PrIV5PH124m1sR4UIubm7E9sO.jpg",
-    "overview": "What happened in the final days of Gabby Petito's life? In this gripping true-crime series, her loved ones reveal the untold story of her tragic murder.",
-    "rank": 1.958
    },
    {
     "imdb": "tt0247882",
@@ -1868,6 +1841,15 @@
     "poster": "/xyUciqZC5hGYJqefmbGbTy5fxYh.jpg",
     "overview": "A detailed account of the McDonald's Monopoly game scam during the 1990s as told by the participants in the case, including the prizewinners and the FBI agents who caught the security officer who orchestrated the entire scheme.",
     "rank": 1.804
+   },
+   {
+    "imdb": "tt20782578",
+    "tmdb": 203282,
+    "name": "Mind Over Murder",
+    "year": "2022",
+    "poster": "/qDhVWwcRCXSFJuIOfLyvj1buTzY.jpg",
+    "overview": "Chronicles the bizarre and psychologically complex story of six individuals who were convicted for the 1985 murder of a beloved 68- year-old grandmother, Helen Wilson, in Beatrice, Nebraska.",
+    "rank": 1.766
    },
    {
     "imdb": "tt25050236",
@@ -1978,6 +1960,15 @@
     "rank": 1.516
    },
    {
+    "imdb": "tt8376430",
+    "tmdb": 78602,
+    "name": "An American Murder Mystery: The Staircase",
+    "year": "2018",
+    "poster": "/ol6BurbIg7aj4HUf3Nll04a8VIu.jpg",
+    "overview": "Novelist Michael Peterson and his wife Kathleen are the toast of Durham, North Carolina. But that all changes on December 9, 2001, when Kathleen is found dead in her home at the bottom of a staircase. Michael claims it was a tragic, accidental fall. But was she murdered? In this three-part series, we investigate the shocking details of the case through the people closest to it. We'll also reveal a 16-year-old secret and examine one of the most dramatic trials in recent history.",
+    "rank": 1.51
+   },
+   {
     "imdb": "tt5275892",
     "tmdb": 66738,
     "name": "O.J.: Made in America",
@@ -2003,15 +1994,6 @@
     "poster": "/ayrLeA54JHe7qvmwAT3kAtWybb7.jpg",
     "overview": "For years, Manuel Blanco was known among international students as “Manu White”, a friendly guide who organised cheap trips across Spain. But behind that image lay a far darker story. The case came to light when several young women began to connect experiences of abuse that had previously seemed unrelated.",
     "rank": 1.43
-   },
-   {
-    "imdb": "tt3463426",
-    "tmdb": 66006,
-    "name": "Web of Lies",
-    "year": "2014",
-    "poster": "/cJ6fVEbO3n2npcuzHXfM87sgyTs.jpg",
-    "overview": "The internet is no longer a place you log on and visit; it's where you live. The home of true crime is now online. The internet is the Wild West. And if you're not careful, you too could be caught in a Web of Lies.",
-    "rank": 1.386
    }
   ],
   "movie": [
@@ -2034,13 +2016,13 @@
     "rank": 2.396
    },
    {
-    "imdb": "tt38457052",
-    "tmdb": 1550569,
-    "name": "Aileen: Queen of the Serial Killers",
-    "year": "2025",
-    "poster": "/iBCorGTwpXhIOeWwTA21HC5Rprx.jpg",
-    "overview": "Aileen Wuornos remains a rarity: a female serial killer. From childhood abuse to death-row revelations, this documentary revisits her life and crimes.",
-    "rank": 2.308
+    "imdb": "tt5275892",
+    "tmdb": 377462,
+    "name": "O.J.: Made in America",
+    "year": "2016",
+    "poster": "/nFmg2G4IJ0x9mALXkYFN8Gw0Dw5.jpg",
+    "overview": "A chronicle of the rise and fall of O.J. Simpson, whose high-profile murder trial exposed the extent of American racial tensions, revealing a fractured and divided nation.",
+    "rank": 2.303
    },
    {
     "imdb": "tt39140662",
@@ -2052,13 +2034,22 @@
     "rank": 2.25
    },
    {
-    "imdb": "tt5275892",
-    "tmdb": 377462,
-    "name": "O.J.: Made in America",
-    "year": "2016",
-    "poster": "/nFmg2G4IJ0x9mALXkYFN8Gw0Dw5.jpg",
-    "overview": "A chronicle of the rise and fall of O.J. Simpson, whose high-profile murder trial exposed the extent of American racial tensions, revealing a fractured and divided nation.",
-    "rank": 2.053
+    "imdb": "tt7344360",
+    "tmdb": 477331,
+    "name": "Long Shot",
+    "year": "2017",
+    "poster": "/8LDeHrG8RBluJ7IkPgBaOMkU3fl.jpg",
+    "overview": "When Juan Catalan is arrested for a murder he insists he didn't commit, he builds his case for innocence around unexpected raw footage.",
+    "rank": 2.129
+   },
+   {
+    "imdb": "tt38457052",
+    "tmdb": 1550569,
+    "name": "Aileen: Queen of the Serial Killers",
+    "year": "2025",
+    "poster": "/iBCorGTwpXhIOeWwTA21HC5Rprx.jpg",
+    "overview": "Aileen Wuornos remains a rarity: a female serial killer. From childhood abuse to death-row revelations, this documentary revisits her life and crimes.",
+    "rank": 2.058
    },
    {
     "imdb": "tt0307197",
@@ -2070,6 +2061,15 @@
     "rank": 2.041
    },
    {
+    "imdb": "tt38466379",
+    "tmdb": 1550785,
+    "name": "My Father, the BTK Killer",
+    "year": "2025",
+    "poster": "/47EblKlcEQ4lHdTVnay4P1d6thf.jpg",
+    "overview": "Raised by a man leading a monstrous double life, the daughter of the BTK serial killer shares her chilling story.",
+    "rank": 1.819
+   },
+   {
     "imdb": "tt32572716",
     "tmdb": 1629369,
     "name": "The Truth and Tragedy of Moriah Wilson",
@@ -2077,15 +2077,6 @@
     "poster": "/5VdcUIbJ9tBq7mpGB5gfZrY0IQ1.jpg",
     "overview": "An intimate, arresting portrait of cyclist Moriah Wilson—raised by a fierce, loving family—whose singular drive becomes her superpower, carrying her to athletic brilliance and, devastatingly, toward a life cut short by murder.",
     "rank": 1.656
-   },
-   {
-    "imdb": "tt7344360",
-    "tmdb": 477331,
-    "name": "Long Shot",
-    "year": "2017",
-    "poster": "/8LDeHrG8RBluJ7IkPgBaOMkU3fl.jpg",
-    "overview": "When Juan Catalan is arrested for a murder he insists he didn't commit, he builds his case for innocence around unexpected raw footage.",
-    "rank": 1.629
    },
    {
     "imdb": "tt33481094",
@@ -2149,15 +2140,6 @@
     "poster": "/2NE7yN45zo19o4LJr6JFxDWmh2b.jpg",
     "overview": "Police bodycam footage reveals how a long-running neighborhood dispute turned fatal in this documentary about fear, prejudice and Stand Your Ground laws.",
     "rank": 1.397
-   },
-   {
-    "imdb": "tt38466379",
-    "tmdb": 1550785,
-    "name": "My Father, the BTK Killer",
-    "year": "2025",
-    "poster": "/47EblKlcEQ4lHdTVnay4P1d6thf.jpg",
-    "overview": "Raised by a man leading a monstrous double life, the daughter of the BTK serial killer shares her chilling story.",
-    "rank": 1.319
    },
    {
     "imdb": "tt19113292",
@@ -2263,13 +2245,13 @@
     "rank": 3.69
    },
    {
-    "imdb": "tt0037008",
-    "tmdb": 1939,
-    "name": "Laura",
+    "imdb": "tt0036775",
+    "tmdb": 996,
+    "name": "Double Indemnity",
     "year": "1944",
-    "poster": "/utpUn9TdBIx6x2QX91YhYzFZxg1.jpg",
-    "overview": "A police detective falls in love with the woman whose murder he's investigating.",
-    "rank": 3.579
+    "poster": "/rVNYZZgfhwqVMMWlBmxOfWqnwCj.jpg",
+    "overview": "An insurance representative is seduced by a dissatisfied housewife into a scheme of insurance fraud and murder that arouses the suspicion of his colleague, a claims investigator.",
+    "rank": 3.446
    },
    {
     "imdb": "tt0099674",
@@ -2290,6 +2272,24 @@
     "rank": 3.387
    },
    {
+    "imdb": "tt0049470",
+    "tmdb": 574,
+    "name": "The Man Who Knew Too Much",
+    "year": "1956",
+    "poster": "/gy8YBRjCQRIT9x9G9F5fpnFD4xw.jpg",
+    "overview": "An American doctor and his wife, a former singing star, witness a murder while vacationing in Morocco, and are drawn into a twisting plot of international intrigue when their young son is kidnapped.",
+    "rank": 3.353
+   },
+   {
+    "imdb": "tt0037008",
+    "tmdb": 1939,
+    "name": "Laura",
+    "year": "1944",
+    "poster": "/utpUn9TdBIx6x2QX91YhYzFZxg1.jpg",
+    "overview": "A police detective falls in love with the woman whose murder he's investigating.",
+    "rank": 3.329
+   },
+   {
     "imdb": "tt0022100",
     "tmdb": 832,
     "name": "M",
@@ -2297,15 +2297,6 @@
     "poster": "/bTdZk3q2DWpBRnLiaaItKFWOVhI.jpg",
     "overview": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense, panicked attempt to escape justice.",
     "rank": 3.208
-   },
-   {
-    "imdb": "tt0036775",
-    "tmdb": 996,
-    "name": "Double Indemnity",
-    "year": "1944",
-    "poster": "/rVNYZZgfhwqVMMWlBmxOfWqnwCj.jpg",
-    "overview": "An insurance representative is seduced by a dissatisfied housewife into a scheme of insurance fraud and murder that arouses the suspicion of his colleague, a claims investigator.",
-    "rank": 3.196
    },
    {
     "imdb": "tt0052311",
@@ -2353,22 +2344,13 @@
     "rank": 3.046
    },
    {
-    "imdb": "tt0051201",
-    "tmdb": 37257,
-    "name": "Witness for the Prosecution",
-    "year": "1957",
-    "poster": "/bCj4EfuehAlgBwVd3diyWyhuuau.jpg",
-    "overview": "An ailing barrister is thrust back into the courtroom in what becomes one of the most unusual and eventful murder cases of the lawyer's career when he finds himself defending a man being tried for the murder of a socialite.",
-    "rank": 2.982
-   },
-   {
     "imdb": "tt0071315",
     "tmdb": 829,
     "name": "Chinatown",
     "year": "1974",
     "poster": "/kZRSP3FmOcq0xnBulqpUQngJUXY.jpg",
     "overview": "Private eye Jake Gittes lives off of the murky moral climate of sunbaked, pre-World War II Southern California. Hired by a beautiful socialite to investigate her husband's extra-marital affair, Gittes is swept into a maelstrom of double dealings and deadly deceits, uncovering a web of personal and political scandals that come crashing together.",
-    "rank": 2.947
+    "rank": 2.946
    },
    {
     "imdb": "tt0079116",
@@ -2407,15 +2389,6 @@
     "rank": 2.656
    },
    {
-    "imdb": "tt0036855",
-    "tmdb": 13528,
-    "name": "Gaslight",
-    "year": "1944",
-    "poster": "/gXKszCl5Q1KrgWRWpPcqn94CP58.jpg",
-    "overview": "A newlywed fears she's going mad when strange things start happening at the family mansion.",
-    "rank": 2.651
-   },
-   {
     "imdb": "tt0072890",
     "tmdb": 968,
     "name": "Dog Day Afternoon",
@@ -2452,6 +2425,15 @@
     "rank": 2.536
    },
    {
+    "imdb": "tt0071877",
+    "tmdb": 4176,
+    "name": "Murder on the Orient Express",
+    "year": "1974",
+    "poster": "/6tHXXo9kciCKGp3kF0ffY9mjuOA.jpg",
+    "overview": "In 1935, when his train is stopped by deep snow, detective Hercule Poirot is called on to solve a murder that occurred in his car the night before.",
+    "rank": 2.527
+   },
+   {
     "imdb": "tt0049902",
     "tmdb": 15244,
     "name": "A Man Escaped",
@@ -2468,6 +2450,15 @@
     "poster": "/1G9r3rqtbFAQuyWKOZm4Y5J5s7Q.jpg",
     "overview": "A film projectionist longs to be a detective, and puts his meager skills to work when he is framed by a rival for stealing his girlfriend's father's pocketwatch.",
     "rank": 2.456
+   },
+   {
+    "imdb": "tt0036855",
+    "tmdb": 13528,
+    "name": "Gaslight",
+    "year": "1944",
+    "poster": "/gXKszCl5Q1KrgWRWpPcqn94CP58.jpg",
+    "overview": "A newlywed fears she's going mad when strange things start happening at the family mansion.",
+    "rank": 2.401
    },
    {
     "imdb": "tt0073195",
@@ -2524,15 +2515,6 @@
     "rank": 2.265
    },
    {
-    "imdb": "tt0094226",
-    "tmdb": 117,
-    "name": "The Untouchables",
-    "year": "1987",
-    "poster": "/tPq0R4jTO4Ey8ZspFaWK9wGA4Ls.jpg",
-    "overview": "Elliot Ness, an ambitious prohibition agent, is determined to take down Al Capone. In order to achieve this goal, he forms a group given the nickname “The Untouchables”.",
-    "rank": 2.258
-   },
-   {
     "imdb": "tt0082933",
     "tmdb": 21484,
     "name": "Possession",
@@ -2558,15 +2540,6 @@
     "poster": "/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg",
     "overview": "Francis, a young man, recalls in his memory the horrible experiences he and his fiancée Jane recently went through. Francis and his friend Alan visit The Cabinet of Dr. Caligari, an exhibit where the mysterious doctor shows the somnambulist Cesare, and awakens him for some moments from his death-like sleep.",
     "rank": 2.218
-   },
-   {
-    "imdb": "tt0058213",
-    "tmdb": 10299,
-    "name": "Hush... Hush, Sweet Charlotte",
-    "year": "1964",
-    "poster": "/hwVGNaVXFblluLwUjGcJ7RgW1rV.jpg",
-    "overview": "An aging, reclusive Southern belle plagued by a horrifying family secret descends into madness after the arrival of a lost relative.",
-    "rank": 2.213
    },
    {
     "imdb": "tt0054407",
@@ -2650,6 +2623,15 @@
     "rank": 1.998
    },
    {
+    "imdb": "tt0073582",
+    "tmdb": 20126,
+    "name": "Deep Red",
+    "year": "1975",
+    "poster": "/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg",
+    "overview": "An English pianist living in Rome witnesses the brutal murder of his psychic neighbor. With the help of a tenacious young reporter, he tries to discover the killer using very unconventional methods. The two are soon drawn into a shocking web of dementia and violence.",
+    "rank": 1.913
+   },
+   {
     "imdb": "tt0062229",
     "tmdb": 5511,
     "name": "Le Samouraï",
@@ -2657,6 +2639,15 @@
     "poster": "/5Fa6o5nfUPEatQ9b3OwEvdEdR7T.jpg",
     "overview": "After carrying out a flawlessly planned hit, Jef Costello, a contract killer with samurai instincts, finds himself caught between a persistent police investigator and a ruthless employer, and not even his armor of fedora and trench coat can protect him.",
     "rank": 1.902
+   },
+   {
+    "imdb": "tt0058150",
+    "tmdb": 658,
+    "name": "Goldfinger",
+    "year": "1964",
+    "poster": "/hsHVGBINg9bactVjE91wFBgd51J.jpg",
+    "overview": "Special agent 007 comes face to face with one of the most notorious villains of all time, and now he must outwit and outgun the powerful tycoon to prevent him from cashing in on a devious scheme to raid Fort Knox—and obliterate the world's economy.",
+    "rank": 1.901
    },
    {
     "imdb": "tt0083922",
@@ -2701,7 +2692,7 @@
     "year": "1989",
     "poster": "/2dCit3XAtv9KWCJvRKdPkJ0FAkH.jpg",
     "overview": "A civilian oil rig crew is recruited to conduct a search and rescue effort when a nuclear submarine mysteriously sinks. One diver soon finds himself on a spectacular odyssey 25,000 feet below the ocean's surface where he confronts a mysterious force that has the power to change the world or destroy it.",
-    "rank": 1.755
+    "rank": 1.722
    },
    {
     "imdb": "tt0055205",
@@ -2749,15 +2740,6 @@
     "rank": 1.694
    },
    {
-    "imdb": "tt0058150",
-    "tmdb": 658,
-    "name": "Goldfinger",
-    "year": "1964",
-    "poster": "/hsHVGBINg9bactVjE91wFBgd51J.jpg",
-    "overview": "Special agent 007 comes face to face with one of the most notorious villains of all time, and now he must outwit and outgun the powerful tycoon to prevent him from cashing in on a devious scheme to raid Fort Knox—and obliterate the world's economy.",
-    "rank": 1.651
-   },
-   {
     "imdb": "tt0058083",
     "tmdb": 502,
     "name": "Fail Safe",
@@ -2767,13 +2749,13 @@
     "rank": 1.582
    },
    {
-    "imdb": "tt0072271",
-    "tmdb": 30497,
-    "name": "The Texas Chain Saw Massacre",
-    "year": "1974",
-    "poster": "/mpgkRPH1GNkMCgdPk2OMyHzAks7.jpg",
-    "overview": "Five friends head out to rural Texas to visit the grave of a grandfather. On the way, they stumble across what appears to be a deserted house, only to discover something sinister within. Something armed with a chainsaw.",
-    "rank": 1.572
+    "imdb": "tt0055630",
+    "tmdb": 11878,
+    "name": "Yojimbo",
+    "year": "1961",
+    "poster": "/tN7kYPjRhDolpui9sc9Eq9n5b2O.jpg",
+    "overview": "A nameless ronin, or samurai with no master, enters a small village in feudal Japan where two rival businessmen are struggling for control of the local gambling trade. Taking the name Sanjuro Kuwabatake, the ronin convinces both silk merchant Tazaemon and sake merchant Tokuemon to hire him as a personal bodyguard, then artfully sets in motion a full-scale gang war between the two ambitious and unscrupulous men.",
+    "rank": 1.551
    }
   ],
   "tv": [
@@ -2982,7 +2964,7 @@
     "year": "2017",
     "poster": "/5TFYkGC8eSUlIz2TMqL4IKPUbBK.jpg",
     "overview": "A masked figure known as \"The Curious\" collects tales of dark magic, otherworldly encounters and twisted technology in this kids anthology series.",
-    "rank": 1.684
+    "rank": 1.687
    },
    {
     "imdb": "tt11083696",
@@ -3130,16 +3112,16 @@
     "year": "1991",
     "poster": "/oDkp5iClJ9WKJGtKHz8BydodHC3.jpg",
     "overview": "A renowned New York playwright is enticed to California to write for the movies and discovers the hellish truth of Hollywood.",
-    "rank": 3.527
+    "rank": 3.777
    },
    {
-    "imdb": "tt0036613",
-    "tmdb": 212,
-    "name": "Arsenic and Old Lace",
-    "year": "1944",
-    "poster": "/xG1GEEQGgExKl0WT5sRo1Arst5D.jpg",
-    "overview": "Mortimer Brewster, a newspaper drama critic, playwright, and author known for his diatribes against marriage, suddenly falls in love and gets married;  but when he makes a quick trip home to tell his two maiden aunts, he finds out his aunts' hobby - killing lonely old men and burying them in the cellar!",
-    "rank": 2.535
+    "imdb": "tt0015324",
+    "tmdb": 992,
+    "name": "Sherlock Jr.",
+    "year": "1924",
+    "poster": "/1G9r3rqtbFAQuyWKOZm4Y5J5s7Q.jpg",
+    "overview": "A film projectionist longs to be a detective, and puts his meager skills to work when he is framed by a rival for stealing his girlfriend's father's pocketwatch.",
+    "rank": 2.956
    },
    {
     "imdb": "tt0033045",
@@ -3151,6 +3133,15 @@
     "rank": 2.485
    },
    {
+    "imdb": "tt0075686",
+    "tmdb": 703,
+    "name": "Annie Hall",
+    "year": "1977",
+    "poster": "/dEtjPywhDbAXYjoFfhBC4U9unU7.jpg",
+    "overview": "New York comedian Alvy Singer falls in love with the ditsy Annie Hall.",
+    "rank": 2.273
+   },
+   {
     "imdb": "tt4919268",
     "tmdb": 573435,
     "name": "Bad Boys: Ride or Die",
@@ -3160,15 +3151,6 @@
     "rank": 2.125
    },
    {
-    "imdb": "tt0095705",
-    "tmdb": 37136,
-    "name": "The Naked Gun: From the Files of Police Squad!",
-    "year": "1988",
-    "poster": "/zT0mhZqZQJE1gSY5Eg9qcGP4NYo.jpg",
-    "overview": "When the bumbling Lieutenant Frank Drebin investigates events following the shooting of his partner, he stumbles upon an attempt to assassinate Queen Elizabeth II.",
-    "rank": 2.021
-   },
-   {
     "imdb": "tt0098635",
     "tmdb": 639,
     "name": "When Harry Met Sally...",
@@ -3176,6 +3158,15 @@
     "poster": "/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
     "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
     "rank": 1.96
+   },
+   {
+    "imdb": "tt0091167",
+    "tmdb": 5143,
+    "name": "Hannah and Her Sisters",
+    "year": "1986",
+    "poster": "/gARgIRb2QFRFVrsziwWE389u1pK.jpg",
+    "overview": "Between two Thanksgivings, Hannah's husband falls in love with her sister Lee, while her hypochondriac ex-husband rekindles his relationship with her sister Holly.",
+    "rank": 1.703
    },
    {
     "imdb": "tt2222042",
@@ -3231,16 +3222,7 @@
     "year": "2017",
     "poster": "/5rBjNm2sRubaXKBnU904NInFi7P.jpg",
     "overview": "They're ordinary husband and wife realtors until she undergoes a dramatic change that sends them down a road of death and destruction. In a good way.",
-    "rank": 2.659
-   },
-   {
-    "imdb": "tt7879820",
-    "tmdb": 76747,
-    "name": "On My Block",
-    "year": "2018",
-    "poster": "/w6oviv65UEducvjAdH3sYYaxdu2.jpg",
-    "overview": "In a rough Los Angeles neighborhood, four smart, funny and streetwise teens find their lifelong friendship tested as they begin high school.",
-    "rank": 2.633
+    "rank": 2.655
    },
    {
     "imdb": "tt1981558",
@@ -3295,6 +3277,15 @@
     "poster": "/tnIq3yiLMZJpaJyRs8FNV7WJs6V.jpg",
     "overview": "A group of working-class friends finding unconventional ways to win at life in suburban northern England. These lads have dealt, scammed, bribed and conned their way through adolescence, but now, their dealing and stealing is catching up with them and a whole load of trouble is heading their way.",
     "rank": 2.406
+   },
+   {
+    "imdb": "tt7879820",
+    "tmdb": 76747,
+    "name": "On My Block",
+    "year": "2018",
+    "poster": "/w6oviv65UEducvjAdH3sYYaxdu2.jpg",
+    "overview": "In a rough Los Angeles neighborhood, four smart, funny and streetwise teens find their lifelong friendship tested as they begin high school.",
+    "rank": 2.383
    },
    {
     "imdb": "tt0101120",
@@ -3384,7 +3375,7 @@
     "year": "2015",
     "poster": "/A2ogFsUOqMPh1oUixYXJsJ2L8ji.jpg",
     "overview": "A hilarious workplace comedy about a unique family of employees at a super-sized mega store. From the bright-eyed newbies and the seen-it-all veterans to the clueless summer hires and the in-it-for-life managers, together they hilariously tackle the day-to-day grind of rabid bargain hunters, riot-causing sales and nap-worthy training sessions.",
-    "rank": 1.273
+    "rank": 1.271
    }
   ]
  },
@@ -3427,15 +3418,6 @@
     "rank": 2.981
    },
    {
-    "imdb": "tt0118401",
-    "tmdb": 764,
-    "name": "Midsomer Murders",
-    "year": "1997",
-    "poster": "/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
-    "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
-    "rank": 2.957
-   },
-   {
     "imdb": "tt3747572",
     "tmdb": 61457,
     "name": "Grantchester",
@@ -3443,6 +3425,15 @@
     "poster": "/5Itrb1x7OiA5A0XUreRuevR1hA6.jpg",
     "overview": "In 1953 at the hamlet of Grantchester, Sidney Chambers—a charismatic, charming clergyman—turns investigative vicar when one of his parishioners dies in suspicious circumstances.",
     "rank": 2.949
+   },
+   {
+    "imdb": "tt0118401",
+    "tmdb": 764,
+    "name": "Midsomer Murders",
+    "year": "1997",
+    "poster": "/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+    "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
+    "rank": 2.941
    },
    {
     "imdb": "tt13210838",
@@ -3472,15 +3463,6 @@
     "rank": 2.634
    },
    {
-    "imdb": "tt1888075",
-    "tmdb": 41956,
-    "name": "Death in Paradise",
-    "year": "2011",
-    "poster": "/u7t6vCyqAdD5hE4eEfTrZmVljDi.jpg",
-    "overview": "A brilliant but idiosyncratic British detective and his resourceful local team solve baffling murder mysteries on the fictional Caribbean island of Saint Marie.",
-    "rank": 2.63
-   },
-   {
     "imdb": "tt27995113",
     "tmdb": 225385,
     "name": "Black Doves",
@@ -3497,6 +3479,15 @@
     "poster": "/tYLecM3WSEjlkKhkGiH5G68Dprm.jpg",
     "overview": "An unrivalled and highly elusive lone assassin, the Jackal, makes his living carrying out hits for the highest fee. But following his latest kill, he meets his match in a tenacious British intelligence officer who starts to track down the Jackal in a thrilling cat-and-mouse chase across Europe, leaving destruction in its wake.",
     "rank": 2.614
+   },
+   {
+    "imdb": "tt1888075",
+    "tmdb": 41956,
+    "name": "Death in Paradise",
+    "year": "2011",
+    "poster": "/u7t6vCyqAdD5hE4eEfTrZmVljDi.jpg",
+    "overview": "A brilliant but idiosyncratic British detective and his resourceful local team solve baffling murder mysteries on the fictional Caribbean island of Saint Marie.",
+    "rank": 2.611
    },
    {
     "imdb": "tt1734537",
@@ -3535,22 +3526,13 @@
     "rank": 2.441
    },
    {
-    "imdb": "tt1430509",
-    "tmdb": 13266,
-    "name": "Inspector George Gently",
-    "year": "2008",
-    "poster": "/3xfuZKWVxNnXhL8C6wVSnfM9Uj9.jpg",
-    "overview": "Crime drama set in the 1960s about an old-school detective trying to come to terms with a time when the lines between the police and criminals have become blurred.",
-    "rank": 2.437
-   },
-   {
     "imdb": "tt8201186",
     "tmdb": 93166,
     "name": "The Capture",
     "year": "2019",
     "poster": "/6keUrgntgKt299a39UJCDYldb8b.jpg",
     "overview": "When soldier Shaun Emery's conviction for a murder in Afghanistan is overturned due to flawed video evidence, he returns to life as a free man with his young daughter. But when damning CCTV footage from a night out in London comes to light, Shaun's life takes a shocking turn and he must soon fight for his freedom once again.",
-    "rank": 2.437
+    "rank": 2.408
    },
    {
     "imdb": "tt11318602",
@@ -3650,6 +3632,15 @@
     "poster": "/pAPufmS7XjSvvQ4mQFUAn3mOD07.jpg",
     "overview": "Clinical psychologist Dr Tony Hill's uncanny ability to see into the minds of murderers means he finds it difficult to distance himself from disturbing cases.",
     "rank": 2.205
+   },
+   {
+    "imdb": "tt1430509",
+    "tmdb": 13266,
+    "name": "Inspector George Gently",
+    "year": "2008",
+    "poster": "/3xfuZKWVxNnXhL8C6wVSnfM9Uj9.jpg",
+    "overview": "Crime drama set in the 1960s about an old-school detective trying to come to terms with a time when the lines between the police and criminals have become blurred.",
+    "rank": 2.187
    },
    {
     "imdb": "tt35309276",
@@ -3757,7 +3748,7 @@
     "year": "2004",
     "poster": "/xty7kinvhVH3RzMdjNQSpJj2pEm.jpg",
     "overview": "A motley group of London con artists pull of a series of daring and intricate stings.",
-    "rank": 1.75
+    "rank": 1.735
    },
    {
     "imdb": "tt6271042",
@@ -3888,22 +3879,22 @@
   ],
   "movie": [
    {
-    "imdb": "tt1375666",
-    "tmdb": 27205,
-    "name": "Inception",
-    "year": "2010",
-    "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
-    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
-    "rank": 3.773
-   },
-   {
     "imdb": "tt8367814",
     "tmdb": 522627,
     "name": "The Gentlemen",
     "year": "2020",
     "poster": "/jtrhTYB7xSrJxR1vusu99nvnZ1g.jpg",
     "overview": "American expat Mickey Pearson has built a highly profitable marijuana empire in London. When word gets out that he’s looking to cash out of the business forever it triggers plots, schemes, bribery and blackmail in an attempt to steal his domain out from under him.",
-    "rank": 3.681
+    "rank": 3.931
+   },
+   {
+    "imdb": "tt1375666",
+    "tmdb": 27205,
+    "name": "Inception",
+    "year": "2010",
+    "poster": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+    "rank": 3.772
    },
    {
     "imdb": "tt0381061",
@@ -3930,7 +3921,25 @@
     "year": "1999",
     "poster": "/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
     "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
-    "rank": 2.606
+    "rank": 2.607
+   },
+   {
+    "imdb": "tt0060176",
+    "tmdb": 1052,
+    "name": "Blow-Up",
+    "year": "1966",
+    "poster": "/jVDVpydUw8Z50naUDAG4NbRCrSa.jpg",
+    "overview": "A successful mod photographer in London whose world is bounded by fashion, pop music, marijuana, and easy sex, feels his life is boring and despairing. But in the course of a single day he unknowingly captures a death on film.",
+    "rank": 2.311
+   },
+   {
+    "imdb": "tt3569230",
+    "tmdb": 276907,
+    "name": "Legend",
+    "year": "2015",
+    "poster": "/4shf5Alq4KWCKqrAAQe0JGJHYp5.jpg",
+    "overview": "Suave, charming and volatile, Reggie Kray and his unstable twin brother Ronnie start to leave their mark on the London underworld in the 1960s. Using violence to get what they want, the siblings orchestrate robberies and murders while running nightclubs and protection rackets. With police Detective Leonard \"Nipper\" Read hot on their heels, the brothers continue their rapid rise to power and achieve tabloid notoriety.",
+    "rank": 2.294
    },
    {
     "imdb": "tt0041959",
@@ -3957,7 +3966,7 @@
     "year": "2026",
     "poster": "/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
     "overview": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
-    "rank": 2.218
+    "rank": 2.219
    },
    {
     "imdb": "tt0026029",
@@ -4050,15 +4059,6 @@
     "rank": 2.046
    },
    {
-    "imdb": "tt3569230",
-    "tmdb": 276907,
-    "name": "Legend",
-    "year": "2015",
-    "poster": "/4shf5Alq4KWCKqrAAQe0JGJHYp5.jpg",
-    "overview": "Suave, charming and volatile, Reggie Kray and his unstable twin brother Ronnie start to leave their mark on the London underworld in the 1960s. Using violence to get what they want, the siblings orchestrate robberies and murders while running nightclubs and protection rackets. With police Detective Leonard \"Nipper\" Read hot on their heels, the brothers continue their rapid rise to power and achieve tabloid notoriety.",
-    "rank": 2.044
-   },
-   {
     "imdb": "tt0058997",
     "tmdb": 1942,
     "name": "Bunny Lake Is Missing",
@@ -4119,7 +4119,16 @@
     "year": "2026",
     "poster": "/gRMalasZEzsZi4w2VFuYusfSfqf.jpg",
     "overview": "After his estranged son gets embroiled in a Nazi plot, self-exiled gangster Tommy Shelby must return to Birmingham to save his family — and his nation.",
-    "rank": 1.856
+    "rank": 1.895
+   },
+   {
+    "imdb": "tt4271918",
+    "tmdb": 359305,
+    "name": "An Inspector Calls",
+    "year": "2015",
+    "poster": "/qZLDqf9poquJwY5uY6ZWK1yqsSb.jpg",
+    "overview": "Northern England, 1912. The dinner of a wealthy family is interrupted by Inspector Goole, who only announces that a young woman has committed suicide. Then, he simply asks everyone present, one by one, if they knew her.",
+    "rank": 1.819
    },
    {
     "imdb": "tt0097108",
@@ -4138,15 +4147,6 @@
     "poster": "/idqvLBmlEHUITMnQ0EJ6Yb5TpVw.jpg",
     "overview": "In a mid-19th century Essex country house, a young governess for two children becomes convinced that the house and grounds are haunted by ghosts and that the children are being possessed.",
     "rank": 1.786
-   },
-   {
-    "imdb": "tt5284492",
-    "tmdb": 379170,
-    "name": "Sherlock: The Abominable Bride",
-    "year": "2016",
-    "poster": "/hibE8cyZs2Bm0o4WaWd1pppvjO2.jpg",
-    "overview": "Sherlock Holmes and Dr. Watson find themselves in 1890s London in this holiday special.",
-    "rank": 1.781
    },
    {
     "imdb": "tt0048281",
@@ -4194,15 +4194,6 @@
     "rank": 1.571
    },
    {
-    "imdb": "tt4271918",
-    "tmdb": 359305,
-    "name": "An Inspector Calls",
-    "year": "2015",
-    "poster": "/qZLDqf9poquJwY5uY6ZWK1yqsSb.jpg",
-    "overview": "Northern England, 1912. The dinner of a wealthy family is interrupted by Inspector Goole, who only announces that a young woman has committed suicide. Then, he simply asks everyone present, one by one, if they knew her.",
-    "rank": 1.569
-   },
-   {
     "imdb": "tt0042788",
     "tmdb": 19119,
     "name": "Night and the City",
@@ -4227,7 +4218,7 @@
     "year": "2026",
     "poster": "/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
     "overview": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
-    "rank": 1.536
+    "rank": 1.526
    },
    {
     "imdb": "tt0055205",
@@ -4483,7 +4474,7 @@
     "year": "2025",
     "poster": "/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
     "overview": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past.",
-    "rank": 2.004
+    "rank": 1.999
    },
    {
     "imdb": "tt4649466",
@@ -4693,15 +4684,6 @@
     "rank": 1.294
    },
    {
-    "imdb": "tt0095631",
-    "tmdb": 9013,
-    "name": "Midnight Run",
-    "year": "1988",
-    "poster": "/yx0touyDQ9enWDsFgS4MbBwCSNd.jpg",
-    "overview": "A bounty hunter pursues a former Mafia accountant who is also being chased by a rival bounty hunter, the F.B.I., and his old mob boss after jumping bail.",
-    "rank": 1.269
-   },
-   {
     "imdb": "tt5164214",
     "tmdb": 402900,
     "name": "Ocean's Eight",
@@ -4881,7 +4863,7 @@
     "year": "2025",
     "poster": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
     "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
-    "rank": 3.91
+    "rank": 3.913
    },
    {
     "imdb": "tt1124373",
@@ -4899,7 +4881,7 @@
     "year": "2015",
     "poster": "/rTmal9fDbwh5F0waol2hq35U4ah.jpg",
     "overview": "A gritty chronicle of the war against Colombia's infamously violent and powerful drug cartels.",
-    "rank": 3.474
+    "rank": 3.475
    },
    {
     "imdb": "tt8714904",
@@ -4920,15 +4902,6 @@
     "rank": 3.271
    },
    {
-    "imdb": "tt0439100",
-    "tmdb": 186,
-    "name": "Weeds",
-    "year": "2005",
-    "poster": "/gKUsBTa5b0GY7U4iWBseeBalfjO.jpg",
-    "overview": "After the unexpected death of her husband, a suburban mom resorts to selling weed to support her family.",
-    "rank": 3.22
-   },
-   {
     "imdb": "tt13833978",
     "tmdb": 116799,
     "name": "The Lincoln Lawyer",
@@ -4945,6 +4918,15 @@
     "poster": "/pb9oYHHNzauiCQZT03MpDAg46GI.jpg",
     "overview": "Wrongfully imprisoned for murdering his own son, a father sets out on a desperate rescue mission after learning the boy may still be alive.",
     "rank": 3.164
+   },
+   {
+    "imdb": "tt6257970",
+    "tmdb": 74577,
+    "name": "The End of the F***ing World",
+    "year": "2017",
+    "poster": "/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg",
+    "overview": "James is 17 and is pretty sure he is a psychopath. Alyssa, also 17, is the cool and moody new girl at school. The pair make a connection and she persuades him to embark on a darkly comedic road trip in search of her real father.",
+    "rank": 3.148
    },
    {
     "imdb": "tt2017109",
@@ -4971,7 +4953,7 @@
     "year": "2016",
     "poster": "/rzvdKrnSRKPFI0pgqMQknDPpRC9.jpg",
     "overview": "17-year-old Joshua \"J\" Cody moves in with his freewheeling relatives in their Southern California beach town after his mother dies of a heroin overdose. Headed by boot-tough matriarch Janine \"Smurf\" Cody and her right-hand Baz, who runs the business and calls the shots, the clan also consists of Pope, the oldest and most dangerous of the Cody boys; Craig, the tough and fearless middle son; and Deran, the troubled, suspicious \"baby\" of the family.",
-    "rank": 3.001
+    "rank": 2.987
    },
    {
     "imdb": "tt1399664",
@@ -4989,7 +4971,7 @@
     "year": "2014",
     "poster": "/ctftzvyj8b0odco7EoS9VfJhf7K.jpg",
     "overview": "A successful New York entrepreneur lives a double life as the head of a drug empire that serves only the rich and influential, all while wanting to escape the underworld and keep his family safe.",
-    "rank": 2.879
+    "rank": 2.871
    },
    {
     "imdb": "tt11712058",
@@ -4999,6 +4981,15 @@
     "poster": "/6rWIip9MZELAA0SKii5WqsBDCYW.jpg",
     "overview": "In a small Michigan town where the business of incarceration is the only thriving industry, the McClusky family are the power brokers between the police, criminals, inmates, prison guards and politicians in a city completely dependent on prisons and the prisoners they contain.",
     "rank": 2.87
+   },
+   {
+    "imdb": "tt3850598",
+    "tmdb": 101591,
+    "name": "BMF",
+    "year": "2021",
+    "poster": "/5gUlUufL3fom30qxKawwlWuD7kC.jpg",
+    "overview": "The drug trafficking drama is inspired by the true story of two brothers who rose from the decaying streets of southwest Detroit in the late 1980s and gave birth to one of the most influential crime families in the country. It revolves around brothers Demetrius \"Big Meech\" Flenory and Terry \"Southwest T\" Flenory, who together took their vision beyond the drug trade and into the world of hip-hop. The drama, per Starz, will tell a story about love, family and capitalism in the pursuit of the American dream.",
+    "rank": 2.838
    },
    {
     "imdb": "tt7440726",
@@ -5079,7 +5070,7 @@
     "year": "2022",
     "poster": "/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg",
     "overview": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
-    "rank": 2.38
+    "rank": 2.378
    },
    {
     "imdb": "tt8080122",
@@ -5098,15 +5089,6 @@
     "poster": "/zUd4RPbfHuB1zIG2iNI5bdZcQo3.jpg",
     "overview": "New York, 1896. Police commissioner Theodore Roosevelt brings together criminal psychologist Dr. Laszlo Kreizler, newspaper illustrator John Moore and secretary Sara Howard to investigate several murders of male prostitutes.",
     "rank": 2.357
-   },
-   {
-    "imdb": "tt3850598",
-    "tmdb": 101591,
-    "name": "BMF",
-    "year": "2021",
-    "poster": "/5gUlUufL3fom30qxKawwlWuD7kC.jpg",
-    "overview": "The drug trafficking drama is inspired by the true story of two brothers who rose from the decaying streets of southwest Detroit in the late 1980s and gave birth to one of the most influential crime families in the country. It revolves around brothers Demetrius \"Big Meech\" Flenory and Terry \"Southwest T\" Flenory, who together took their vision beyond the drug trade and into the world of hip-hop. The drama, per Starz, will tell a story about love, family and capitalism in the pursuit of the American dream.",
-    "rank": 2.338
    },
    {
     "imdb": "tt2741602",
@@ -5151,7 +5133,16 @@
     "year": "2019",
     "poster": "/sp5BL7O4SnnTnXf9ECNrXbJQyqt.jpg",
     "overview": "The son of a notorious serial killer becomes an acclaimed criminal psychologist who uses his unique insight into how killers think to help the NYPD.",
-    "rank": 2.283
+    "rank": 2.282
+   },
+   {
+    "imdb": "tt11761194",
+    "tmdb": 119845,
+    "name": "Power Book IV: Force",
+    "year": "2022",
+    "poster": "/cR0ursLXoT0zfX9XDGAzQRAnK0W.jpg",
+    "overview": "Tommy Egan leaves New York behind and plans to take on Chicago, using his outsider status to break all the local rules and rewrite them on his quest to become the biggest drug dealer in the city.",
+    "rank": 2.249
    },
    {
     "imdb": "tt6439752",
@@ -5160,7 +5151,7 @@
     "year": "2017",
     "poster": "/y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
     "overview": "Los Angeles. 1983. A storm is coming and its name is crack. Set against the infancy of the crack cocaine epidemic and its ultimate radical impact on the culture as we know it, the story follows numerous characters on a violent collision course.",
-    "rank": 2.232
+    "rank": 2.223
    },
    {
     "imdb": "tt10732104",
@@ -5187,7 +5178,7 @@
     "year": "2016",
     "poster": "/rzdC5EHkkKJE6OPVdh6gT1pR1c9.jpg",
     "overview": "Teresa flees Mexico after her drug-runner boyfriend is murdered. Settling in Dallas, she looks to become the country's reigning drug smuggler and to avenge her lover's murder.",
-    "rank": 2.082
+    "rank": 2.1
    },
    {
     "imdb": "tt36849871",
@@ -5197,15 +5188,6 @@
     "poster": "/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
     "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
     "rank": 2.044
-   },
-   {
-    "imdb": "tt11761194",
-    "tmdb": 119845,
-    "name": "Power Book IV: Force",
-    "year": "2022",
-    "poster": "/cR0ursLXoT0zfX9XDGAzQRAnK0W.jpg",
-    "overview": "Tommy Egan leaves New York behind and plans to take on Chicago, using his outsider status to break all the local rules and rewrite them on his quest to become the biggest drug dealer in the city.",
-    "rank": 1.999
    },
    {
     "imdb": "tt9064858",
@@ -5223,7 +5205,7 @@
     "year": "2016",
     "poster": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
     "overview": "Once a powerful lawyer, Billy McBride is now burned out and washed up, spending more time in a bar than a courtroom. When he reluctantly agrees to pursue a wrongful death lawsuit against the biggest client of Cooperman &amp; McBride, the massive law firm he helped create, Billy and his ragtag team uncover a vast and deadly conspiracy, pitting them all in a life or death trial against the ultimate Goliath.",
-    "rank": 1.729
+    "rank": 1.732
    },
    {
     "imdb": "tt1836037",
@@ -5275,15 +5257,6 @@
     "rank": 3.472
    },
    {
-    "imdb": "tt0079522",
-    "tmdb": 696,
-    "name": "Manhattan",
-    "year": "1979",
-    "poster": "/k4eT3EvfxW1L9Wmt04UqJqCvCR6.jpg",
-    "overview": "Manhattan explores how the life of a middle-aged television writer dating a teenage girl is further complicated when he falls in love with his best friend's mistress.",
-    "rank": 2.97
-   },
-   {
     "imdb": "tt0080678",
     "tmdb": 1955,
     "name": "The Elephant Man",
@@ -5309,6 +5282,15 @@
     "poster": "/uORr2GXQnyqgBOg6tVsRCJD2qxc.jpg",
     "overview": "San Francisco Bay, January 18, 1960. Frank Lee Morris is transferred to Alcatraz, a maximum security prison located on a rocky island. Although no one has ever managed to escape from there, Frank and other inmates begin to carefully prepare an escape plan.",
     "rank": 2.751
+   },
+   {
+    "imdb": "tt0079522",
+    "tmdb": 696,
+    "name": "Manhattan",
+    "year": "1979",
+    "poster": "/k4eT3EvfxW1L9Wmt04UqJqCvCR6.jpg",
+    "overview": "Manhattan explores how the life of a middle-aged television writer dating a teenage girl is further complicated when he falls in love with his best friend's mistress.",
+    "rank": 2.72
    },
    {
     "imdb": "tt0070334",
@@ -5371,16 +5353,7 @@
     "year": "1975",
     "poster": "/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg",
     "overview": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
-    "rank": 2.256
-   },
-   {
-    "imdb": "tt0070510",
-    "tmdb": 11293,
-    "name": "Paper Moon",
-    "year": "1973",
-    "poster": "/3GHG0kTcBWHKdXjj3RdK8GjBCd6.jpg",
-    "overview": "During the Great Depression, a con man finds himself saddled with a young girl who may or may not be his daughter, and the two forge an unlikely partnership.",
-    "rank": 2.256
+    "rank": 2.262
    },
    {
     "imdb": "tt0077651",
@@ -5500,24 +5473,6 @@
     "rank": 1.961
    },
    {
-    "imdb": "tt0061809",
-    "tmdb": 18900,
-    "name": "In Cold Blood",
-    "year": "1967",
-    "poster": "/sPEvsif5Y70mfVvtU39iOyrVJdF.jpg",
-    "overview": "After a botched robbery results in the brutal murder of a rural family, two drifters elude police, in the end coming to terms with their own mortality and the repercussions of their vile atrocity.",
-    "rank": 1.961
-   },
-   {
-    "imdb": "tt0061418",
-    "tmdb": 475,
-    "name": "Bonnie and Clyde",
-    "year": "1967",
-    "poster": "/sCSQFK9kMsprT4jgWqgw82dT6WI.jpg",
-    "overview": "In the 1930s, bored waitress Bonnie Parker falls in love with an ex-con named Clyde Barrow, and together they start a violent crime spree throughout the country, stealing cars and robbing banks.",
-    "rank": 1.948
-   },
-   {
     "imdb": "tt0064115",
     "tmdb": 642,
     "name": "Butch Cassidy and the Sundance Kid",
@@ -5635,6 +5590,15 @@
     "rank": 1.639
    },
    {
+    "imdb": "tt0077405",
+    "tmdb": 16642,
+    "name": "Days of Heaven",
+    "year": "1978",
+    "poster": "/rwxTYjOZmX2rGhz7avLe1qsjNqe.jpg",
+    "overview": "In 1916, a Chicago steel worker accidentally kills his supervisor and flees to the Texas panhandle with his girlfriend and little sister to work harvesting wheat in the fields of a stoic farmer.",
+    "rank": 1.628
+   },
+   {
     "imdb": "tt0072417",
     "tmdb": 29845,
     "name": "A Woman Under the Influence",
@@ -5705,15 +5669,6 @@
     "poster": "/9bdfGfWj3Ef9Gucrxysbcwyx7Uo.jpg",
     "overview": "Three and a half years of Jesus' ministry, as told in the Gospel of Luke.",
     "rank": 1.226
-   },
-   {
-    "imdb": "tt0082783",
-    "tmdb": 25468,
-    "name": "My Dinner with Andre",
-    "year": "1981",
-    "poster": "/lakuk8UpDUBrO5c8uoWbKxy5j0e.jpg",
-    "overview": "Wally, a struggling playwright and actor, reluctantly agrees to catch up with his old friend Andre, a theater director who disappeared several years prior in order to travel the world. Meeting at a posh Manhattan restaurant, the two share life stories, anecdotes and philosophical musings over the course of an evening meal.",
-    "rank": 1.193
    },
    {
     "imdb": "tt0065088",
@@ -5789,7 +5744,7 @@
     "year": "2026",
     "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-    "rank": 3.604
+    "rank": 3.61
    },
    {
     "imdb": "tt0063442",
@@ -5837,13 +5792,13 @@
     "rank": 3.186
    },
    {
-    "imdb": "tt0272152",
-    "tmdb": 167,
-    "name": "K-PAX",
-    "year": "2001",
-    "poster": "/tafXZX0I6rso7EyoEzfygfTqxq6.jpg",
-    "overview": "Prot is a patient at a mental hospital who claims to be from a far away planet. His psychiatrist tries to help him, only to begin to doubt his own explanations.",
-    "rank": 3.059
+    "imdb": "tt0139809",
+    "tmdb": 1090,
+    "name": "The Thirteenth Floor",
+    "year": "1999",
+    "poster": "/7oaie3ZBc9UuWZLF24crro1pone.jpg",
+    "overview": "In Los Angeles, a wealthy man, known as Mr. Fuller, discovers a shocking secret about the world he lives in. Fearing for his life, he leaves a desperate message for a friend of his in the most unexpected place.",
+    "rank": 2.954
    },
    {
     "imdb": "tt0212720",
@@ -5855,13 +5810,13 @@
     "rank": 2.862
    },
    {
-    "imdb": "tt0139809",
-    "tmdb": 1090,
-    "name": "The Thirteenth Floor",
-    "year": "1999",
-    "poster": "/7oaie3ZBc9UuWZLF24crro1pone.jpg",
-    "overview": "In Los Angeles, a wealthy man, known as Mr. Fuller, discovers a shocking secret about the world he lives in. Fearing for his life, he leaves a desperate message for a friend of his in the most unexpected place.",
-    "rank": 2.704
+    "imdb": "tt0272152",
+    "tmdb": 167,
+    "name": "K-PAX",
+    "year": "2001",
+    "poster": "/tafXZX0I6rso7EyoEzfygfTqxq6.jpg",
+    "overview": "Prot is a patient at a mental hospital who claims to be from a far away planet. His psychiatrist tries to help him, only to begin to doubt his own explanations.",
+    "rank": 2.809
    },
    {
     "imdb": "tt6723592",
@@ -5888,7 +5843,7 @@
     "year": "2025",
     "poster": "/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
     "overview": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
-    "rank": 2.588
+    "rank": 2.587
    },
    {
     "imdb": "tt0480249",
@@ -5909,6 +5864,15 @@
     "rank": 2.483
    },
    {
+    "imdb": "tt1536537",
+    "tmdb": 406990,
+    "name": "What Happened to Monday",
+    "year": "2017",
+    "poster": "/atOgZMJpMrTdpqvPiHVPfBhR61l.jpg",
+    "overview": "In a world where families are limited to one child due to overpopulation, a set of identical septuplets must avoid being put to a long sleep by the government and dangerous infighting while investigating the disappearance of one of their own.",
+    "rank": 2.328
+   },
+   {
     "imdb": "tt15047880",
     "tmdb": 1275779,
     "name": "Disclosure Day",
@@ -5927,15 +5891,6 @@
     "rank": 2.236
    },
    {
-    "imdb": "tt1179933",
-    "tmdb": 333371,
-    "name": "10 Cloverfield Lane",
-    "year": "2016",
-    "poster": "/q8A39vcBDruhvoDTJd6L8a4lnTi.jpg",
-    "overview": "After a catastrophic car crash, a young woman wakes up in a survivalist's underground bunker, where he claims to have saved her from an apocalyptic attack that has left the outside world uninhabitable.",
-    "rank": 2.192
-   },
-   {
     "imdb": "tt26657236",
     "tmdb": 1083381,
     "name": "Backrooms",
@@ -5943,6 +5898,15 @@
     "poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
     "overview": "A strange doorway appears in the basement of a furniture showroom.",
     "rank": 2.125
+   },
+   {
+    "imdb": "tt1790864",
+    "tmdb": 198663,
+    "name": "The Maze Runner",
+    "year": "2014",
+    "poster": "/ode14q7WtDugFDp78fo9lCsmay9.jpg",
+    "overview": "A teenager with no memory of his past finds himself among a group of boys living in a walled enclosure surrounded by a massive, ever-changing maze. As he struggles to adapt to their rules and society, he begins to uncover clues that may lead to escape and the truth behind their confinement.",
+    "rank": 2.109
    },
    {
     "imdb": "tt11858890",
@@ -5954,22 +5918,13 @@
     "rank": 2.104
    },
    {
-    "imdb": "tt0066769",
-    "tmdb": 10514,
-    "name": "The Andromeda Strain",
-    "year": "1971",
-    "poster": "/4FBSFz8wLpxd4o6hnvKOJJ8WSIz.jpg",
-    "overview": "When virtually all of the residents of Piedmont, New Mexico are found dead after the return to Earth of a space satellite, the head of the US Air Force's Project Scoop declares an emergency. A group of eminent scientists led by Dr. Jeremy Stone scrambles to a secure laboratory and tries first to isolate the life form while determining why two people from Piedmont - an old alcoholic and a six-month-old baby - survived. The scientists methodically study the alien life form, unaware that it has already mutated and presents a far greater danger in the lab, which is equipped with a nuclear self-destruct device designed to prevent the escape of dangerous biological agents.",
-    "rank": 2.095
-   },
-   {
     "imdb": "tt1341338",
     "tmdb": 1119449,
     "name": "Good Luck, Have Fun, Don't Die",
     "year": "2026",
     "poster": "/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
     "overview": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
-    "rank": 1.979
+    "rank": 1.974
    },
    {
     "imdb": "tt0084726",
@@ -5988,6 +5943,15 @@
     "poster": "/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg",
     "overview": "A rogue band of resistance fighters unite for a mission to steal the Death Star plans and bring a new hope to the galaxy.",
     "rank": 1.872
+   },
+   {
+    "imdb": "tt0066769",
+    "tmdb": 10514,
+    "name": "The Andromeda Strain",
+    "year": "1971",
+    "poster": "/4FBSFz8wLpxd4o6hnvKOJJ8WSIz.jpg",
+    "overview": "When virtually all of the residents of Piedmont, New Mexico are found dead after the return to Earth of a space satellite, the head of the US Air Force's Project Scoop declares an emergency. A group of eminent scientists led by Dr. Jeremy Stone scrambles to a secure laboratory and tries first to isolate the life form while determining why two people from Piedmont - an old alcoholic and a six-month-old baby - survived. The scientists methodically study the alien life form, unaware that it has already mutated and presents a far greater danger in the lab, which is equipped with a nuclear self-destruct device designed to prevent the escape of dangerous biological agents.",
+    "rank": 1.845
    },
    {
     "imdb": "tt0085407",
@@ -6043,7 +6007,7 @@
     "year": "1996",
     "poster": "/vGEPm7vDTGbYNkDodLnsJyl6QIc.jpg",
     "overview": "A retired FBI serial-profiler joins the mysterious Millennium Group, a team of underground ex-law enforcement experts dedicated to fighting against the ever-growing forces of evil and darkness in the world.",
-    "rank": 3.354
+    "rank": 3.352
    },
    {
     "imdb": "tt9813792",
@@ -6053,6 +6017,15 @@
     "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
     "rank": 3.093
+   },
+   {
+    "imdb": "tt8103070",
+    "tmdb": 79460,
+    "name": "Legacies",
+    "year": "2018",
+    "poster": "/qTZIgXrBKURBK1KrsT7fe3qwtl9.jpg",
+    "overview": "In a place where young witches, vampires, and werewolves are nurtured to be their best selves in spite of their worst impulses, Klaus Mikaelson’s daughter, 17-year-old Hope Mikaelson, Alaric Saltzman’s twins, Lizzie and Josie Saltzman, among others, come of age into heroes and villains at The Salvatore School for the Young and Gifted.",
+    "rank": 2.772
    },
    {
     "imdb": "tt1830617",
@@ -6073,22 +6046,22 @@
     "rank": 2.739
    },
    {
-    "imdb": "tt1520211",
-    "tmdb": 1402,
-    "name": "The Walking Dead",
-    "year": "2010",
-    "poster": "/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
-    "overview": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
-    "rank": 2.697
-   },
-   {
     "imdb": "tt9698442",
     "tmdb": 97173,
     "name": "Behind Her Eyes",
     "year": "2021",
     "poster": "/sfd90NIf778KoBFmpdBTow4xTm7.jpg",
     "overview": "A single mother enters a world of twisted mind games when she begins an affair with her psychiatrist boss while secretly befriending his mysterious wife.",
-    "rank": 2.637
+    "rank": 2.681
+   },
+   {
+    "imdb": "tt1520211",
+    "tmdb": 1402,
+    "name": "The Walking Dead",
+    "year": "2010",
+    "poster": "/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
+    "overview": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+    "rank": 2.666
    },
    {
     "imdb": "tt2674806",
@@ -6271,6 +6244,15 @@
     "rank": 1.88
    },
    {
+    "imdb": "tt0813715",
+    "tmdb": 1639,
+    "name": "Heroes",
+    "year": "2006",
+    "poster": "/lf0TcOkheYUZKpeh7c8lqJHNk5O.jpg",
+    "overview": "Common people discover that they have super powers. Their lives intertwine as a devastating event must be prevented.",
+    "rank": 1.806
+   },
+   {
     "imdb": "tt9170108",
     "tmdb": 85723,
     "name": "Raised by Wolves",
@@ -6307,15 +6289,6 @@
     "rank": 1.692
    },
    {
-    "imdb": "tt8697870",
-    "tmdb": 80828,
-    "name": "The Nevers",
-    "year": "2021",
-    "poster": "/v6Xmj8Fy7ZruVTz3y2Po7O0TQh4.jpg",
-    "overview": "In the last years of Victoria's reign, London is beset by the \"Touched\": people — mostly women — who suddenly manifest abnormal abilities, some charming, some very disturbing. Among them are Amalia True, a mysterious, quick-fisted widow, and Penance Adair, a brilliant young inventor. They are the champions of this new underclass, making a home for the Touched, while fighting the forces of… well, pretty much all the forces — to make room for those whom history as we know it has no place.",
-    "rank": 1.689
-   },
-   {
     "imdb": "tt5651844",
     "tmdb": 67683,
     "name": "Travelers",
@@ -6334,15 +6307,6 @@
     "rank": 1.665
    },
    {
-    "imdb": "tt10148174",
-    "tmdb": 94305,
-    "name": "The Walking Dead: World Beyond",
-    "year": "2020",
-    "poster": "/6HanIV2hTLE2w7A5bI1KJb3bTL7.jpg",
-    "overview": "A heroic group of teens sheltered from the dangers of the post-apocalyptic world receive a message that inspires them to leave the safety of the only home they have ever known and embark on a cross-country journey to find the one man who can possibly save the world.",
-    "rank": 1.631
-   },
-   {
     "imdb": "tt11640018",
     "tmdb": 128839,
     "name": "La Brea",
@@ -6350,15 +6314,6 @@
     "poster": "/wEo5pzSZ3MF4EzNvY2R1OZNX266.jpg",
     "overview": "An epic adventure begins when a massive sinkhole opens in the middle of Los Angeles, pulling hundreds of people and buildings into its depths. Those who fell in find themselves in a mysterious and dangerous primeval land, where they have no choice but to band together to survive. Meanwhile, the rest of the world desperately seeks to understand what happened. In the search for answers, one family torn apart by this disaster will have to unlock the secrets of this inexplicable event to find a way back to each other.",
     "rank": 1.586
-   },
-   {
-    "imdb": "tt0813715",
-    "tmdb": 1639,
-    "name": "Heroes",
-    "year": "2006",
-    "poster": "/lf0TcOkheYUZKpeh7c8lqJHNk5O.jpg",
-    "overview": "Common people discover that they have super powers. Their lives intertwine as a devastating event must be prevented.",
-    "rank": 1.556
    },
    {
     "imdb": "tt0364817",
@@ -6397,6 +6352,15 @@
     "rank": 1.399
    },
    {
+    "imdb": "tt10148174",
+    "tmdb": 94305,
+    "name": "The Walking Dead: World Beyond",
+    "year": "2020",
+    "poster": "/6HanIV2hTLE2w7A5bI1KJb3bTL7.jpg",
+    "overview": "A heroic group of teens sheltered from the dangers of the post-apocalyptic world receive a message that inspires them to leave the safety of the only home they have ever known and embark on a cross-country journey to find the one man who can possibly save the world.",
+    "rank": 1.381
+   },
+   {
     "imdb": "tt1898069",
     "tmdb": 46639,
     "name": "American Gods",
@@ -6404,15 +6368,6 @@
     "poster": "/3KCAZaKHmoMIN9dHutqaMtubQqD.jpg",
     "overview": "An ex-con becomes the traveling partner of a conman who turns out to be one of the older gods trying to recruit troops to battle the upstart deities. Based on Neil Gaiman's fantasy novel.",
     "rank": 1.2
-   },
-   {
-    "imdb": "tt15487922",
-    "tmdb": 134865,
-    "name": "Wolf Pack",
-    "year": "2023",
-    "poster": "/rbCANmS1ogweUkIBghP03EHtdHB.jpg",
-    "overview": "When a raging wildfire releases a supernatural creature, four young adults find themselves drawn together under a full moon.",
-    "rank": 1.14
    },
    {
     "imdb": "tt1954347",
